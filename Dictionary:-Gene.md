@@ -13,6 +13,7 @@ Gene (`gene`)
 # Overview
 
 This dictionary contains the names of genes in plants. It will be used to search paper corpora around terpenes, a class of plant chemical compounds that possess interesting properties for both the plants that make them and us as humans (e.g. pesticide activity, medicinal properties, material properties, etc.). By using this dictionary via `ami search` along with more dictionaries (if needed), will we find out more about the toxicology of terpenes and what part genes play in that?
+[_Giulia_]
 
 # Source
 
@@ -113,3 +114,11 @@ https://phytozome-next.jgi.doe.gov/
 http://plants.ensembl.org/species.html
 
 I used Phytozome's BioMart. It allows you to select a number of species (I picked 21 for this test, it can be expanded) and export details like gene name, gene description, species name and a whole other lot of details. The data set needs cleaning but I think it could be a good starting point for making a gene dictionary from a list of terms.
+
+Starting from Phytozome's home page, I selected species of interest from the phylogeny on the right. I made sure the species I selected were associated with the `UNRST` data policy (green rectangle next to the species name) which allows the unrestricted use of the genomic data associated with the species provided that the source is cited.
+
+I could not find all the species from the list I made in the previous section, but I could find representatives from many of the groups. I selected 21 species to test whether I could get gene names in bulk or at least locus names (the physical address of a gene in the genome).
+
+After selecting the species, I selected `build custom data sets` on the top right and was re-directed to the [BioMart page](https://phytozome-next.jgi.doe.gov/biomart/martview/). There, I left `Filters` as it was and clicked on `Attributes` to specify that I wanted the name of the gene, the name of the transcript, the description of the gene and the species name. I also asked for the PFAM code and description (it contains information about the protein domains and functions encoded by the gene).
+
+[_Giulia_]
