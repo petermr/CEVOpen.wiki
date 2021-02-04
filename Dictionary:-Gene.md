@@ -119,6 +119,57 @@ Starting from Phytozome's home page, I selected species of interest from the phy
 
 I could not find all the species from the list I made in the previous section, but I could find representatives from many of the groups. I selected 21 species to test whether I could get gene names in bulk or at least locus names (the physical address of a gene in the genome).
 
+**Genes retrieved for the following species**
+
+*Chlamydomonas reinhardtii*
+
+*Ostreococcus lucimarinus*
+
+*Selaginella moellendorffii*
+
+*Arabidopsis thaliana*
+
+*Medicago truncatula*
+
+*Salix purpurea*
+
+*Eucalyptus grandis*
+
+*Brachypodium distachyon*
+
+*Physcomitrium patens* (previously *Physcomitrella patens*)
+
+*Marchantia polymorpha*
+
+*Oryza sativa*
+
+*Zea mays*
+
+*Solanum tuberosum*
+
+*Olea europaea*
+
+*Coffea arabica*
+
+*Vitis vinifera*
+
+*Zea mays*
+
+*Glycine max*
+
+*Solanum lycopersicum*
+
+*Gossypium hirsutum*
+
+*Populus trichocarpa*
+
 After selecting the species, I selected `build custom data sets` on the top right and was re-directed to the [BioMart page](https://phytozome-next.jgi.doe.gov/biomart/martview/). There, I left `Filters` as it was and clicked on `Attributes` to specify that I wanted the name of the gene, the name of the transcript, the description of the gene and the species name. I also asked for the PFAM code and description (it contains information about the protein domains and functions encoded by the gene).
 
+I cleaned up the raw dataset and obtained a list of gene names. The input files, scripts and output files are here:
+https://github.com/petermr/CEVOpen/tree/master/dictionary/eoGene
+
 [_Giulia_]
+
+# Issues
+
+For all instances, gene name = locus name. Many genes have multiple names, either because of the family they belong to or because they changed names when a new genome version was released. We'll need to either find a way to integrate common name (e.g. AT5G47500 will show up as PME5 in papers, unless the authors mention the locus in the Materials and Methods section). Maybe we can just use regex for that?
