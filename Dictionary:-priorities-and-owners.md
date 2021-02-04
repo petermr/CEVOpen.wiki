@@ -1,19 +1,25 @@
-## activity -  high
-(phenotype)
-## compound - high
-Talha Kanishka
-## plant -  high
+## activity -  Existing Medium
+(phenotype) Radhu
+## compound - Existing Large
+Talha 
+## plant -  Exist Large
 Radhu
 
-## plant material history - high
+## plant material history - Exist - small
  Talha
-## plant parts - high
+## plant parts - Exist - small
 Vasant
 
-## geolocation - high
+# Plant Genus New - large
+Shweata
+
+Genotype New - large
+Vasant
+
+## geolocation - Exists (as country only) medium => large
 Ambreen + 
 
-Invasive species
+Invasive species New medium
 Kanishka
 ===========
 
