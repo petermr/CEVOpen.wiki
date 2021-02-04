@@ -8,10 +8,10 @@ Use this template to collect data in the print/hack and continue afterwards. Inc
 **explain the purpose of your miniproject**
 This should be "1-page" at a level that your classmates can understand. The world will also be looking at this. You can add hyperlinks if necessary.
 
-## things you have done 
+## things you have done 
 what have you managed so far? Have these things been completed?
 
-## things you are going to do.
+## things you are going to do.
 Try to arrange in priority order.
 
 ## list of things blocking you.
