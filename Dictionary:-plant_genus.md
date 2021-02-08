@@ -31,8 +31,10 @@ https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/plant_genu
 # Initial Dictionary Commit
 ## DATE: 2021-02-08
 https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/plant_genus.xml  
-** Contains ~25,000 terms**
+** Contains ~25,000 terms **
 
+### For more information read the .md file
+https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/plant_genus.md
 # TO-DO
 - Add metadata
   - dictionary owner
