@@ -5,10 +5,11 @@ Use this template to collect data in the print/hack and continue afterwards. Inc
 
 ## Owner and collaborators
 
-* Kanishka
+* Kanishka Parashar
 
 ## Overview
-** 1. The dictionary contains all major aggressive invasive plants.** 
+1. The dictionary contains information about major aggressive invasive plants present worldwide.
+ 
 This should be "1-page" at a level that your classmates can understand. The world will also be looking at this. You can add hyperlinks if necessary.
 
 Invasive species are plants which expand in an uncontrolled manner in new habitats. They have massive economic and other consequences.
