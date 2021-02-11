@@ -18,6 +18,36 @@ General code syntax: ````getpapers -q <"project  title "> -o <file name> -x<xml>
 **Query code**:
 
                  getpapers -q "Medicinal Activities" -o Activity -x -p -k 1000
-This helps to build corpus of 750+ research articles with full text and xml file
+This helps to build corpus of 951 articles with full text and xml file
 
+# ami: 
+- ami is a framework for gathering, searching, transforming scholarly publications, oriented towards STEMM (Science, technology, Engineering, Medicine, Maths).
+
+# ami search: 
+Ami search which search and analysis the terms in your project repository and gives the frequency is terms and the histogram of your corpus.
+
+General code syntax: `ami –p <cprooject><directory> search –dictionary <path>`
+
+**Query code**:
+
+                ami -p Activity search --dictionary country --dictionary disease --dictionary drug
+
+# ami section:
+Ami section which is used to section the research papers into the front, body, back ,floats and groups. Sectioning of downloaded files will create a tree structure for us which will help in exploring the content of the file. Sectioning done using section function of ami .Which runs on command prompt.
+
+General code syntax: `ami -p <cproject> section`
+
+**Query code**:
+
+                ami –p drug section
+
+## Result and Discussion: 
+
+# Getpapers:
+Collected freely available papers from EUROPMC. Once getpapers command executive.
+
+
+
+# Ami search:
+Results are in the form of table , histogram and in the each folder results.
 
