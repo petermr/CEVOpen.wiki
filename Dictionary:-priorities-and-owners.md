@@ -10,17 +10,19 @@ Radhu
 ## plant parts - Exist - small
 Vasant
 
-# Plant Genus New - large
+## Plant Genus New - large
 Shweata
 
-Genotype New - large
+## Genotype New - large
 Vasant
 
 ## geolocation - Exists (as country only) medium => large
 Ambreen + 
 
-Invasive species New medium
+## Invasive species New medium
 Kanishka
+
+
 ===========
 
 ## analysis method -  medium
