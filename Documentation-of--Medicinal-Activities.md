@@ -51,3 +51,7 @@ Collected freely available papers from EUROPMC. Once getpapers command executive
 # Ami search:
 Results are in the form of table , histogram and in the each folder results.
 
+
+# TO-DO
+- Add SPARQL Query search
+- Search Result of all
