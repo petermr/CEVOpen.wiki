@@ -39,7 +39,7 @@ General code syntax: `ami -p <cproject> section`
 
 **Query code**:
 
-                ami –p drug section
+                ami –p Activity section
 
 ## Result and Discussion: 
 
