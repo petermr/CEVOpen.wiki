@@ -1,4 +1,5 @@
-We are hosting a Flash Forward Workshop. (https://ffwd.flashgrants.org/calendar.html)
+# Scientific Publications and Global Challenges
+We are hosting a Flash Forward Workshop (https://ffwd.flashgrants.org/calendar.html). It is going to be a hands-on session for people to try out our software and give us feedback. We are also going to discuss briefly about our current projects, its motives, and so on. 
 _more info will be added_
 ## When? 
 25th Feb. 2021
