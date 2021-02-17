@@ -17,7 +17,7 @@ _more info will be added_
 ### Feedback and discussion - 30 min
 
 ## Resources
-* Etherpad
+* Etherpad. we will use https://pad.riseup.net/
 * getpapers (classic)
 * pygetpapers
 * pyamisearch
