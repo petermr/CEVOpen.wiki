@@ -9,5 +9,6 @@ _more info will be added_
 - PMR- 5 min (Introduction)
 - Ambreen & Shweata - 10 min (Overview of the project)
 - Ayush - 5 min (`pygetpapers`)
+- Dheeraj(multilingual dictioanaries)
 - CEVOpen Interns - 2*4=8 min (2 min. an overview of their mini-projects)
 - Feedback and discussion - 30 min
