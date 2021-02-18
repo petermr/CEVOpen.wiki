@@ -8,7 +8,18 @@ _more info will be added_
 ## Timetable
 ### PMR (Introduction) 5 min
 * global challenges (1 min) . Epidemics, climate
-* scientific publication (scale 2 million/year)
+* scientific publication (scale 2 million/year) - answers in the literature
+* Ebola prediction 
+* automation and re-use
+* tech applicable to "all" scientific disciplines
+
+? current project EO, past projects climate and epidemics
+? demo is specific topic of invasive species
+? theme invasive species
+? introductions
+? 
+
+[St Edmunds Game - Gita. Present science to non-scientists. Fun! Involved. May 2021]
 
 ### Ambreen & Shweata - 10 min (Overview of the project)
 #### Shweata (5 min.)
@@ -39,7 +50,7 @@ Our team consists of young Indians from a varied background. Some with laptops, 
 
 **Please suggest:** 
 *  Should I add a demo of our Machine Learning endeavors?
-*  Jupyter Notebook or Powerpoint?
+*  Jupyter Notebook YES - maybe available beforehand <s>or Powerpoint?</s>
 
 ***
 
@@ -50,6 +61,17 @@ Our team consists of young Indians from a varied background. Some with laptops, 
 ### Ayush - 5 min (`pygetpapers`)
 ### Dheeraj(multilingual dictionaries) 5 min
 ### CEVOpen Interns - 2*4=8 min (2 min. an overview of their mini-projects)
+(Not in order)
+2 min demo of Wikidata (preprepared as REST) - explain query and then run. 
+(not many hits)
+(country and invasive species)
+NOTE: lack of items in WD for invasive. How to amend this- item for discussion
+
+#### Kanishka ?? absent [Invasive species] recording
+#### Radhu
+#### Talha
+#### Vasant
+
 ### Feedback and discussion - 30 min
 
 ## Resources
@@ -58,6 +80,7 @@ Our team consists of young Indians from a varied background. Some with laptops, 
 * pygetpapers
 * pyamisearch
 * test corpus (e.g. 100 papers)
+* jupyter notebook
 
 ## Hands-on
 * manual search EPMC
