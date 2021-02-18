@@ -16,7 +16,7 @@ _more info will be added_
 
 ***
 #### Ambreen: (5-6 min)
-**Why I love being a part of OpenVirus **
+**Why I love being a part of OpenVirus**
 * how it can harness the power of Science to build a better world.
 * how it connects young minds, the world over, for a vibrant inflow of ideas
 * how it employs open-source technology for building tools that are much needed. 
