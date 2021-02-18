@@ -66,9 +66,9 @@ Our team consists of young Indians from a varied background. Some with laptops, 
 (country and invasive species)
 NOTE: lack of items in WD for invasive. How to amend this- item for discussion
 
-#### Kanishka ?? absent [Invasive species] recording 
-#### Radhu - Wikidata demo for I.S. => dictionary
-#### Talha - Megapubisher search
+#### Kanishka ?? absent [Invasive species] recording ; IUCN list
+#### Radhu - Wikidata demo for I.S. => dictionary of invasive species - (not enough!)
+#### Talha - Megapublisher search (Taylor Francis) tandfonline.com
 #### Vasant - Jupyter Notebook demo - data display (histograms, cooccurrence)
 #### Dheeraj(multilingual dictionaries) 5 min => create presentation explaining the value of multilingual dictionaries and Wikidata. 
 
