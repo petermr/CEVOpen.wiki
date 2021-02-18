@@ -59,12 +59,18 @@ Our team consists of young Indians from a varied background. Some with laptops, 
 
 
 ### Ayush - 5 min (`pygetpapers`)
+Refactoring for portability.
+(e.g. in Jupyter Notebook). Google Collab.
+
+
 ### CEVOpen Interns - 2*4=8 min (2 min. an overview of their mini-projects)
 (Not in order)
 2 min demo of Wikidata (preprepared as REST) - explain query and then run. 
 (not many hits)
 (country and invasive species)
 NOTE: lack of items in WD for invasive. How to amend this- item for discussion
+
+Use Notebooks where possible.
 
 #### Kanishka ?? absent [Invasive species] recording ; IUCN list
 #### Radhu - Wikidata demo for I.S. => dictionary of invasive species - (not enough!)
