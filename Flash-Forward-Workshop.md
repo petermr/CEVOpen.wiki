@@ -59,7 +59,6 @@ Our team consists of young Indians from a varied background. Some with laptops, 
 
 
 ### Ayush - 5 min (`pygetpapers`)
-### Dheeraj(multilingual dictionaries) 5 min
 ### CEVOpen Interns - 2*4=8 min (2 min. an overview of their mini-projects)
 (Not in order)
 2 min demo of Wikidata (preprepared as REST) - explain query and then run. 
@@ -67,10 +66,12 @@ Our team consists of young Indians from a varied background. Some with laptops, 
 (country and invasive species)
 NOTE: lack of items in WD for invasive. How to amend this- item for discussion
 
-#### Kanishka ?? absent [Invasive species] recording
-#### Radhu
-#### Talha
-#### Vasant
+#### Kanishka ?? absent [Invasive species] recording 
+#### Radhu - Wikidata demo for I.S. => dictionary
+#### Talha - Megapubisher search
+#### Vasant - Jupyter Notebook demo - data display (histograms, cooccurrence)
+#### Dheeraj(multilingual dictionaries) 5 min => create presentation explaining the value of multilingual dictionaries and Wikidata. 
+
 
 ### Feedback and discussion - 30 min
 
