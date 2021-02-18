@@ -102,3 +102,9 @@ Use Notebooks where possible.
 * barriers
   - Global North
   - academia
+
+## pyami tools (probably not ready in time)
+* search FOR files
+* search within file content
+
+
