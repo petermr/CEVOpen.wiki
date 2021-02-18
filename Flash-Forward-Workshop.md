@@ -11,7 +11,23 @@ _more info will be added_
 * scientific publication (scale 2 million/year)
 
 ### Ambreen & Shweata - 10 min (Overview of the project)
-#### Shweata: 
+#### Shweata (5 min.)
+#### Introduction
+Let us look at a possible scenario. You want to find out which organizations are actively involved in viral epidemics research. What do you do? You’ll have to go through a subset of >1 Million “open” access papers, index them for what you want and analyse them. That to me sounds impossible for a human to do. 
+
+That’s where we step in. We, as a community, are building tools to ‘get’ papers to be downloaded onto your machine, index them with a set of terms related to the question of interest and make preliminary inferences to help us get a flavour for what the plausible answers to our questions might be. 
+#### Workflow
+Technically speaking, we have 3 major components. 
+- `getpapers`
+- dictionary
+- `ami` (`pyamisearch`)  
+
+(_Brief explanation_)
+
+#### CEVOpen: Background
+We have used these technologies in our projects like open virus and openclimateknowledge and we continue to work on it, now with CEVOpen. CEVOpen was born out of TIGR2ESS and focuses on extracting plant knowledge from literature. 
+#### The Team!
+Our team consists of young Indians from a varied background. Some with laptops, and some with just phones. But together we all are doing quality science. We also believe in open notebook philosophy and all of what we do is available on our GitHub page including our outreach events. 
 
 
 ***
