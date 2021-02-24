@@ -107,4 +107,18 @@ Use Notebooks where possible.
 * search FOR files
 * search within file content
 
+## Edited Timetable (2021-02-24)
+### Introduction
+- PMR - 3 min. 
+### openVirus
+- Shweata (Textmining software and community - Introduction) - 5 min.
+- Ambreen (Her experience, initial results and machine learning 101 - 5 min.
+### CEVOpen - Invasive species theme
+- Kanishka - Intro to Invasive species project - 2 min. recorded video
+- Talha - Megapublishers and Manual search of scientific literature - 2 min.
+- Ayush - `pygetpapers` demonstration - 5 min. 
+- Radhu - Intro to Wikidata, Invasive species dictionary creation demo - 2 min. 
+- Vasant - `pyamisearch` results - 2 min
+
+
 
