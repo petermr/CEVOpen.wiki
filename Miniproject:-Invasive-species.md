@@ -12,7 +12,7 @@ Use this template to collect data in the print/hack and continue afterwards. Inc
  
 This should be "1-page" at a level that your classmates can understand. The world will also be looking at this. You can add hyperlinks if necessary.
 
-Invasive species are plants which expand in an uncontrolled manner in new habitats. They have massive economic and other consequences.
+Invasive species are also called as Alien Species or Non- native species. These species may arrive in new areas through natural migration or they are often introduced by the activities of other species or human. They show characteristics like- high dispersal abilities, high growth rate and broad climatic tolerance, which disturbs or modifies the ecosystem they colonize in. They have massive economic and other consequences.
 
 
 ## things you have done 
