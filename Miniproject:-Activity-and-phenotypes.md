@@ -28,7 +28,7 @@ what have you managed so far? Have these things been completed?
 ## things you are going to do.
 Try to arrange in priority order.
 
-## list of things blocking you.
+## list of things blocking me.
 - For this Miniproject I have following queries:
    - So I have to follow any specific Plant species or else need find out most potential?
    - What is the list of rules I have to follow during selection species? i mean on which basis?
