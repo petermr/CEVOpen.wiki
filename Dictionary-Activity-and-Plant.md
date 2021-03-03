@@ -54,4 +54,4 @@ amidict -vv --dictionary activity --directory Activity_Dictionary  --input sparq
 
 
 ## list of things blocking me.
-- I have upload the dictionary on Github page so just have look once so i can get the some points like whether it is appropriate or not, any suggestion So now what is next step i have to follow for updating dictionary so that i procedd 
+- I have upload the dictionary on Github page so just have look once so i can get the some points like whether it is appropriate or not, any suggestion So now what is next step i have to follow for updating dictionary 
