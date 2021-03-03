@@ -1,4 +1,4 @@
-### Owner : **Pruthivrajan**
+### Owner : **Radhu Ladani**
 ### Dictionary : Activity
 ##  Overview:
 Creating Dictionary using SPARQL query 
