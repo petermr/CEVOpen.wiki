@@ -44,8 +44,11 @@ SELECT * WHERE {
 4. Open the SPARQL results in notepad.
 
 5. Use amidict for SPARQL mapping. Command for SPARQL mapping as follows:
+```
 
-`amidict -vv --dictionary activity --directory Activity_Dictionary  --input sparql_Activity create --informat wikisparqlxml --sparqlmap wikidataURL=item,name=itemLabel,term=itemLabel,description=itemDescription,wikidataURL=wikipedia --transformName wikidataID=EXTRACT(wikidataURL,./(.))`
+amidict -vv --dictionary activity --directory Activity_Dictionary  --input sparql_Activity create --informat wikisparqlxml --sparqlmap wikidataURL=item,name=itemLabel,term=itemLabel,description=itemDescription,wikidataURL=wikipedia --transformName wikidataID=EXTRACT(wikidataURL,./(.))
+
+```
 
 6. Commit all these results in Github
 
