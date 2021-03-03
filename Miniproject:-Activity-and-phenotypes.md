@@ -9,8 +9,18 @@ Use this template to collect data in the print/hack and continue afterwards. Inc
 ### Radhu Ladani
 
 ## overview
+## Why this Mini-project?
 **explain the purpose of your miniproject**
 This should be "1-page" at a level that your classmates can understand. The world will also be looking at this. You can add hyperlinks if necessary.
+
+## Objectives :
+
+### *Tools* :
+- `getpapers` to obtain research papers. To know more about `getpapers` [click here](https://github.com/petermr/openVirus/wiki/getpapers).
+- `ami` for sectioning paper. To know more about sectioning via `ami` [click here](https://github.com/petermr/openVirus/wiki/ami:section).
+- `ami`/`SPARQL` for the creation of dictionaries. Click to know about dictionary creation via [`ami`](https://github.com/petermr/openVirus/wiki/ami-search) and [`sparql`](https://github.com/petermr/openVirus/wiki/Tools-:-SPARQL).
+- `nodejs`, `nvm`, `cmd`, `maven`, `jdk`, `git` are backbone of the above mentioned tools without which commands cannot be executed.
+- `Python`, `R` and related software for used data analysis.
 
 ## things you have done 
 what have you managed so far? Have these things been completed?
