@@ -53,5 +53,5 @@ amidict -vv --dictionary activity --directory Activity_Dictionary  --input sparq
 6. Commit all these results in Github
 
 
-## list of things blocking you.
+## list of things blocking me.
 - I have upload the dictionary on Github page so just have look once so i can get the some points like whether it is appropriate or not, any suggestion So now what is next step i have to follow for updating dictionary so that i procedd 
