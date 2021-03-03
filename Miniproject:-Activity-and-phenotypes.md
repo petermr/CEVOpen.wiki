@@ -33,6 +33,7 @@ Try to arrange in priority order.
    - So I have to follow any specific Plant species or else need find out most potential?
    - What is the list of rules I have to follow during selection species? i mean on which basis?
    - Once i get the specific plant should i have to create Dictionaries including which requirements??
+   - On which query topic Ex. `medicinal activity` i have to download the corpus
    
 
 ## list of resources you use 
