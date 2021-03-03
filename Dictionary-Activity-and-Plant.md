@@ -48,3 +48,7 @@ SELECT * WHERE {
 `amidict -vv --dictionary activity --directory Activity_Dictionary  --input sparql_Activity create --informat wikisparqlxml --sparqlmap wikidataURL=item,name=itemLabel,term=itemLabel,description=itemDescription,wikidataURL=wikipedia --transformName wikidataID=EXTRACT(wikidataURL,./(.))`
 
 6. Commit all these results in Github
+
+
+## list of things blocking you.
+- I have upload the dictionary on Github page so just have look once so i can get the some points like whether it is appropriate or not, any suggestion So now what is next step i have to follow for updating dictionary so that i procedd 
