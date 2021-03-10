@@ -107,3 +107,108 @@ dict key ami3_urlini
 *_urlini not yet implemented
 dicts None
 ```
+
+### Tester 2: Radhu Ladani
+### OS: Windows 10
+### Date: 3/10/2021
+#### Prerequisites 
+- Clone repositories `CEVOpen`, `dictionary`, `Opendiagram` using command `git pull` in command line.
+#### Open `pyami.ini`file (`\openDiagram\physchem\python\pyami.ini`)
+- Open `pyami.ini' file at specific path to my case: `C:\Users\DELL\Radhu\openDiagram\physchem\python` 
+- Make changes to the .ini file such that the HOME directs to your home directory in my case: `\Users\DELL\Radhu`.
+
+```
+; NOTE. All files use forward slash
+; use slash (/) to separate filename components, we will convert to file-separator automatically
+
+[DIRS]
+home = /Users/DELL/Radhu
+dictionary_url = https://github.com/petermr/dictionary
+project_dir = ${home}
+
+[URLS]
+petermr_url = https://github.com/petermr
+petermr_raw_url = https://raw.githubusercontent.com/petermr
+
+[PROJECTS]
+cev_open = ${DIRS:project_dir}/CEVOpen
+open_battery = ${DIRS:project_dir}/open-battery
+pr_liion = ${open_battery}/liion
+tigr2ess = ${DIRS:project_dir}/tigr2ess
+tigr2ess_url = https://github.com/petermr/tigr2ess/tree/master
+open_diagram = ${DIRS:project_dir}/openDiagram
+open_virus = ${DIRS:project_dir}/openVirus
+
+[PYAMIGETPAPERS]
+max = 200
+
+[DICTIONARIES]
+dict_dir = ${DIRS:home}/dictionary
+
+ov_ini = ${dict_dir}/openvirus20210120/amidict.ini
+cev_ini = ${PROJECTS:cev_open}/dictionary/amidict.ini
+tigr2ess_ini = ${PROJECTS:tigr2ess}/dictionaries/examples/amidict.ini
+battery_ini = ${PROJECTS:open_battery}/dictionary/amidict.ini
+
+ami3_urlini = ${URLS:petermr_raw_url}/ami3/master/src/main/resources/org/contentmine/ami/plugins/dictionary/amidict.ini
+
+[AMISEARCH]
+
+```
+- Now copy this `pyami.ini` into your Home.
+#### Run `util.py` in my case at path `C:\Users\DELL\Radhu\openDiagram\physchem\python` on commandline or PyCharm.
+
+```
+C:\ProgramData\Anaconda3\python.exe C:/Users/DELL/Radhu/openDiagram/physchem/python/util.py
+read pyami.ini C:\Users\DELL\pyami.ini
+dict key dict_dir
+dict key ov_ini
+dictionary ini file ov_ini /Users/DELL/Radhu/dictionary/openvirus20210120/amidict.ini
+read pyami.ini /Users/DELL/Radhu/dictionary/openvirus20210120/amidict.ini
+country entries 263 wikidata 263 
+      Created from SPARQL query
+disease entries 13845 wikidata 13845 
+      Created from SPARQL query
+no desc
+organization entries 17724 wikidata 17724 
+      Created from SPARQL query
+no desc
+dict key cev_ini
+dictionary ini file cev_ini /Users/DELL/Radhu/CEVOpen/dictionary/amidict.ini
+read pyami.ini /Users/DELL/Radhu/CEVOpen/dictionary/amidict.ini
+dict_ref file does not exist \Users\DELL\Radhu\CEVOpen\dictionary\eoActivity\eoActivity.xml
+eo_analysis_method entries 117 wikidata 0 
+      A dictionary of 117 entries describing instruments and methods used to [separate](https://en.wikipedia.org/wiki/Separation_process), identify, and [quantify](https://en.wikipedia.org/wiki/Quantification_(science)) matter — 105 being resolved to wikidata IDs, and 95 with short descriptions.
+eo_compound entries 2114 wikidata 0 
+      A dictionary of 2114 constituent chemical compounds extracted from Essential Oils converted from essoldb1.0 data
+eo_extraction_method entries 89 wikidata 0 
+      A dictionary of 87 terms related to Essential Oil extraction methods
+dict_ref file does not exist \Users\DELL\Radhu\CEVOpen\dictionary\eoGene\eoGene.xml
+eo_plant entries 1678 wikidata 0 
+      A dictionary of 1678 plant names extracted mentioned in the 186 test articles downloaded from PubMed. Of the 1678 entries, 1567 had their names normalized and tagged with corresponding Wikidata IDs
+eo_plant_material_history entries 81 wikidata 0 
+      A dictionary of 1678 plant names extracted mentioned in the 186 test articles downloaded from PubMed. Of the **1678** entries, 1567 had their names normalized and tagged with corresponding Wikidata IDs
+eo_plant_part entries 383 wikidata 0 
+      a dictionary of 285 terms relating to plant parts used for essential oil extraction
+eo_target_organism entries 307 wikidata 0 
+      A dictionary of 307 target organisms resolved to wikidataIDs, including genus and species of bacteria, fungi, protist, protozoa, and other microorgnisms.
+invasive_species entries 19 wikidata 0 
+      Created from SPARQL query
+pests entries 1032 wikidata 0 
+       A dictionary of 1032 terms for two categories of insects: A) Insect vectors of human pathogens sourced from https://en.wikipedia.org/wiki/Category:Insect_vectors_of_human_pathogens, and B) Winged insects soursed from https://www.insectidentification.org/winged-insect-key.asp.
+plant_genus entries 25917 wikidata 25917 
+      Created from SPARQL query
+dict key tigr2ess_ini
+dictionary ini file tigr2ess_ini /Users/DELL/Radhu/tigr2ess/dictionaries/examples/amidict.ini
+INI file does not exist, needs creating /Users/DELL/Radhu/tigr2ess/dictionaries/examples/amidict.ini
+dict key battery_ini
+dictionary ini file battery_ini /Users/DELL/Radhu/open-battery/dictionary/amidict.ini
+INI file does not exist, needs creating /Users/DELL/Radhu/open-battery/dictionary/amidict.ini
+dict key ami3_urlini
+*_urlini not yet implemented
+dicts None
+
+Process finished with exit code 0
+
+```
+
