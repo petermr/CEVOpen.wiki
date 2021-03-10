@@ -114,7 +114,7 @@ dicts None
 #### Prerequisites 
 - Clone repositories `CEVOpen`, `dictionary`, `Opendiagram` using command `git pull` in command line.
 #### Open `pyami.ini`file (`\openDiagram\physchem\python\pyami.ini`)
-- Open `pyami.ini' file at specific path to my case: `C:\Users\DELL\Radhu\openDiagram\physchem\python` 
+- Open `pyami.ini` file at specific path to my case: `C:\Users\DELL\Radhu\openDiagram\physchem\python` 
 - Make changes to the .ini file such that the HOME directs to your home directory in my case: `\Users\DELL\Radhu`.
 
 ```
