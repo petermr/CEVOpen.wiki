@@ -326,7 +326,8 @@ Process finished with exit code 0
 - Make changes to the path of .ini file to your HOME in my case: `\Users\vasan`.
 
 ```
-; NOTE. Only foward flash is used.
+ NOTE. All files use forward slash
+; use slash (/) to separate filename components, we will convert to file-separator automatically
 
 [DIRS]
 home = /Users/vasan
