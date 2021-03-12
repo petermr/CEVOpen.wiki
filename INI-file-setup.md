@@ -1,5 +1,6 @@
 
 # How to conifigure `.ini` files on **Windows**?
+### Tester 1: Shweata N. Hegde
 
 ## Prerequisites
 - Clone repositories: CEVOpen, dictionary, opendiagram
