@@ -1,7 +1,7 @@
 ### Owner : **Radhu Ladani**
 # Dictionary : Activity
 ### Dictionary link
-[Dictionary eoActivity find here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoActivity/eo_activity/Activity.xml)
+[Find the dictionary here:](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoActivity/eo_activity/Activity.xml)
 ##  Overview:
 Creating Dictionary using SPARQL query 
 ##  Procedure
@@ -94,4 +94,6 @@ amidict -vv --dictionary Activity --directory Activity --input sparql create --i
 
 ```
 6. Commit all these results in Github
+7. Activity dictionary has 158 entries in it.
+8. The attributes in the dictionary includes WikidataID, wikidataURL, description, etc.
 
