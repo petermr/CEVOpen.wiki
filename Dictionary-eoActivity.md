@@ -105,5 +105,7 @@ amidict -vv --dictionary Activity --directory Activity --input sparql create --i
 2. This directory was used to run _ami search_ using `Activity`dictionary 
 `ami -p oil186 search --dictionary Activity`
 
-3. After a successful run, _HTML_ Documents were created that classified the papers on the basis of the _country _while citing the frequency of each country. eg: ![](https://drive.google.com/drive/u/0/folders/1xUyWkueoWikC6PDxlClq8Sj37xsmOFDm)
+3. After a successful run, _HTML_ Documents were created that classified the papers on the basis of the _Activity _while citing the frequency as well.
+![The _html_ datatable was like:](https://drive.google.com/drive/u/0/folders/1xUyWkueoWikC6PDxlClq8Sj37xsmOFDm)
+
 
