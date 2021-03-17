@@ -99,7 +99,7 @@ amidict -vv --dictionary Activity --directory Activity --input sparql create --i
 
 8. The attributes in the dictionary includes WikidataID, wikidataURL, description, etc.
 
-### Running `ami search` for the "Activity dictionary" 
+## Running `ami search` for the "Activity dictionary" 
 1. getpapers was used to create a directory of 1000 papers (including full texts wherever available) here for this dictionary we are searching in the `oil186 corpus`. 
 
 2. This directory was used to run _ami search_ using `Activity`dictionary 
