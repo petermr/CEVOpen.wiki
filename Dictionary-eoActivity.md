@@ -93,7 +93,7 @@ SELECT * WHERE {
 amidict -vv --dictionary Activity --directory Activity --input sparql create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,Description=itemDescription,Hindi=hindiLabel,Hindi_description=hindi,Hindi_altLabel=hindialtLabel,Tamil=tamilLabel,Tamil_description=tamil,Tamil_altLabel=tamilaltLabel,Spanish=esLabel,Spanish_description=es,Spanish_altLabel=esaltLabel,French=frLabel,French_description=fr,French_altLabel=fraltLabel,Germam=deLabel,German_description=de,German_altLabel=dealtLabel,Chinese=zhLabel,Chinese_altLabel=zhaltLabel,Chinese_description=zh,Urdu=urLabel,Urdu_altLabel=uraltLabel,Urdu_description=ur --transformName wikidataID=EXTRACT(wikidataURL,./(.)) --synonyms=itemAltLabel
 
 ```
-6. Commit all these results in Github
+6. Commit all these results in Github.
 
 7. Activity dictionary has 158 entries in it.
 
@@ -103,10 +103,9 @@ amidict -vv --dictionary Activity --directory Activity --input sparql create --i
 1. getpapers was used to create a directory of 1000 papers (including full texts wherever available) here for this dictionary we are searching in the `oil186 corpus`. 
 
 2. This directory was used to run _ami search_ using `Activity`dictionary 
-`ami -p oil186 search --dictionary Activity`
+`ami -p oil186 search --dictionary Activity`.
 
 3. After a successful run, _HTML_ Documents were created that classified the papers on the basis of the _Activity _while citing the frequency as well.
-
-![The _html_ datatable was like:](https://drive.google.com/drive/u/0/folders/1xUyWkueoWikC6PDxlClq8Sj37xsmOFDm)
+The _html_ datatable was like: https://drive.google.com/drive/u/0/my-drive
 
 
