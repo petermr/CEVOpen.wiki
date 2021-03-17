@@ -1,7 +1,7 @@
 ### Owner : **Radhu Ladani**
 # Dictionary : Activity
 ### Dictionary link
-[Find the dictionary here:](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoActivity/eo_activity/Activity.xml)
+[Find the dictionary Avtivity here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoActivity/eo_activity/Activity.xml)
 ##  Overview:
 Creating Dictionary using SPARQL query 
 ##  Procedure
