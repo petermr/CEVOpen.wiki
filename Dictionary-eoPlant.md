@@ -111,7 +111,7 @@ SELECT * WHERE {
 
 5. Use amidict for SPARQL mapping. Command for SPARQL mapping as follows:
 ```
-amidict -vv --dictionary Plant --directory Plant --input sparql create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,description=itemDescription  --transformName wikidataID=EXTRACT(wikidataURL,./(.))
+amidict -vv --dictionary Plant --directory Plant --input sparql create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,description=itemDescription  --transformName wikidataID=EXTRACT(wikidataURL,./(.))  --synonyms=itemAltLabel
 
 ```
 6. Commit all these results in Github
