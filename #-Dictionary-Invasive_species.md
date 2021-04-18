@@ -58,3 +58,12 @@ SELECT Distinct * WHERE {
   OPTIONAL { ?wikipedia wdt:P225 ?taxon_name. }
   OPTIONAL { ?wikipedia wdt:P1843 ?taxon_common_name. }
 }```
+3. After getting result download SPARQL endpoint from the link and get the SPARQL file.
+4. Open SPARQL file in notepad
+5. Use amidict for SPARQL mapping by the following command:
+```
+amidict -vv --dictionary invasive_plants --directory plantinvasivespecies --input sparql/sparql4 create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,Description=itemDescription,_p627_iucn_taxonid=ICUN_taxon_ID,_p225_taxon_name=taxon_name,_p1843_taxon_common_name=t --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*)) --synonyms=itemAltLabel```
+
+6. Commit changes in github.
+7. Dictionary Invasive_plant has about 460 invasive plant entries. 
+8. Attributes in the dictionary are : WikidataID, WikidataURL, Description, Common name, plant IUCN status.
