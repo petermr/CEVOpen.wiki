@@ -106,6 +106,8 @@ amidict -vv --dictionary Activity --directory Activity --input sparql create --i
 `ami -p oil186 search --dictionary Activity`.
 
 3. After a successful run, _HTML_ Documents were created that classified the papers on the basis of the _Activity _while citing the frequency as well.
-The _html_ datatable was like: https://drive.google.com/file/d/1SU7oJVqeK8CjHiTIvDWlyC2LvDfsuCid/view
+The _html_ datatable was like:
+![Screenshot (578)](https://user-images.githubusercontent.com/70321942/115179139-45e28380-a0f0-11eb-9f7b-dfac26dc2af0.png)
+
 
 
