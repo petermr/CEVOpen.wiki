@@ -98,15 +98,14 @@ amidict -vv --dictionary Activity --directory Activity --input sparql create --i
 7. Activity dictionary has 158 entries in it.
 
 8. The attributes in the dictionary includes WikidataID, wikidataURL, description, etc.
-## Running `ami search` for the "Activity dictionary"
 
-## Running `ami search` for the "Activity dictionary" 
-1. getpapers was used to create a directory of 1000 papers (including full texts wherever available) here for this dictionary we are searching in the `oil186 corpus`. 
+## Running `ami search` for the "activity dictionary" 
+1. For this dictionary we are searching in the `oil186 corpus`. 
 
-2. This directory was used to run _ami search_ using `Activity`dictionary 
-`ami -p oil186 search --dictionary Activity`.
+2. This directory was used to run _ami search_ using `activity`dictionary 
+`ami -p oil186 search --dictionary activity`.
 
-3. After a successful run, _HTML_ Documents were created that classified the papers on the basis of the _Activity _while citing the frequency as well.
+3. After a successful run, _HTML_ Documents were created that classified the papers on the basis of the _activity _while citing the frequency as well.
 The _html_ datatable was like:
 ![Screenshot (578)](https://user-images.githubusercontent.com/70321942/115179139-45e28380-a0f0-11eb-9f7b-dfac26dc2af0.png)
 
