@@ -109,5 +109,15 @@ amidict -vv --dictionary Activity --directory Activity --input sparql create --i
 The _html_ datatable was like:
 ![Screenshot (578)](https://user-images.githubusercontent.com/70321942/115179139-45e28380-a0f0-11eb-9f7b-dfac26dc2af0.png)
 
+## Running `search_lib` for the "activity dictionary" 
+1. For this dictionary we are searching in the `activity corpus` (PATH:https://github.com/petermr/CEVOpen/tree/master/minicorpora/activity)
+Query code: `python search_lib.py --dict activity --sect introduction method --proj activity`
+![Activity](https://user-images.githubusercontent.com/70321942/115184317-33ba1280-a0fb-11eb-995f-596ef57c6569.PNG) 
+
+2. Searching activity dictionary in the `oil186 corpus` (PATH:https://github.com/petermr/CEVOpen/tree/master/searches/oil186)
+Query code: `python search_lib.py --dict activity --sect introduction  --proj oil186`
+![activity(oil186)](https://user-images.githubusercontent.com/70321942/115184800-31a48380-a0fc-11eb-92e2-7834db997576.png) 
+
+
 
 
