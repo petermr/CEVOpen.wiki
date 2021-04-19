@@ -111,12 +111,21 @@ The _html_ datatable was like:
 
 ## Running `search_lib` for the "activity dictionary" 
 1. For this dictionary we are searching in the `activity corpus` (PATH:https://github.com/petermr/CEVOpen/tree/master/minicorpora/activity)
-Query code: `python search_lib.py --dict activity --sect introduction method --proj activity`
+
+   Query code: `python search_lib.py --dict activity --sect introduction method --proj activity`
 ![Activity](https://user-images.githubusercontent.com/70321942/115184317-33ba1280-a0fb-11eb-995f-596ef57c6569.PNG) 
 
 2. Searching activity dictionary in the `oil186 corpus` (PATH:https://github.com/petermr/CEVOpen/tree/master/searches/oil186)
-Query code: `python search_lib.py --dict activity --sect introduction  --proj oil186`
+
+   Query code: `python search_lib.py --dict activity --sect introduction  --proj oil186`
 ![activity(oil186)](https://user-images.githubusercontent.com/70321942/115184800-31a48380-a0fc-11eb-92e2-7834db997576.png) 
+
+3. Searching activity dictionary in both corpus `oil186` and `activity` for section `METHOD`
+    
+   Query code: `python search_lib.py --dict activity --sect METHOD  --proj oil186 activity`
+![oil186(METHOD)](https://user-images.githubusercontent.com/70321942/115185288-2a31aa00-a0fd-11eb-9c7b-5ce27c04fb15.png)
+![activity_METHOD](https://user-images.githubusercontent.com/70321942/115185323-39185c80-a0fd-11eb-90c4-4252cd1072bb.png)
+
 
 
 
