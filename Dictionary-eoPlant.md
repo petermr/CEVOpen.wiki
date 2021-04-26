@@ -1,7 +1,7 @@
 ### Owner : **Radhu Ladani**
 # Dictionary : Plant
 ### Dictionary link
-[Find the dictionary Plant here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlant/Plant.xml)
+[Find the dictionary Plant here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlant/plant.xml)
 Creating Dictionary using SPARQL query 
 ##  Procedure
 1. Go to [https://www.wikidata.org/wiki/Wikidata:Main_Page](https://www.wikidata.org/wiki/Wikidata:Main_Page) and click on 'Query Service' at the left column. This will redirect you to Wikidata Query Service page where you can create your SPARQL query.
@@ -116,7 +116,7 @@ amidict -vv --dictionary Plant --directory Plant --input sparql create --informa
 ```
 6. Commit all these results in Github
 
-7. Activity dictionary has 1516 entries in it.
+7. Plant dictionary has 1516 entries in it.
 
 8. The attributes in the dictionary includes WikidataID, wikidataURL, description, etc.
 
