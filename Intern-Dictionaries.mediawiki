@@ -1,29 +1,29 @@
 {| class="wikitable"
 |+ Intern Dictionaries
 |-
-! Name of Intern !! Dictionary !! SPARQL output requirement !! SPARQL O/P link 
+! Name of Intern !! Dictionary !! SPARQL output requirement !! SPARQL O/P link !! Dictionary specific 1 !! Dictionary specific 2 !! Dictionary specific 3 !! Dictionary specific 4 !! Dictionary specific 5 !! Dictionary specific 6
 |-
-| Ambreen || country                || NA  || 
+| Ambreen || country                || NA  || NA || NA || NA || NA || NA || NA || NA
 |-
-| Ambreen || geolocation            || NA  || 
+| Ambreen || geolocation            || NA  || Country || Region || City || Latitude || Longitude || Postal Code || NA
 |-
-| Giulia  || Plant Gene             || NA  ||
+| Giulia, Vasant  || Plant Gene             || NA  || NA || NA || NA || NA || NA || NA || NA
 |-
-| Kanishka|| Invasive species       || Yes || https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output 
+| Kanishka|| Invasive species       || Yes || https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output  || Commons_category || Item || Wikipedia || GRIN_URL || Taxon || Image_link
 |-
-| Radhu   || (eo) - plant           || Yes, Merge sparql o/p || https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages 
+| Radhu   || (eo) - plant           || Yes, Merge sparql o/p || https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages || Commons_category || Item || Taxon || Taxon_range_map_image || Image_link || Wikipedia 
 |-
-| Radhu   || activity               || No  || 
+| Radhu   || activity               || No  || Description || Synonym || NA || NA || NA || NA || NA
 |-
-| Shweata || organization           || No, Modify the dictionary structure ||
+| Shweata || organization           || No, Modify the dictionary structure || Country || Description || NA || NA || NA || NA || NA
 |-
-| Shweata || Plant Genus            || No  ||
+| Shweata || Plant Genus            || No  || Genus || Wikidata URL || Wikidata ID || Related Wikidata ID || GRIN ID || Related Images || NA
 |-
-| Talha   || (eo) - compounds       || No  ||
+| Talha   || (eo) - compounds       || NA  || Description || Name || Term || Wikidata ID || Wikidata URL || Synonym || NA
 |-
-| Talha   || plant material history || Need to start  ||
+| Talha   || plant material history || NA  || ID || Term || Wikidata || Description Cat1 || Description Cat2 || NA || NA
 |-
-| Vasant  || plant parts            || NA  ||  
+| Vasant  || plant parts            || NA  || NA || NA || NA || NA || NA || NA || NA  
 |-
-| Vasant  || Genotype               || NA  ||
+| Vasant  || Genotype               || NA  || NA || NA || NA || NA || NA || NA || NA
 |}
