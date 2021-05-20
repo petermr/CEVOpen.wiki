@@ -1,0 +1,29 @@
+{| class="wikitable"
+|+ Intern Dictionaries
+|-
+! Name of Intern !! Dictionary !! SPARQL output requirement
+|-
+| Ambreen || country                || 
+|-
+| Ambreen || geolocation            || 
+|-
+| Giulia  || Plant Gene             || 
+|-
+| Kanishka|| Invasive species       || Yes
+|-
+| Radhu   || (eo) - plant           || Yes
+|-
+| Radhu   || activity               || No
+|-
+| Shweata || organization           || No
+|-
+| Shweata || Plant Genus            || No
+|-
+| Talha   || (eo) - compounds       || 
+|-
+| Talha   || plant material history || 
+|-
+| Vasant  || plant parts            || 
+|-
+| Vasant  || Genotype               || 
+|}
