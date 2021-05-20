@@ -1,29 +1,29 @@
 {| class="wikitable"
 |+ Intern Dictionaries
 |-
-! Name of Intern !! Dictionary !! SPARQL output requirement
+! Name of Intern !! Dictionary !! SPARQL output requirement !! SPARQL O/P link 
 |-
-| Ambreen || country                || 
+| Ambreen || country                || NA  || 
 |-
-| Ambreen || geolocation            || 
+| Ambreen || geolocation            || NA  || 
 |-
-| Giulia  || Plant Gene             || 
+| Giulia  || Plant Gene             || NA  ||
 |-
-| Kanishka|| Invasive species       || Yes
+| Kanishka|| Invasive species       || Yes || https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output 
 |-
-| Radhu   || (eo) - plant           || Yes
+| Radhu   || (eo) - plant           || Yes, Merge sparql o/p || https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages 
 |-
-| Radhu   || activity               || No
+| Radhu   || activity               || No  || 
 |-
-| Shweata || organization           || No
+| Shweata || organization           || No, Modify the dictionary structure ||
 |-
-| Shweata || Plant Genus            || No
+| Shweata || Plant Genus            || No  ||
 |-
-| Talha   || (eo) - compounds       || 
+| Talha   || (eo) - compounds       || No  ||
 |-
-| Talha   || plant material history || 
+| Talha   || plant material history || Need to start  ||
 |-
-| Vasant  || plant parts            || 
+| Vasant  || plant parts            || NA  ||  
 |-
-| Vasant  || Genotype               || 
+| Vasant  || Genotype               || NA  ||
 |}
