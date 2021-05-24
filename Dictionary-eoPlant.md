@@ -1,7 +1,7 @@
 ### Owner : **Radhu Ladani**
 # Dictionary : eoPlant
 ### Dictionary link
-[Find the dictionary eoPlant here](https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant)
+[Find the dictionary eoPlant here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlant/eoPlant.xml)
 
 Creating Dictionary using SPARQL query 
 ##  Procedure
