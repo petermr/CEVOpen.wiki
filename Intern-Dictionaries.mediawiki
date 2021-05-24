@@ -17,9 +17,9 @@
 |-
 | Shweata || organization           || No, Modify the dictionary structure || Country || Description || NA || NA || NA || NA
 |-
-| Shweata || Plant Genus            || No || Genus || Wikidata URL || Wikidata ID || Related Wikidata ID || GRIN ID || Related Images
+| Shweata || Plant Genus            || No, https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/plant_genus_1.xml  || Genus || Wikidata URL || Wikidata ID || Related Wikidata ID || GRIN ID || Related Images
 |-
-| Talha   || (eo) - compounds       || NA || Description || Name || Term || Wikidata ID || Wikidata URL || Synonym 
+| Talha   || (eo) - compounds       || NA, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/sparql_6 || Description || Name || Term || Wikidata ID || Wikidata URL || Synonym 
 |-
 | Talha   || plant material history || NA || ID || Term || Wikidata || Description Cat1 || Description Cat2 || NA 
 |-
