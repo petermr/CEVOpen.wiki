@@ -1,7 +1,7 @@
 ### Owner : **Radhu Ladani**
 # Dictionary : Plant
 ### Dictionary link
-[Find the dictionary Plant here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlant/plant.xml)
+[Find the dictionary Plant here](https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant)
 Creating Dictionary using SPARQL query 
 ##  Procedure
 1. Go to [https://www.wikidata.org/wiki/Wikidata:Main_Page](https://www.wikidata.org/wiki/Wikidata:Main_Page) and click on 'Query Service' at the left column. This will redirect you to Wikidata Query Service page where you can create your SPARQL query.
