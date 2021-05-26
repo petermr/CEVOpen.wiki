@@ -42,6 +42,16 @@ To build a multilingual semantic Atlas of Volatile Phytochemistry.[1]
 ## 3.1. Subgoals
 To build Open Source multiplatform tools which can discover, aggregate, clean, and semantify scholarly documents containing significant amounts of phytochemical VOC[2]s. Documents will contain, extraction and assay of oils, optionally with properties and activities.
 
+## About CEVOpen
+Phytochemistry is the key component of this project and in the main, we will be analysing:
+* compounds (mainly VOC). Includes synonyms, structures, images
+* plants that create VOC/essential oils, again many synonyms, includes images
+* locations where the plant was harvested
+* activities reported for the oils
+* organizations involved
+
+We will be analysing corpora for instances of the above, manually to validate the process and then automatically.
+
 ## 3.2. Tools include:
 * APIs for repositories such as EPMC, biorXiv preprints, and thesis collections.
 * Scrapers for semi-structured sites such as journals
@@ -54,10 +64,6 @@ To build Open Source multiplatform tools which can discover, aggregate, clean, a
 * multilingual annotation (using Wikidata)
 * linking to the Wikidata knowledge graph
 
-## 3.3. Required actions:
-* Coordination of EO-related and general dictionaries - conformance to a common standard.
-* Validation of gold-standard minicorpora (e.g. for training and validating machine learning)
-* If you are interested in contributing to the project on the Machine Learning front, you can take a look at the [[Our-Project-and-Machine-Learning]] page. 
 
 [*] not included in CEVOpen but extensible in future   
 [1] we need an engaging title.  "Atlas" is often extended beyond maps (e.g. Atlas of The Human Body). For example, plantPart is an atlas of the plant. It works for me but may confuse others. Here are some ideas:
@@ -66,6 +72,12 @@ To build Open Source multiplatform tools which can discover, aggregate, clean, a
  But please think creatively.  
 
 [2] Volatile Organic Compound
+
+## 3.3. Required actions:
+* Coordination of EO-related and general dictionaries - conformance to a common standard.
+* Validation of gold-standard minicorpora (e.g. for training and validating machine learning)
+* If you are interested in contributing to the project on the Machine Learning front, you can take a look at the [[Our-Project-and-Machine-Learning]] page. 
+
 
 
 ***
