@@ -1,7 +1,7 @@
 {| class="wikitable"
 |+ Intern Dictionaries
 |-
-! Name of Intern !! Dictionary !! SPARQL output requirement & link !! Dictionary specific 1 !! Dictionary specific 2 !! Dictionary specific 3 !! Dictionary specific 4 !! Dictionary specific 5 !! Dictionary specific 6
+! Name of Intern !! Dictionary !! Updating by SPARQL files and SPARQL output requirement !! Dictionary specific 1 !! Dictionary specific 2 !! Dictionary specific 3 !! Dictionary specific 4 !! Dictionary specific 5 !! Dictionary specific 6
 |-
 | Ambreen || country                || NA  || NA || NA || NA || NA || NA || NA
 |-
@@ -9,21 +9,21 @@
 |-
 | Giulia, Vasant  || Plant Gene     || NA || NA || NA || NA || NA || NA || NA
 |-
-| Kanishka|| Invasive species       || Yes, https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output  || Commons_category || Item || Wikipedia || GRIN_URL || Taxon || Image_link
+| Kanishka|| Invasive species       || https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output  || Commons_category || Item || Wikipedia || GRIN_URL || Taxon || Image_link
 |-
-| Radhu   || (eo) - plant           || Yes, Merge sparql o/p, https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages || Commons_category || Item || Taxon || Taxon_range_map_image || Image_link || Wikipedia 
+| Radhu   || (eo) - plant           || Yes, https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages || Commons_category || Item || Taxon || Taxon_range_map_image || Image_link || Wikipedia 
 |-
 | Radhu   || activity               || No  || Description || Synonym || NA || NA || NA || NA
 |-
-| Shweata || organization           || No, Modify the dictionary structure || Country || Description || NA || NA || NA || NA
+| Shweata || organization           || No || Country || Description || NA || NA || NA || NA
 |-
-| Shweata || Plant Genus            || No, https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/plant_genus_1.xml  || Genus || Wikidata URL || Wikidata ID || Related Wikidata ID || GRIN ID || Related Images
+| Shweata || Plant Genus            || Yes, Remove duplicates https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/raw/sparql_test_without_concatenation.xml || Genus || Wikidata URL || Wikidata ID || Related Wikidata ID || GRIN ID || Related Images
 |-
 | Talha   || (eo) - compounds       || NA, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/sparql_6 || Description || Name || Term || Wikidata ID || Wikidata URL || Synonym 
 |-
 | Talha   || plant material history || NA || ID || Term || Wikidata || Description Cat1 || Description Cat2 || NA 
 |-
-| Vasant  || plant parts            || NA || NA || NA || NA || NA || NA || NA  
+| Vasant  || plant part            || Yes,  || NA || NA || NA || NA || NA || NA  
 |-
 | Vasant  || Genotype               || NA || NA || NA || NA || NA || NA || NA
 |}
