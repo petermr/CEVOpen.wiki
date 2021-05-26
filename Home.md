@@ -4,7 +4,7 @@ Welcome to the CEVOpen wiki! This page outlines the key components of the projec
 ## 1.1. Technology
 ### 1.1.1.(`(py)getpapers`, `ami`)
 - `pygetpapers` is the scraper developed in Python by Ayush Garg. It is based on `getpapers`(https://github.com/ContentMine/getpapers) which was written in Node.js. `pygetpapers` downloads scientific papers, primarily from EuropePMC repository. You can read more about it [here](https://github.com/petermr/pygetpapers)
-- `pyami` (_Needs more documentation. Still a prototype_) is currently being developed by Peter Murray-Rust. The software annotates the paper, updates dictionaries and much more. It is central to our workflow.   
+- `pyami` (_Needs more documentation. Still a prototype_) is currently being developed by Peter Murray-Rust. It's a new Python-based open-source universal reader and analyser for scientific literature. 
 Source code can be found [here](https://github.com/petermr/openDiagram/blob/master/physchem/python/ami_gui.py)
 ### 1.1.2. Dictionaries - Ontologies
   Currently, our projects are based on building dictionaries. Each intern has their own dictionary which is usually relevant to essential oils. The current list is:
@@ -57,7 +57,7 @@ To build a multilingual semantic Atlas of Volatile Phytochemistry.[1]
 ## 3.1. Subgoals
 To build Open Source multiplatform tools which can discover, aggregate, clean, and semantify scholarly documents containing significant amounts of phytochemical VOC[2]s. Documents will contain, extraction and assay of oils, optionally with properties and activities.
 
-## About CEVOpen
+## 3.2. About CEVOpen
 Phytochemistry is the key component of this project and in the main, we will be analysing:
 * compounds (mainly VOC). Includes synonyms, structures, images
 * plants that create VOC/essential oils, again many synonyms, includes images
@@ -67,7 +67,7 @@ Phytochemistry is the key component of this project and in the main, we will be 
 
 We will be analysing corpora for instances of the above, manually to validate the process and then automatically.
 
-## 3.2. Tools include:
+## 3.3. Tools include:
 * APIs for repositories such as EPMC, biorXiv preprints, and thesis collections.
 * Scrapers for semi-structured sites such as journals
 * standardised metadata (e.g. JATS)
@@ -88,7 +88,7 @@ We will be analysing corpora for instances of the above, manually to validate th
 
 [2] Volatile Organic Compound
 
-## 3.3. Required actions:
+## 3.4. Required actions:
 * Coordination of EO-related and general dictionaries - conformance to a common standard.
 * Validation of gold-standard minicorpora (e.g. for training and validating machine learning)
 * If you are interested in contributing to the project on the Machine Learning front, you can take a look at the [[Our-Project-and-Machine-Learning]] page. 
