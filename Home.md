@@ -1,4 +1,4 @@
-Welcome to the CEVOpen wiki!
+Welcome to the CEVOpen wiki! This page outlines the key components of the projects. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of openvirus (https://github.com/petermr/openVirus/wiki). Please feel free to address any of our questions to us! 
 
 # 1. Main components of intern activity:
 ## 1.1. Technology
@@ -17,7 +17,8 @@ Source code can be found [here](https://github.com/petermr/openDiagram/blob/mast
 * Shweata - organizations (e.g. Research Funders, Universities)
 * Countries - Ambreen
 ### 1.1.3. How are the dictionaries created?
-- Most dictionaries are created from Wikidata 
+- Most dictionaries are created from Wikidata SPARQL queries. You can take a look at individual dictionary wiki pages to know more. 
+- You can also refer to this [slide deck](https://drive.google.com/file/d/1SwMzz6mrAc1f9zUG9Lzq3W2QffvxI6sx/view?usp=sharing) to understand the basics. 
 
 
 ## 1.2. Mini-projects
