@@ -1,46 +1,47 @@
 Welcome to the CEVOpen wiki!
 
-## **Main components of intern activity**:
-### Technology
+## 1. Main components of intern activity:
+### 1.1. Technology
 - (getpapers, ami, wikidata/SPARQL) - search
 - dictionaries 
 
-## Mini-projects
+## 1.2. Mini-projects
 - chemotype
 - genotype
 - activities (medicinal)
 - phenotype - invasive species
-
+integration - how these fit together - an atlas
 ***
 
- integration - how these fit together - an atlas
-## Prerequisites
+ 
+## 2. Prerequisites
 Python is essential to run all of our software. Ensure you've installed it before proceeding further. 
-### Install
-1. `pygetpapers` (https://github.com/petermr/pygetpapers)
+### 2.1.Install
+2.1.1. `pygetpapers` (https://github.com/petermr/pygetpapers)  
+
 Run the following command on your command line to install `pygetpapers`
 ```
 pip install git+git://github.com/petermr/pygetpapers
 ```
 If you have trouble installing using this method, you can find alternatives [here](https://github.com/petermr/pygetpapers#6-installation).  
 
-2. `ami_gui.py` 
+2.1.2. `ami_gui.py` 
    - `git clone https://github.com/petermr/openDiagram.git`
    - Though `ami_gui.py` runs on the command line, you will have to make some changes to the source code to point the software to where all the projects [outlined below](https://github.com/petermr/CEVOpen/wiki/Home/#git-clone) lie on your local machine. [PyCharm](https://www.jetbrains.com/pycharm/) is recommended to edit the source code. 
-### `git clone`   
+### 2.2. `git clone`   
 
 The project has gradually expanded and branched out to different research areas. Therefore, our work is dispersed across various different repositories. To run `amigui_py`, you will have to clone the following repositories: 
 - `openVirus` (https://github.com/petermr/openVirus.git)
 - `dictionary`(https://github.com/petermr/dictionary.git)
 - `CEVOpen` (https://github.com/petermr/CEVOpen.git)
 - `openDiagram` (https://github.com/petermr/openDiagram.git)
-# Overall Goal
+# 3. Overall Goal
 To build a multilingual semantic Atlas of Volatile Phytochemistry.[1]
 
-## Subgoals
+## 3.1. Subgoals
 To build Open Source multiplatform tools which can discover, aggregate, clean, and semantify scholarly documents containing significant amounts of phytochemical VOC[2]s. Documents will contain, extraction and assay of oils, optionally with properties and activities.
 
-## Tools include:
+## 3.2. Tools include:
 * APIs for repositories such as EPMC, biorXiv preprints, and thesis collections.
 * Scrapers for semi-structured sites such as journals
 * standardised metadata (e.g. JATS)
@@ -52,7 +53,7 @@ To build Open Source multiplatform tools which can discover, aggregate, clean, a
 * multilingual annotation (using Wikidata)
 * linking to the Wikidata knowledge graph
 
-## Required actions:
+## 3.3. Required actions:
 * Coordination of EO-related and general dictionaries - conformance to a common standard.
 * Validation of gold-standard minicorpora (e.g. for training and validating machine learning)
 
@@ -67,11 +68,11 @@ To build Open Source multiplatform tools which can discover, aggregate, clean, a
 
 ***
 
-## Outreach
+## 4. Outreach
 We've presented our work (mostly of openVirus) at various places including Wikcite, COAR and BarCamp. You can take a look at our [Outreach page](https://github.com/petermr/openVirus/wiki/Outreach). If you're a newbie, taking a look at our presentations is, probably, the best way to get started to understand the pipeline. 
 
 ***
 
-## Code of Conduct
+## 5. Code of Conduct
 All the interns, volunteers and contributors should adhere to the code of conduct, outlined [here](https://www.contributor-covenant.org/version/2/0/code_of_conduct/).
 
