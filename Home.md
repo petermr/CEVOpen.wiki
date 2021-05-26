@@ -1,10 +1,24 @@
 Welcome to the CEVOpen wiki!
 
-## 1. Main components of intern activity:
-### 1.1. Technology
-- (`(py)getpapers`, `ami`) - search
-- dictionaries - Ontologies
-  - wikidata/SPARQL
+# 1. Main components of intern activity:
+## 1.1. Technology
+### 1.1.1.(`(py)getpapers`, `ami`)
+- `pygetpapers` is the scraper developed in Python by Ayush Garg. It is based on `getpapers`(https://github.com/ContentMine/getpapers) which was written in Node.js. `pygetpapers` downloads scientific papers, primarily from EuropePMC repository. You can read more about it [here](https://github.com/petermr/pygetpapers)
+- `pyami` (_Needs more documentation. Still a prototype_) is currently being developed by Peter Murray-Rust. The software annotates the paper, updates dictionaries and much more. It is central to our workflow.   
+Source code can be found [here](https://github.com/petermr/openDiagram/blob/master/physchem/python/ami_gui.py)
+### 1.1.2. Dictionaries - Ontologies
+  Currently, our projects are based on building dictionaries. Each intern has their own dictionary which is usually relevant to essential oils. The current list is:
+* Radhu - oil-producing plants
+* Radhu - biological activities of EOs
+* Kanishka - Invasive plant species
+* Talha - EO compounds
+* Vasant - Plant parts
+* Shweata - Plant Genera
+* Shweata - organizations (e.g. Research Funders, Universities)
+* Countries - Ambreen
+### 1.1.3. How are the dictionaries created?
+- Most dictionaries are created from Wikidata 
+
 
 ## 1.2. Mini-projects
 - chemotype
@@ -31,7 +45,7 @@ If you have trouble installing using this method, you can find alternatives [her
    - Though `ami_gui.py` runs on the command line, you will have to make some changes to the source code to point the software to where all the projects [outlined below](https://github.com/petermr/CEVOpen/wiki/Home/#git-clone) lie on your local machine. [PyCharm](https://www.jetbrains.com/pycharm/) is recommended to edit the source code. 
 ### 2.2. `git clone`   
 
-The project has gradually expanded and branched out to different research areas. Therefore, our work is dispersed across various different repositories. To run `amigui_py`, you will have to clone the following repositories: 
+The project has gradually expanded and branched out to different research areas. Therefore, our work is dispersed across various different repositories. These repositories are where the latest dictionaries, mini-corpora and software are. To run `amigui_py`, you will have to clone (i.e., download it to your local machine) the following repositories: 
 - `openVirus` (https://github.com/petermr/openVirus.git)
 - `dictionary`(https://github.com/petermr/dictionary.git)
 - `CEVOpen` (https://github.com/petermr/CEVOpen.git)
@@ -88,5 +102,5 @@ We've presented our work (mostly of openVirus) at various places including Wikci
 ***
 
 ## 5. Code of Conduct
-All the interns, volunteers and contributors should adhere to the code of conduct, outlined [here](https://www.contributor-covenant.org/version/2/0/code_of_conduct/).
+All the interns, volunteers and contributors should adhere to the code of conduct, outlined [here](https://www.contributor-covenant.org/version/2/0/code_of_conduct/). Basically, it says "be respectable and helpful towards everyone".
 
