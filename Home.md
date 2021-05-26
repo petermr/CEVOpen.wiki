@@ -1,12 +1,32 @@
 Welcome to the CEVOpen wiki!
 
-**Main components of intern activity**:
-* technology - (getpapers, ami, wikidata/SPARQL) - search
-* dictionaries (1 existing dictionary, 1 new dictionary) approx
-* miniproject chemotype, genotype, activities (medicinal) phenotype - invasive species
-* integration - how these fit together - an atlas
+## **Main components of intern activity**:
+### Technology
+- (getpapers, ami, wikidata/SPARQL) - search
+- dictionaries 
 
+## Mini-projects
+- chemotype
+- genotype
+- activities (medicinal)
+- phenotype - invasive species
 
+***
+
+ integration - how these fit together - an atlas
+## Prerequisites
+### Install
+- `pygetpapers` 
+- `ami_gui.py` 
+   - `git clone https://github.com/petermr/openDiagram.git`
+   - Though `ami_gui.py` runs on the command line, you will have to make some changes to the source code to point the software to where all the projects (outlined below)[https://github.com/petermr/CEVOpen/wiki/Home/git-clone] lie on your local machine. 
+### `git clone`   
+
+The project has gradually expanded and branched out to different research areas. Therefore, our work is dispersed across various different repositories. To run `amigui_py`, you will have to clone the following repositories: 
+- `openVirus` (https://github.com/petermr/openVirus.git)
+- `dictionary`(https://github.com/petermr/dictionary.git)
+- `CEVOpen` (https://github.com/petermr/CEVOpen.git)
+- `openDiagram` (https://github.com/petermr/openDiagram.git)
 # Overall Goal
 To build a multilingual semantic Atlas of Volatile Phytochemistry.[1]
 
@@ -29,13 +49,22 @@ To build Open Source multiplatform tools which can discover, aggregate, clean, a
 * Coordination of EO-related and general dictionaries - conformance to a common standard.
 * Validation of gold-standard minicorpora (e.g. for training and validating machine learning)
 
-[*] not included in CEVOpen but extensible in future 
+[*] not included in CEVOpen but extensible in future   
 [1] we need an engaging title.  "Atlas" is often extended beyond maps (e.g. Atlas of The Human Body). For example, plantPart is an atlas of the plant. It works for me but may confuse others. Here are some ideas:
-"Compendium of ..."
-"Semantic Essence of phytochemistry". I like this - it's a play on words. Essence == central meaning, and also volatiles
-But please think creatively.
+- "Compendium of ..."
+- "Semantic Essence of phytochemistry". Essence == central meaning, and also volatiles  
+ But please think creatively.  
 
 [2] Volatile Organic Compound
 
 
+***
+
+## Outreach
+We've presented our work (mostly of openVirus) at various places including Wikcite, COAR and BarCamp. You can take a look at our [Outreach page](https://github.com/petermr/openVirus/wiki/Outreach). If you're a newbie, taking a look at our presentations is, probably, the best way to get started to understand the pipeline. 
+
+***
+
+## Code of Conduct
+All the interns, volunteers and contributors should adhere to the code of conduct, outlined [here](https://www.contributor-covenant.org/version/2/0/code_of_conduct/).
 
