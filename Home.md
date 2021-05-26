@@ -15,11 +15,18 @@ Welcome to the CEVOpen wiki!
 
  integration - how these fit together - an atlas
 ## Prerequisites
+Python is essential to run all of our software. Ensure you've installed it before proceeding further. 
 ### Install
-- `pygetpapers` 
-- `ami_gui.py` 
+1. `pygetpapers` (https://github.com/petermr/pygetpapers)
+Run the following command on your command line to install `pygetpapers`
+```
+pip install git+git://github.com/petermr/pygetpapers
+```
+If you have trouble installing using this method, you can find alternatives [here](https://github.com/petermr/pygetpapers#6-installation).  
+
+2. `ami_gui.py` 
    - `git clone https://github.com/petermr/openDiagram.git`
-   - Though `ami_gui.py` runs on the command line, you will have to make some changes to the source code to point the software to where all the projects (outlined below)[https://github.com/petermr/CEVOpen/wiki/Home/git-clone] lie on your local machine. 
+   - Though `ami_gui.py` runs on the command line, you will have to make some changes to the source code to point the software to where all the projects [outlined below](https://github.com/petermr/CEVOpen/wiki/Home/#git-clone) lie on your local machine. [PyCharm](https://www.jetbrains.com/pycharm/) is recommended to edit the source code. 
 ### `git clone`   
 
 The project has gradually expanded and branched out to different research areas. Therefore, our work is dispersed across various different repositories. To run `amigui_py`, you will have to clone the following repositories: 
