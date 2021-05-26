@@ -1,4 +1,4 @@
-Welcome to the CEVOpen wiki! This page outlines the key components of the projects. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of openvirus (https://github.com/petermr/openVirus/wiki). Please feel free to address any of our questions to us! 
+Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of openvirus (https://github.com/petermr/openVirus/wiki). Please feel free to address any of our questions to us! 
 
 # 1. Main components of intern activity:
 ## 1.1. Technology
