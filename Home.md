@@ -2,8 +2,9 @@ Welcome to the CEVOpen wiki!
 
 ## 1. Main components of intern activity:
 ### 1.1. Technology
-- (getpapers, ami, wikidata/SPARQL) - search
-- dictionaries 
+- (`(py)getpapers`, `ami`) - search
+- dictionaries - Ontologies
+  - wikidata/SPARQL
 
 ## 1.2. Mini-projects
 - chemotype
@@ -56,6 +57,7 @@ To build Open Source multiplatform tools which can discover, aggregate, clean, a
 ## 3.3. Required actions:
 * Coordination of EO-related and general dictionaries - conformance to a common standard.
 * Validation of gold-standard minicorpora (e.g. for training and validating machine learning)
+* If you are interested in contributing to the project on the Machine Learning front, you can take a look at the [[Our-Project-and-Machine-Learning]] page. 
 
 [*] not included in CEVOpen but extensible in future   
 [1] we need an engaging title.  "Atlas" is often extended beyond maps (e.g. Atlas of The Human Body). For example, plantPart is an atlas of the plant. It works for me but may confuse others. Here are some ideas:
