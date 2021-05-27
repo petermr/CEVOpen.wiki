@@ -23,7 +23,7 @@
 |-
 | Talha   || plant material history || NA || ID || Term || Wikidata || Description Cat1 || Description Cat2 || NA 
 |-
-| Vasant  || plant part            || Yes, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart || NA || NA || NA || NA || NA || NA  
+| Vasant  || plant part            || Yes, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart || Description ||  || Name || term || Wikidata URL || Wikidata ID || Synonym
 |-
 | Vasant  || Genotype               || NA || NA || NA || NA || NA || NA || NA
 |}
