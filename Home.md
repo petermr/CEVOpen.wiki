@@ -8,7 +8,7 @@ Welcome to the CEVOpen wiki! This page outlines the key components of the projec
 Source code can be found [here](https://github.com/petermr/openDiagram/blob/master/physchem/python/ami_gui.py)
 ### 1.1.2. Dictionaries - Ontologies
   Currently, our projects are based on building dictionaries. Each intern has their own dictionary which is usually relevant to essential oils. The current list is:
-* Radhu Ladani - oil-producing plants
+* Radhu Ladani - oil-producing plants 
 * Radhu Ladani- biological activities of EOs
 * Kanishka Parashar- Invasive plant species
 * Talha Hasan - EO compounds
