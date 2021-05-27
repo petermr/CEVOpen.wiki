@@ -9,21 +9,21 @@
 |-
 | Giulia, Vasant  || Plant Gene     || NA || NA || NA || NA || NA || NA || NA
 |-
-| Kanishka|| Invasive species       || Yes, https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output  || Commons_category || Item || Wikipedia || GRIN_URL || Taxon || Image_link
+| Kanishka|| Invasive species       || Yes, Merging sparqls, updating https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output  || Commons_category || Item || Wikipedia || GRIN_URL || Taxon || Image_link
 |-
-| Radhu   || (eo) - plant           || Yes, https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages || Commons_category || Item || Taxon || Taxon_range_map_image || Image_link || Wikipedia 
+| Radhu   || (eo) - plant           || Yes, Merging sparqls, updating https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages || Commons_category || Item || Taxon || Taxon_range_map_image || Image_link || Wikipedia 
 |-
 | Radhu   || activity               || No  || Description || Synonym || NA || NA || NA || NA
 |-
-| Shweata || organization           || No || Country || Description || NA || NA || NA || NA
+| Shweata || organization           || Need to change dict structure || Country || Description || NA || NA || NA || NA
 |-
-| Shweata || Plant Genus            || Yes, Remove duplicates https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/raw/sparql_test_without_concatenation.xml || Genus || Wikidata URL || Wikidata ID || Related Wikidata ID || GRIN ID || Related Images
+| Shweata || Plant Genus            || Yes, Remove duplicates with common taxon name https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/raw/sparql_test_without_concatenation.xml || Genus || Wikidata URL || Wikidata ID || Related Wikidata ID || GRIN ID || Related Images
 |-
-| Talha   || (eo) - compounds       || Yes, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/sparql_6 || Description || Name || Term || Wikidata ID || Wikidata URL || Synonym 
+| Talha   || (eo) - compounds       || Yes, updating https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/sparql_6 || Description || Name || Term || Wikidata ID || Wikidata URL || Synonym 
 |-
 | Talha   || plant material history || NA || ID || Term || Wikidata || Description Cat1 || Description Cat2 || NA 
 |-
-| Vasant  || plant part            || Yes, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart || Description ||  || Name || term || Wikidata URL || Wikidata ID || Synonym
+| Vasant  || plant part            || Yes, updating https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart || Description ||  || Name || Term || Wikidata URL || Wikidata ID || Synonym
 |-
 | Vasant  || Genotype               || NA || NA || NA || NA || NA || NA || NA
 |}
