@@ -3,7 +3,7 @@
 ## Introduction:
 - Creating Dictionary using `getpapers` and `ami` query. [Installation of getpapers & ami](https://github.com/petermr/openVirus/wiki/Documentation-of-getpapers-&-ami) 
 - Medicinal plants have been used for many years for therapy and prevention of various human diseases because they have always shown many different biological acitvities (e.g., antimicrobial, antioxidant, anti-inflammatory, anti-cancer). 
-- Objective of this Medicinal Activities mini project is to to create a dictionary consisting of activities of essential oil plant 
+- Objective of this Medicinal Activities mini project is to to create a dictionary consisting of activities of essential oil plant. 
 ## Methods and Methodology:
 
 # Getpapers:
