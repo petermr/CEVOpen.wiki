@@ -8,14 +8,14 @@ Welcome to the CEVOpen wiki! This page outlines the key components of the projec
 Source code can be found [here](https://github.com/petermr/openDiagram/blob/master/physchem/python/ami_gui.py)
 ### 1.1.2. Dictionaries - Ontologies
   Currently, our projects are based on building dictionaries. Each intern has their own dictionary which is usually relevant to essential oils. The current list is:
-* Radhu - oil-producing plants
-* Radhu - biological activities of EOs
-* Kanishka - Invasive plant species
-* Talha - EO compounds
-* Vasant - Plant parts
-* Shweata - Plant Genera
-* Shweata - organizations (e.g. Research Funders, Universities)
-* Countries - Ambreen
+* Radhu Ladani - oil-producing plants
+* Radhu Ladani- biological activities of EOs
+* Kanishka Parashar- Invasive plant species
+* Talha Hasan - EO compounds
+* Vasant Kumar - Plant parts
+* Shweata Hegde - Plant Genera
+* Shweata Hegde - organizations (e.g. Research Funders, Universities)
+* Ambreen Hamadani - country
 ### 1.1.3. How are the dictionaries created?
 - Most dictionaries are created from Wikidata SPARQL queries. You can take a look at individual dictionary wiki pages to know more. 
 - You can also refer to this [slide deck](https://drive.google.com/file/d/1SwMzz6mrAc1f9zUG9Lzq3W2QffvxI6sx/view?usp=sharing) to understand the basics. 
