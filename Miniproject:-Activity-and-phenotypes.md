@@ -12,7 +12,7 @@
 - The command getpapers will initiate the process and -q refers to the query which is to be searched. The query is entered in inverted commas as is done in "**(medicinal activity) AND (essential oil)**". The next element is -o which refers to output directory and the parameter that follows it in the name of the directory which is **eo_activity** in our case. Then, -x -p corresponds to xml and pdf files to be included in our search and -k 100 limits our search to 100 files only. 
 - getpapers used to create corpus of medicinal activities
 
-General code syntax: ````getpapers -q <"project  title "> -o <file name> -x<xml> -p<pdf> -k <number of papers requied>````
+**General code syntax**: ````getpapers -q <"project  title "> -o <file name> -x<xml> -p<pdf> -k <number of papers requied>````
 
 
 **Query code**:
@@ -28,7 +28,7 @@ This helps to build corpus of 92 articles with full text and xml file
 # ami section:
 Ami section which is used to section the research papers into the front, body, back ,floats and groups. Sectioning of downloaded files will create a tree structure for us which will help in exploring the content of the file. Sectioning done using section function of ami .Which runs on command prompt.
 
-General code syntax: `ami -p <cproject> section`
+**General code syntax**: `ami -p <cproject> section`
 
 **Query code**:
 
@@ -37,12 +37,21 @@ General code syntax: `ami -p <cproject> section`
 # ami search: 
 Ami search which search and analysis the terms in your project repository and gives the frequency is terms and the histogram of your corpus.
 
-General code syntax: `ami –p <cprooject><directory> search –dictionary <path>`
+**General code syntax**: `ami –p <cprooject><directory> search –dictionary <path>`
 
 **Query code**:
 
                 ami -p eo_activity search --dictionary activity
+# Search_lib:
+For search_lib, download PAPERS into PROJECTS , find SECTIONS and index with (DICTIONARIES and/or PATTERNS) into a searchable KNOWLEDGEBASE and analyse for new INSIGHTS.
 
+**General code syntax**: `python search_lib.py --dict --sect --proj`
+
+**Query code**:
+
+               python search_lib.py --dict activity --sect introduction --proj activity
+
+               python search_lib.py --dict activity --sect METHOD --proj oil186 
 
 
 ## Result and Discussion: 
@@ -71,5 +80,16 @@ Results are in the form of table , histogram and in the each folder results.
 ![Activity_amiresult](https://user-images.githubusercontent.com/70321942/115182545-c5c01c00-a0f7-11eb-8f20-480aa1c2413d.PNG)
 
 ``FIGURE 5: PLOT OF .SVG FILE``
+
+# Search_lib:
+Results are in the form of matplotlib graph for activity dictionary with corpus `activity` and `oil186`
+
+![Activity](https://user-images.githubusercontent.com/70321942/115184317-33ba1280-a0fb-11eb-995f-596ef57c6569.PNG) 
+
+``FIGURE 6: OUTPUT OF SEARCH_LIB WITH SECTION INTRODUCTION AND MINICORPUS ACTIVITY``
+
+![oil186(METHOD)](https://user-images.githubusercontent.com/70321942/115185288-2a31aa00-a0fd-11eb-9c7b-5ce27c04fb15.png)
+
+``FIGURE 7: OUTPUT OF SEARCH_LIB WITH SECTION METHOD AND MINICORPUS OIL186``
 
 
