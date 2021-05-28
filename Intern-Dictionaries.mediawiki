@@ -1,29 +1,30 @@
 {| class="wikitable"
 |+ Intern Dictionaries
 |-
-! Name of Intern !! Dictionary !! Updating by SPARQL files and SPARQL output requirement !! Dictionary specific 1 !! Dictionary specific 2 !! Dictionary specific 3 !! Dictionary specific 4 !! Dictionary specific 5 !! Dictionary specific 6
+! Intern !! Dictionary !! Attributes !! Attribute Status !! Updating dictionary by SPARQL files
 |-
-| Ambreen || country                || NA  || NA || NA || NA || NA || NA || NA
+| Ambreen Hamadani || country || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| NA<br/>NA<br/>NA<br/>NA<br/>NA<br/>NA<br/>|| Not Available
 |-
-| Ambreen || geolocation            || NA  || Country || Region || City || Latitude || Longitude || Postal Code
+| Ambreen Hamadani || geolocation || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| NC<br/>NC<br/>NC<br/>C<br/>NC<br/>NC<br/>|| https://github.com/petermr/CEVOpen/tree/master/dictionary/geoLocation 
 |-
-| Giulia, Vasant  || Plant Gene     || NA || NA || NA || NA || NA || NA || NA
+| Giulia Arsuffi , Vasant Kumar || Plant Gene || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>|| https://github.com/petermr/CEVOpen/tree/master/dictionary/eoGene 
 |-
-| Kanishka|| Invasive species       || Yes, Merging sparqls, updating https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output  || Commons_category || Item || Wikipedia || GRIN_URL || Taxon || Image_link
+| Kanishka Parashar || Invasive species || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>C<br/>NC<br/>|| Yes, Merging sparqls, updating https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output  
 |-
-| Radhu   || (eo) - plant           || Yes, Merging sparqls, updating https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages || Commons_category || Item || Taxon || Taxon_range_map_image || Image_link || Wikipedia 
+| Radhu Ladani || (eo)–plant || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>NC<br/>C<br/>NC<br/>NC<br/>|| Yes, Merging sparqls, updating https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages 
 |-
-| Radhu   || activity               || No  || Description || Synonym || NA || NA || NA || NA
+| Radhu Ladani || activity || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>NC<br/>NC<br/>||  https://github.com/petermr/CEVOpen/tree/master/dictionary/eoActivity/eo_activity  
 |-
-| Shweata || organization           || Need to change dict structure || Country || Description || NA || NA || NA || NA
+| Shweata Hegde || organization || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>NA<br/>C<br/>NA<br/>NA<br/> || Need to change dict structure https://github.com/petermr/dictionary/tree/main/openVirus20210120/organization  
 |-
-| Shweata || Plant Genus            || Yes, Remove duplicates with common taxon name https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/raw/sparql_test_without_concatenation.xml || Genus || Wikidata URL || Wikidata ID || Related Wikidata ID || GRIN ID || Related Images
+| Shweata Hegde || Plant Genus || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>NC<br/>NC<br/>NC<br/>NC<br/>|| Yes, Remove duplicates with common taxon name https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/raw/sparql_test_without_concatenation.xml 
 |-
-| Talha   || (eo) - compounds       || Yes, updating https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/sparql_6 || Description || Name || Term || Wikidata ID || Wikidata URL || Synonym 
+| Talha Hasan || (eo)-compounds || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>NC<br/>NA<br/>|| Yes, updating https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/sparql_6 
 |-
-| Talha   || plant material history || NA || ID || Term || Wikidata || Description Cat1 || Description Cat2 || NA 
+| Talha Hasan || plant material history || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>NC<br/>NC<br/>|| https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlantMaterialHistory 
 |-
-| Vasant  || plant part            || Yes, updating https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart || Description ||  || Name || Term || Wikidata URL || Wikidata ID || Synonym
+| Vasant Kumar || plant part || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>NC<br/>NC<br/>|| Yes, updating https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart
 |-
-| Vasant  || Genotype               || NA || NA || NA || NA || NA || NA || NA
+| Vasant Kumar || Genotype || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>|| Not Available
 |}
+
