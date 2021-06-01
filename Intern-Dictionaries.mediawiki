@@ -1,29 +1,27 @@
 {| class="wikitable"
 |+ Intern Dictionaries
 |-
-! Intern !! Dictionary !! Attributes !! Attribute Status !! Updating dictionary by SPARQL files
+! Intern !! Dictionary !! Entry attributes !! Attribute Status !! Children entries !! Updating dictionary by SPARQL files
 |-
-| Ambreen Hamadani || country || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/>|| https://github.com/petermr/dictionary/tree/main/openVirus20210120/country
+| Ambreen Hamadani || country || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage|| C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/>C|| . || Synonym problem &#235;ris&#235 delete wikipe url/page same? https://github.com/petermr/dictionary/tree/main/openVirus20210120/country
 |-
-| Ambreen Hamadani || geolocation || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| NC<br/>NC<br/>NC<br/>C<br/>NC<br/>NC<br/>|| https://github.com/petermr/CEVOpen/tree/master/dictionary/geoLocation 
+| Ambreen Hamadani || geolocation || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NA<br/>C<br/>NA<br/>NC<br/>NC|| . || https://github.com/petermr/CEVOpen/tree/master/dictionary/geoLocation 
 |-
-| Giulia, Vasant Kumar || Plant Gene || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>|| https://github.com/petermr/CEVOpen/tree/master/dictionary/eoGene 
+| Giulia, Vasant Kumar || Plant Gene || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC|| . || https://github.com/petermr/CEVOpen/tree/master/dictionary/eoGene 
 |-
-| Kanishka Parashar || Invasive species || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>C<br/>NC<br/>|| Not Updated, Yes, Merging sparqls, updating https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output  
+| Kanishka Parashar || Invasive species || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>C<br/>NC<br/>C|| . || Not Updated, Yes, Merging sparqls, updating https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species/sparql_output  
 |-
-| Radhu Ladani || (eo)–plant || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>NC<br/>C<br/>NC<br/>NC<br/>|| Updated, https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages 
+| Radhu Ladani || (eo)–plant || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NC<br/>NC<br/>Few|| . || Updated, https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant/sparql_output_languages 
 |-
-| Radhu Ladani || activity || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>NC<br/>NC<br/>||  https://github.com/petermr/CEVOpen/tree/master/dictionary/eoActivity/eo_activity  
+| Radhu Ladani || activity || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>NA<br/>Few|| . ||  https://github.com/petermr/CEVOpen/tree/master/dictionary/eoActivity/eo_activity  
 |-
-| Shweata Hegde || organization || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>NA<br/>C<br/>NA<br/>NA<br/> || Need to change dict structure https://github.com/petermr/dictionary/tree/main/openVirus20210120/organization  
+| Shweata Hegde || organization || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NA<br/>C<br/>NA<br/>NA<br/>NC || . || Need to change dict structure https://github.com/petermr/dictionary/tree/main/openVirus20210120/organization  
 |-
-| Shweata Hegde || Plant Genus || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>NC<br/>NC<br/>NC<br/>NC<br/>|| Dropped common taxon name https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/raw/sparql_test_without_concatenation.xml 
+| Shweata Hegde || Plant Genus || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NA<br/>NC<br/>NC<br/>C<br/>C|| related wikidataID, GRIN ID || Dropped common taxon name https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/raw/sparql_test_without_concatenation.xml 
 |-
-| Talha Hasan || (eo)-compounds || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>NC<br/>NA<br/>|| Not Updated, Yes, updating https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/sparql_6 
+| Talha Hasan || (eo)-compounds || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/> Few || . || Not Updated, Yes, updating https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/sparql_6 
 |-
-| Talha Hasan || plant material history || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>NC<br/>NC<br/>|| https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlantMaterialHistory 
+| Talha Hasan || plant material history || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/>C|| . || https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlantMaterialHistory 
 |-
-| Vasant Kumar || plant part || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| C<br/>C<br/>C<br/>C<br/>NC<br/>NC<br/>|| Not Updated, Yes, updating https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart
-|-
-| Vasant Kumar || Genotype || Wiki ID<br/>Wiki URL<br/>Synonym<br/>Description<br/>Taxon<br/>Image|| NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>|| Not Available
+| Vasant Kumar || plant part || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>C<br/>C|| . || Not Updated, Yes, updating https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart
 |}
