@@ -27,7 +27,7 @@ The end result would be a curated `.csv` with stand-off annotation from all anno
     - Essential Oils (EO) produced
     - the associated activity (antimicrobial, antiseptic, antifungal, and so on)
     - the country in which the plant sample was collected
-    - plant part from the EO was obtained  
+    - plant part from which the EO was obtained  
 - We are, however, not validating whether these terms are present in our dictionaries or not.
 - Record your annotations in a `.csv` table. Here is an example:
 ```
