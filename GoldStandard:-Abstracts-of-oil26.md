@@ -1,6 +1,6 @@
-We are devising Gold Standard for future ML works. As a primer, we are doing a fun activity of manually annotating abstracts of papers in oil26 corpus. Specifically, we are scavenging for plants, compounds, activity, country and plant part. 
+We are devising Gold Standard for future work on classification and Machine and Learning. As a primer, we are doing a fun activity of manually annotating abstracts of papers in oil26 corpus. Specifically, we are scavenging for mentions of plants, compounds, activity, country and plant part in the papers.
 
-The end result would be a curated `.csv` with stand-off annotation from all annotators.
+The end result would be a curated `.csv` with stand-off annotation from all annotators. We can, then, compare the annotations to check for agreements.
 
 ## Mini-corpus
 - oil26 (https://github.com/petermr/openDiagram/tree/master/physchem/resources/oil26)
