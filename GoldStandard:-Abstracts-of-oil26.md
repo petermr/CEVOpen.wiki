@@ -1,9 +1,10 @@
-We are matching the term and synonym in English, manually. The end result would be a `.csv` with stand-off annotation.
+We are devising Gold Standard for future ML works. As a primer, we are doing a fun activity of manually annotating abstracts of papers in oil26 corpus. Specifically, we are scavenging for plants, compounds, activity, country and plant part. 
+
+The end result would be a curated `.csv` with stand-off annotation from all annotators.
 
 ## Mini-corpus
 - oil26 (https://github.com/petermr/openDiagram/tree/master/physchem/resources/oil26)
 ## Which dictionaries are we working with?
-You should at least take up 2 dictionaries.
 - `activity`
 - `eoPlant`
 - `plant_part`
