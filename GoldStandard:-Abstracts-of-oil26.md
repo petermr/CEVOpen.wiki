@@ -21,14 +21,25 @@ The end result would be a curated `.csv` with stand-off annotation from all anno
 - Talha
 - Vasant
 
+## Initial annotation (**PMR**)
+
+We are annotating those terms which we would **expect** the system to annotate automatically. We use our own scientific experience and judgment. There is no right or wrong. We do this "blind" to see how well we humans agree. By definition the machine cannot do better than the humans. The degree of agreement between the humans is the "inter-annotator agreement"
+
+If two humans disagree we discuss how to create a rule and then we all agree on this rule. We then encode this rule by:
+* creating a term in the dictionary 
+* creating search rules which the machine must carry out
+
+Any human using the dictionary and following the rules should get the same results as any other. But it's often difficult to write the rules precisely for humans and to encode them for machines. We also expect different agreements for different dictionaries - e.g. a dictionary of binomial plant names will lead to ?better agreement than a dictionary of common taxon names.
+
 ## Instructions:
 - Each one of you will go through individual abstracts, looking for mentions of:
     - plants (Binomial names)
-    - Essential Oils (EO) produced
+    - Essential Oils (EO) produced *PMR: this should be plantCompounds; one oil contains many compounds*
     - the associated activity (antimicrobial, antiseptic, antifungal, and so on)
     - the country in which the plant sample was collected
     - plant part from which the EO was obtained  
-- We are, however, not validating whether these terms are present in our dictionaries or not.
+
+- We are, however, not validating whether these terms are present in our dictionaries or not. 
 - Record your annotations in a `.csv` table. Here is an example:
 ```
 
