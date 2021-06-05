@@ -34,5 +34,9 @@ Results are in the form of table , histogram and in the each folder results.
 
 ![activity_compound](https://user-images.githubusercontent.com/70321942/120888603-cfa1ce00-c616-11eb-912a-414ae1e7103e.PNG)
 ![compound](https://user-images.githubusercontent.com/70321942/120888816-0cba9000-c618-11eb-9f21-e3b94a9d95f4.PNG)
+
+# Potential Findings:
+Carvacrol and Thymol are mainly reported to have anti-microbial and antioxidant activity.
+
 # Problem:
   We wanted to assign specific medicinal activity to essential oil compounds. So we tested minicorpus "activity" with 2 dictionaries named "activity" and "plant_compound". Ami does sectioning of the papers, however unable to give match count section wise. So we are getting query matches with that from introduction and reference sections also.
