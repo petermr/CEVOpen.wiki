@@ -74,7 +74,7 @@ Results of ami section. It sections the papers in the directory.
 
 ![ami_section](https://user-images.githubusercontent.com/70321942/115181967-b5f40800-a0f6-11eb-9a11-126e16277ab2.PNG)
 
-``FIGURE 2: OUTPUT OF ami section`
+``FIGURE 2: OUTPUT OF ami section``
 
 # Ami search:
 Results are in the form of table , histogram and in the each folder results.
