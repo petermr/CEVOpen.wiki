@@ -29,8 +29,10 @@ Results of ami section. It sections the papers in the directory.
 Results are in the form of table , histogram and in the each folder results.
 ![activity](https://user-images.githubusercontent.com/70321942/120888550-6fab2780-c616-11eb-974f-1a97e80d7bfe.PNG)
 ``FIGURE 4: OUTPUT OF AMI SEARCH IN TABLE WITH FREQUENCY``
+
 ``FIGURE 5: PLOT OF .SVG FILE``
+
 ![activity_compound](https://user-images.githubusercontent.com/70321942/120888603-cfa1ce00-c616-11eb-912a-414ae1e7103e.PNG)
 ![compound](https://user-images.githubusercontent.com/70321942/120888816-0cba9000-c618-11eb-9f21-e3b94a9d95f4.PNG)
 # Problem:
-  We wanted to assign specific medicinal activity to essential oil compounds. So we tested minicorpus "activity" with dictionary "plant_compound". Ami does sectioning of the papers but unable to give match count section wise. So we are getting query matches with that from introduction and reference sections also.
+  We wanted to assign specific medicinal activity to essential oil compounds. So we tested minicorpus "activity" with 2 dictionaries named "activity" and "plant_compound". Ami does sectioning of the papers but unable to give match count section wise. So we are getting query matches with that from introduction and reference sections also.
