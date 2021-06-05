@@ -9,7 +9,7 @@ To build ontologies for annotating medicinal activity and essential oil's scient
 
 ## Introduction:
 - Creating Dictionary using `getpapers` and `ami` query. [Installation of getpapers & ami](https://github.com/petermr/openVirus/wiki/Documentation-of-getpapers-&-ami) 
-- Medicinal plants have been used for many years for therapy and prevention of various human diseases because they have always shown many different biological acitvities (e.g., antimicrobial, antioxidant, anti-inflammatory, anti-cancer). 
+- Medicinal plants have been used for many years for therapy and prevention of various human diseases because they have always shown many different biological activities (e.g., antimicrobial, antioxidant, anti-inflammatory, anti-cancer). 
 ## Methods and Methodology:
 
 # Getpapers:
