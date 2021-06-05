@@ -1,7 +1,7 @@
 ## **OWNER: Radhu Ladani**
 ***
 ## Title of the Thesis: 
-To build ontologies for annotating scientific literature in order to mine knowledge about the medicinal activity
+To build ontologies for annotating medicinal activity and essential oil's scientific literature in order to mine knowledge about the activities with specific compounds 
 ## Objective:
 - Development of Activity dictionary to serve as a tool searching and annotating  scientific articles
 - Testing of getpapers; a web scrapper for open-source scientific literature and using it for the creation of a corpus of medicinal activity and essential oils scientific papers
@@ -10,7 +10,6 @@ To build ontologies for annotating scientific literature in order to mine knowle
 ## Introduction:
 - Creating Dictionary using `getpapers` and `ami` query. [Installation of getpapers & ami](https://github.com/petermr/openVirus/wiki/Documentation-of-getpapers-&-ami) 
 - Medicinal plants have been used for many years for therapy and prevention of various human diseases because they have always shown many different biological acitvities (e.g., antimicrobial, antioxidant, anti-inflammatory, anti-cancer). 
-- Objective of this Medicinal Activities mini project is to to create a dictionary consisting of activities of essential oil plant. 
 ## Methods and Methodology:
 
 # Getpapers:
