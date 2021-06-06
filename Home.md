@@ -1,3 +1,5 @@
+Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of openvirus (https://github.com/petermr/openVirus/wiki).  
+
 - [1. Main components of intern activity:](#1-main-components-of-intern-activity)
   - [1.1. Technology](#11-technology)
     - [1.1.1.(`(py)getpapers`, `ami`)](#111pygetpapers-ami)
@@ -18,7 +20,6 @@
   - [4. Outreach](#4-outreach)
   - [5. Code of Conduct](#5-code-of-conduct)- [1. Main components of intern activity:](#1-main-components-of-intern-activity)  
 
-Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of openvirus (https://github.com/petermr/openVirus/wiki).
 # 1. Main components of intern activity:
 ## 1.1. Technology
 ### 1.1.1.(`(py)getpapers`, `ami`)
