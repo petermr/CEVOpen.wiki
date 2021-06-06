@@ -1,3 +1,23 @@
+- [1. Main components of intern activity:](#1-main-components-of-intern-activity)
+  - [1.1. Technology](#11-technology)
+    - [1.1.1.(`(py)getpapers`, `ami`)](#111pygetpapers-ami)
+    - [1.1.2. Dictionaries - Ontologies](#112-dictionaries---ontologies)
+    - [1.1.3. How are the dictionaries created?](#113-how-are-the-dictionaries-created)
+  - [1.2. Mini-projects](#12-mini-projects)
+  - [2. Prerequisites](#2-prerequisites)
+    - [2.1.Install](#21install)
+    - [2.2. `git clone`](#22-git-clone)
+- [3. Overall Goal](#3-overall-goal)
+  - [3.1. Subgoals](#31-subgoals)
+  - [3.2. About CEVOpen](#32-about-cevopen)
+  - [3.3. Tools include:](#33-tools-include)
+  - [3.4. Required actions:](#34-required-actions)
+  - [3.5. Update (2021-06-06):](#35-update-2021-06-06)
+    - [3.5.1. STRATEGY](#351-strategy)
+    - [3.5.2. GOALS](#352-goals)
+  - [4. Outreach](#4-outreach)
+  - [5. Code of Conduct](#5-code-of-conduct)- [1. Main components of intern activity:](#1-main-components-of-intern-activity)  
+
 Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of openvirus (https://github.com/petermr/openVirus/wiki).
 # 1. Main components of intern activity:
 ## 1.1. Technology
