@@ -1,4 +1,4 @@
-Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of openvirus (https://github.com/petermr/openVirus/wiki).  
+Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of [openVirus](https://github.com/petermr/openVirus/wiki).  
 
 - [1. Main components of intern activity:](#1-main-components-of-intern-activity)
   - [1.1. Technology](#11-technology)
@@ -52,10 +52,10 @@ integration - how these fit together - an atlas
 ***
 
  
-## 2. Prerequisites
+# 2. Prerequisites
 Python is essential to run all of our software. Ensure you've installed it before proceeding further. 
-### 2.1.Install
-2.1.1. `pygetpapers` (https://github.com/petermr/pygetpapers)  
+## 2.1.Install
+### 2.1.1. `pygetpapers` (https://github.com/petermr/pygetpapers)  
 
 Run the following command on your command line to install `pygetpapers`
 ```
@@ -63,10 +63,10 @@ pip install git+git://github.com/petermr/pygetpapers
 ```
 If you have trouble installing using this method, you can find alternatives [here](https://github.com/petermr/pygetpapers#6-installation).  
 
-2.1.2. `ami_gui.py` 
+### 2.1.2. `ami_gui.py` 
    - `git clone https://github.com/petermr/openDiagram.git`
    - Though `ami_gui.py` runs on the command line, you will have to make some changes to the source code to point the software to where all the projects [outlined below](https://github.com/petermr/CEVOpen/wiki/Home/#git-clone) lie on your local machine. [PyCharm](https://www.jetbrains.com/pycharm/) is recommended to edit the source code. 
-### 2.2. `git clone`   
+## 2.2. `git clone`   
 
 The project has gradually expanded and branched out to different research areas. Therefore, our work is dispersed across various different repositories. These repositories are where the latest dictionaries, mini-corpora and software are. To run `amigui_py`, you will have to clone (i.e., download it to your local machine) the following repositories: 
 - `openVirus` (https://github.com/petermr/openVirus.git)
@@ -124,11 +124,13 @@ The goal of these 6 months is to consolidate our current dictionaries, corpora, 
 
 ***
 
-## 4. Outreach
+# 4. Outreach
 We've presented our work (mostly of openVirus) at various places including Wikcite, COAR and BarCamp. You can take a look at our [Outreach page](https://github.com/petermr/openVirus/wiki/Outreach). If you're a newbie, taking a look at our presentations is, probably, the best way to get started to understand the pipeline. 
 
 ***
 
-## 5. Code of Conduct
+# 5. Code of Conduct
 All the interns, volunteers and contributors should adhere to the code of conduct, outlined [here](https://www.contributor-covenant.org/version/2/0/code_of_conduct/). Basically, it says "be respectable and helpful towards everyone".
+
+
 
