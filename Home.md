@@ -1,5 +1,4 @@
-Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of openvirus (https://github.com/petermr/openVirus/wiki). Please feel free to address any of our questions to us! 
-
+Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of openvirus (https://github.com/petermr/openVirus/wiki).
 # 1. Main components of intern activity:
 ## 1.1. Technology
 ### 1.1.1.(`(py)getpapers`, `ami`)
@@ -93,7 +92,12 @@ We will be analysing corpora for instances of the above, manually to validate th
 * Validation of gold-standard minicorpora (e.g. for training and validating machine learning)
 * If you are interested in contributing to the project on the Machine Learning front, you can take a look at the [[Our-Project-and-Machine-Learning]] page. 
 
-
+## 3.5. Update (2021-06-06):
+We have a new set of interns joining us. Here we are summarizing goals for the next 6 months: 
+### 3.5.1. STRATEGY
+With the new intake of interns, we are expanding our strategy for the next 6 months. We have been joined by Chaitanya Sharma and Bhavini Malhotra and Sagar Jadhav and we are hoping to appoint another intern (InternX) shortly.
+### 3.5.2. GOALS
+The goal of these 6 months is to consolidate our current dictionaries, corpora, and code, and then to explore how they can be used. We'll think of this as a guide to phytochemistry of essential oils ("Atlas", "Compendium", etc.). Each of you will be creating a specific part of this and/or coordinating and customising it for a wide range of audiences.
 
 ***
 
