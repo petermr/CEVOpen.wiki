@@ -23,6 +23,26 @@ Welcome to the CEVOpen wiki! This page outlines the key components of the projec
 - [5. Code of Conduct](#5-code-of-conduct)
 
 # 1. Main components of intern activity:
+## 1.1 Interns and Roles
+|Interns                             |Dictionary                            |Mini-Project            |Other Roles                              |Date of Joining|Date of Leaving|
+|------------------------------------|--------------------------------------|------------------------|-----------------------------------------|---------------|---------------|
+|Radhu Kantilal Ladani [@Radhu903](https://github.com/Radhu903)     | [eoPlant](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlant/eoPlant.xml), [activity](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoActivity/eo_activity/activity.xml)                  |Medicinal Activity      |[Record keeping](https://github.com/petermr/dictionary/wiki/Meeting-Records)                           |04-01-2021     |30-06-2021     |
+|Kanishka Parashar [@Kanishkaparashar03](https://github.com/Kanishkaparashar03)|[invasive_plant](https://github.com/petermr/CEVOpen/blob/master/dictionary/Invasive_species/invasive_plant.xml)                        |Invasive Species        |                                         |11-01-2021     |30-06-2021     |
+|Talha Hasan [@tlhahsn](https://github.com/tlhahsn)                |[plant_compound](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/plant_compound.xml), [eoplant_material_history](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantMaterialHistory/plant_material_history.xml)|Plant Chemical Compounds|                                         |01-02-2021     |31-07-2021     |
+|Vasant  Kumar [@950vasant](https://github.com/950vasant)            | [eoplant_part](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart/eoplant_part.xml), [gene](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoGene/plant_gene%20Arabidopsis.csv)                     |Plant Genes             |                                         |01-02-2021     |31-07-2021     |
+|Dr. Sagar Sudam Jadhav [@sasujadhav1](https://github.com/sasujadhav1) |                                      |                        |[Dictionary Manager](https://github.com/petermr/CEVOpen/wiki/Intern-Dictionaries)                       |18-05-2021     |31-10-2021     |
+|Chaitanya Kumar [@chaitshar](https://github.com/chaitshar)          |                                      |                        |Record keeping (coding sessions)         |01-06-2021     |01-08-2021     |
+|Bhavani Malhotra [@malhotra-bhavini](https://github.com/malhotra-bhavini)  |                                      |                        |                                         |25-05-2021     |30-09-2021     |
+|Ayush Garg (Volunteer) [@ayush4921](https://github.com/ayush4921)   |                                      |                        |Developing [pygetpapers](https://github.com/petermr/pygetpapers)                                         |               |               |
+|Shweata N. Hegde [@ShweataNHegde](https://github.com/shweataNHegde)     |[organization](https://github.com/petermr/dictionary/blob/main/openVirus20210120/organization/organization.xml), [plant_genus](https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/plant_genus.xml), [ethics_statement](https://github.com/petermr/dictionary/blob/main/ethics_statement_project/results/rake/ethics_statement.xml)                                      | [Ethics Statement](https://github.com/petermr/dictionary/blob/main/ethics_statement_project/ethics_statement_project.md)                       |Project Manager, Record Keeping, [Outreach](https://github.com/petermr/openVirus/wiki/Outreach)|01-06-2021               |01-09-2021               |
+
+## 1.2. Mini-projects
+- chemotype
+- genotype
+- activities (medicinal)
+- phenotype - invasive species
+integration - how these fit together - an atlas
+***
 ## 1.1. Technology
 ### 1.1.1.(`(py)getpapers`, `ami`)
 - `pygetpapers` is the scraper developed in Python by Ayush Garg. It is based on `getpapers`(https://github.com/ContentMine/getpapers) which was written in Node.js. `pygetpapers` downloads scientific papers, primarily from EuropePMC repository. You can read more about it [here](https://github.com/petermr/pygetpapers)
@@ -41,16 +61,6 @@ Source code can be found [here](https://github.com/petermr/openDiagram/blob/mast
 ### 1.1.3. How are the dictionaries created?
 - Most dictionaries are created from Wikidata SPARQL queries. You can take a look at individual dictionary wiki pages to know more. 
 - You can also refer to this [slide deck](https://drive.google.com/file/d/1SwMzz6mrAc1f9zUG9Lzq3W2QffvxI6sx/view?usp=sharing) to understand the basics. 
-
-
-## 1.2. Mini-projects
-- chemotype
-- genotype
-- activities (medicinal)
-- phenotype - invasive species
-integration - how these fit together - an atlas
-***
-
  
 # 2. Prerequisites
 Python is essential to run all of our software. Ensure you've installed it before proceeding further. 
