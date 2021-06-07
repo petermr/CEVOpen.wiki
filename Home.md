@@ -1,23 +1,23 @@
 Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of [openVirus](https://github.com/petermr/openVirus/wiki).  
 
 - [1. Main components of intern activity:](#1-main-components-of-intern-activity)
-  - [1.1. Interns and Roles](#11-11-interns-and-roles)
+  - [1.1 Interns and Roles](#11-interns-and-roles)
   - [1.2. Mini-projects](#12-mini-projects)
 - [2. Technology](#2-technology)
-  - [2.1. (`(py)getpapers`, `ami`)](#21-21pygetpapers-ami)
+  - [2.1.(`(py)getpapers`, `ami`)](#21pygetpapers-ami)
   - [2.2. How are the dictionaries created?](#22-how-are-the-dictionaries-created)
 - [3. Prerequisites](#3-prerequisites)
-  - [3.1. 3.1.Install](#31-31install)
+  - [3.1.Install](#31install)
     - [3.1.1. `pygetpapers` (https://github.com/petermr/pygetpapers)](#311-pygetpapers-httpsgithubcompetermrpygetpapers)
     - [3.1.2. `ami_gui.py`](#312-ami_guipy)
   - [3.2. `git clone`](#32-git-clone)
 - [4. Overall Goal](#4-overall-goal)
   - [4.1. Subgoals](#41-subgoals)
   - [4.2. About CEVOpen](#42-about-cevopen)
-  - [4.3. Required actions:](#43-required-actions)
-  - [4.4. Update (2021-06-06):](#44-update-2021-06-06)
-    - [4.4.1. Goals and Objectives](#441-goals-and-objectives)
-    - [4.4.2. Roles](#442-roles)
+  - [4.4. Required actions:](#44-required-actions)
+  - [4.5. Update (2021-06-06):](#45-update-2021-06-06)
+    - [4.5.1. Goals and Objectives](#451-goals-and-objectives)
+    - [4.5.2. Roles](#452-roles)
 - [5. Meeting Records](#5-meeting-records)
   - [5.1. Biweekly Meetings](#51-biweekly-meetings)
   - [5.2. Coding Sessions](#52-coding-sessions)
@@ -158,6 +158,3 @@ We've presented our work (mostly of openVirus) at various places including Wikci
 
 # 7. Code of Conduct
 All the interns, volunteers and contributors should adhere to the code of conduct, outlined [here](https://www.contributor-covenant.org/version/2/0/code_of_conduct/). Basically, it says "be respectable and helpful towards everyone".
-
-
-
