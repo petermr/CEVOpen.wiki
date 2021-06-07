@@ -1,10 +1,10 @@
 Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of [openVirus](https://github.com/petermr/openVirus/wiki).  
 
 - [1. Main components of intern activity:](#1-main-components-of-intern-activity)
-  - [1.1. 1.1 Interns and Roles](#11-11-interns-and-roles)
+  - [1.1. Interns and Roles](#11-11-interns-and-roles)
   - [1.2. Mini-projects](#12-mini-projects)
 - [2. Technology](#2-technology)
-  - [2.1. 2.1.(`(py)getpapers`, `ami`)](#21-21pygetpapers-ami)
+  - [2.1. (`(py)getpapers`, `ami`)](#21-21pygetpapers-ami)
   - [2.2. How are the dictionaries created?](#22-how-are-the-dictionaries-created)
 - [3. Prerequisites](#3-prerequisites)
   - [3.1. 3.1.Install](#31-31install)
