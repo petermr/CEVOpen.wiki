@@ -6,7 +6,9 @@ Dictionary can be find here: https://github.com/petermr/CEVOpen/tree/master/dict
 - Dictionary Created: by using SPARQL query.
 - Motivation and goals: the motive is to create a dictionary containing information of plant invasive species across the globe, giving a brief description about the plant like- geographical location, synonyms etc. Further the dictionary content can be co-related to other dictionaries to extend the information and enhance knowledge such as- to find out the phytochemicals present in those plants and their effect.
 - What I did and why: At beginning I started studying about invasive plant their impact on the native plant. Then I downloaded a list of around 460 plant invasive species by using GISD database. Then I found wikidataID for each plant manually and created a sparql query to create a dictionary invasive_plant (Invasive_species). This was followed up by generating a minicorpora 'invasive' containing around 100 papers downloaded by using pygetpapers as tool. My later motive was to extract information from the downloaded plant.
-- What did not work: Being new in the field. I faced 
+- What did not work (problems or hurdles i faced): Being new in the field of computational biology. I faced difficulty in running software and write commands to run them. But yes by the time, it became easy and comfortable to work.
+- What i hope to do: I aim to co- relate the invasive plant species with the chemical compound find in them.
+ 
 
 ## Procedure:
 1. Go to wikidata query page: https://query.wikidata.org/ and create SPARQL query.
