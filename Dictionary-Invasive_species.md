@@ -3,7 +3,8 @@
 ## Dictionary link: 
 Dictionary can be find here: https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species
 ## Overview:
-Created using SPARQL query
+- Dictionary Created: by using SPARQL query.
+
 ## Procedure:
 1. Go to wikidata query page: https://query.wikidata.org/ and create SPARQL query.
 2. Run SPARQL query using following command
