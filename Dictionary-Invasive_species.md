@@ -79,4 +79,15 @@ amidict -vv --dictionary invasive_plants --directory plantinvasivespecies --inpu
 ### Shweata: Kanishka found GISD property in Wikidata. Here is a query I wrote to get plant invasive species using that property. 
 https://query.wikidata.org/#%23Cats%0ASELECT%20%3Fitem%20%3FitemLabel%20%3FGISD%20%3FGRIN%0AWHERE%20%0A%7B%0A%20%20%3Fitem%20wdt%3AP31%20wd%3AQ16521%20.%0A%20%20%3Fitem%20wdt%3AP105%20wd%3AQ7432%20.%0A%20%20%3Fitem%20wdt%3AP1421%20%3FGRIN%20.%0A%20%20%3Fitem%20wdt%3AP5626%20%3FGISD%20.%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22%5BAUTO_LANGUAGE%5D%2Cen%22.%20%7D%0A%7D
 
+### GISD Database:
+A list of around 460 plant invasive species was downloaded from the gisd database http://www.iucngisd.org/gisd/ . Mentioned species were then used to write a sparql query by manually finding their wikidataID.
+
+### Miniproject: Plant invasive species
+The project includes developing a minicorpora 'invasive' that has around 100 paper downloaded by using 'pygetpapers' and creating sections of the downloaded paper by using 'ami'.
+Link to the minicorpora: https://github.com/petermr/CEVOpen/tree/master/minicorpora
+
+### Search_lib: this tool was developed to extract information from the created minicorpora.
+Link to run search_lib and know more about it: https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib
+
+
 Currently, there are 187 Wikidata Items. 
