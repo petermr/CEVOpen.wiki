@@ -4,12 +4,20 @@ The end result would be a curated `.csv` with stand-off annotation from all anno
 
 ## Mini-corpus
 - oil26 (https://github.com/petermr/openDiagram/tree/master/physchem/resources/oil26)
-## Which dictionaries are we working with?
+## Dictionaries and the criteria:
 - `activity`
 - `eoPlant`
+All terms in the dictio
+    - should contain two words (the genus and the species name)
+    - usually Italicized 
+    - first word (i.e., the genus name) is sometimes abbreviated
+    - doesn't include common name, synonymns, family names etc. 
+    - doesn't consider only if the genus name is present
 - `plant_part`
 - `eoPlant_compound`
 - `country`
+    - Has ISO codes
+    - No regions, cities, geographical location, etc.
 
 ## Annotators
 - Bhavini
