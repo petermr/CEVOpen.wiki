@@ -8,17 +8,14 @@ The end result would be a curated `.csv` with stand-off annotation from all anno
 - `activity`
 - `eoPlant`
 All terms in the dictio
-    - should contain two words (the genus and the species name)
-    - usually Italicized 
-    - first word (i.e., the genus name) is sometimes abbreviated
-    - doesn't include common name, synonymns, family names etc. 
-    - doesn't consider only if the genus name is present
+
 - `plant_part`
 - `eoPlant_compound`
 - `country`
-    - Has ISO codes
-    - No regions, cities, geographical location, etc.
-
+   
+## Criteria
+When you are annotating these are the foll
+### `eoplant`
 ## Annotators
 - Bhavini
 - Chaitanya
