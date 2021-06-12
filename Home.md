@@ -1,4 +1,4 @@
-Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of this repository, and of [openVirus](https://github.com/petermr/openVirus/wiki).  
+Welcome to the CEVOpen wiki! This page outlines the key components of the project. It's intentionally kept short. If you wish to know more, you can browse through the wiki pages of CEVOpen and [openVirus](https://github.com/petermr/openVirus/wiki).  
 
 - [1. Main components of intern activity:](#1-main-components-of-intern-activity)
   - [1.1 Interns and Roles](#11-interns-and-roles)
@@ -6,6 +6,7 @@ Welcome to the CEVOpen wiki! This page outlines the key components of the projec
 - [2. Technology](#2-technology)
   - [2.1.(`(py)getpapers`, `ami`)](#21pygetpapers-ami)
   - [2.2. How are the dictionaries created?](#22-how-are-the-dictionaries-created)
+  - [2.3. Reporting Errors](#23-reporting-errors)
 - [3. Prerequisites](#3-prerequisites)
   - [3.1.Install](#31install)
     - [3.1.1. `pygetpapers` (https://github.com/petermr/pygetpapers)](#311-pygetpapers-httpsgithubcompetermrpygetpapers)
@@ -66,7 +67,39 @@ Source code can be found [here](https://github.com/petermr/openDiagram/blob/mast
 
 ## 2.2. How are the dictionaries created?
 - Most dictionaries are created from Wikidata SPARQL queries. You can take a look at individual dictionary wiki pages to know more. 
-- You can also refer to this [slide deck](https://drive.google.com/file/d/1SwMzz6mrAc1f9zUG9Lzq3W2QffvxI6sx/view?usp=sharing) to understand the basics. 
+- You can also refer to this [slide deck](https://drive.google.com/file/d/1SwMzz6mrAc1f9zUG9Lzq3W2QffvxI6sx/view?usp=sharing) to understand the basics.
+ 
+## 2.3. Reporting Errors
+
+When you have problems please try to be as constructive and informative as possible.
+Mailing developers (PMR or Ayush) with "It doesn't work, please tell me what to do" is not only useless.   
+
+**RULE**. No one can fix your bug unless you describe it. So, describe it:
+- What are you trying to do? In precise terms:
+"I am searching corpus X using program Y according to instructions Z"
+- What is your environment?"
+"I am on a Windows 10 machine with 16 GB RAM"
+- Is this a new problem?
+"No, it has just appeared today". It worked yesterday
+- Can you reproduce it?
+Yes. DO OTHER PEOPLE REPRODUCE THE SAME ERROR?
+- what did you do?
+I ran myprog on the command line
+```
+myprog -boo mydata.dat
+```
+- what happened?
+I immediately got this stack trace:
+```
+<output>
+<stack trace goes here>
+```
+- ONLY use screenshots when it's a graphical program. Never use photographs.
+- Were there any other messages?
+```
+"cannot find data file:" myfile.dat
+```
+
  
 # 3. Prerequisites
 Python is essential to run all of our software. Ensure you've installed it before proceeding further. 
