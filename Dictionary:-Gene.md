@@ -173,3 +173,7 @@ https://github.com/petermr/CEVOpen/tree/master/dictionary/eoGene
 # Issues
 
 For all instances, gene name = locus name. Many genes have multiple names, either because of the family they belong to or because they changed names when a new genome version was released. We'll need to either find a way to integrate common name (e.g. AT5G47500 will show up as PME5 in papers, unless the authors mention the locus in the Materials and Methods section). Maybe we can just use regex for that?
+
+### Collaborator : Vasant and Sagar
+
+# To create plant gene dictionary we have selected few plants such as _A. thaliana, M. domestica ,E. grandis , V. vinifera_
