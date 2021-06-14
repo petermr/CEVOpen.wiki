@@ -1,6 +1,6 @@
 ## Owner: Vasant Kumar
 
-### Aim: Creating Dictionary `plant_part `using SPARQL query.
+## Aim: Creating Dictionary `plant_part `using SPARQL query.
 
 ## Steps:
 - Follow this link https://www.wikidata.org/wiki/Wikidata:Main_Page and click on the 'Query Service' visible a the left column. 
@@ -98,4 +98,8 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 
 - Uploaded on Github
 - The dictionary contains  WikidataID, wikidataURL, description, etc.
+- Removed the unecessary terms that were present.
+ 
+## Aim : To run ami search for the dictionary plant_part
+- 
  
