@@ -1,6 +1,6 @@
 # Owner
 
-Talha
+Vasant
 
 # Collaborators
 
@@ -177,3 +177,10 @@ For all instances, gene name = locus name. Many genes have multiple names, eithe
 ### Collaborator : Vasant and Sagar
 
 # To create plant gene dictionary we have selected few plants such as _A. thaliana, M. domestica ,E. grandis , V. vinifera_
+- All the locus Ids were provided by Gita mam in the XL sheet format
+
+## _A. thaliana_
+- To get synonyms for the _A. thaliana_ for different locus Id I used `https://www.arabidopsis.org/` this website.
+- Uploaded the csv file on git hub ` https://github.com/petermr/CEVOpen/blob/master/dictionary/eoGene/plant_gene%20Arabidopsis.csv`
+## _M. domestica ,E. grandis_
+- Information of synonyms were retireved using different literature `https://github.com/petermr/CEVOpen/tree/master/dictionary`
