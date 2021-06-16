@@ -95,5 +95,8 @@ Link to the minicorpora: https://github.com/petermr/CEVOpen/tree/master/minicorp
 ### Search_lib: this tool was developed to extract information from the created minicorpora.
 Link to run search_lib and know more about it: https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib
 
+### ami_gui.py: this tool is developed to etract information present in the papers downloaded by using pygetpapers. The tools helps to retrieve information from the various sections of paper published.
+- the extracted data from the 'invasive' minicorpora of dictionary Invasive Species - https://drive.google.com/file/d/1gj5HFqptXdUvhOqj7C5Bz15CQHr_cohB/view?usp=sharing
+
 
 Currently, there are 187 Wikidata Items. 
