@@ -101,5 +101,11 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 - Removed the unecessary terms that were present.
  
 ## Aim : To run ami search for the dictionary plant_part
-- 
+- For this dictionary we are searching in the plantpart corpus.
+- To do ami search ,this directory was used using plant_part dictionary ami -p plantpart search --dictionary plant_part.
+- After running the code on cmd the HTML documents were created in the minicorpora/plantpart folder and all the papers were classified according to _plantpart_ .
+
+
+
+
  
