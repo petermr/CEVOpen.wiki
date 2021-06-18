@@ -1,5 +1,5 @@
 # Meeting Record 1
-### Date: 2021-06-01
+### Date: June 1 2021
 ### Participants: PMR, Shweata, Chaitanya, Sagar, Radhu
 ### Key Points
 - Changes were made to [`ami_gui.py`](https://github.com/petermr/openDiagram/blob/master/physchem/python/ami_gui.py) and `search_lib.py` in order to add functionality to the pre-existing code.
@@ -13,7 +13,7 @@
 - Chaitanya: Explore `pygetpapers`
 
 # Meeting Record 2
-### Date: 2021-06-07
+### Date: June 7 2021
 ### Attendees: PMR, Kanishka, Radhu, Sagar, Shweata, Bhavini, Chaitanya, Vasant
 ### Key Points: 
 - For those interns, whose internship is about to come to an end, focus on your deliverables and thesis. Also, prepare a 2-3 minute video presentation explaining your mini project /literature for interns who join us in the future(Keep it simple, so that it can be understood easily by people from all domains).   
@@ -29,5 +29,9 @@
 ### TODO: 
 - Improve documentation of pyami. Emphasis on debugging. 
 - Jupyter Notebooks can come in handy for the machine learning project. Merits: Ease of packaging. 
- 
+# Meeting Record 3
+### Date : June 16 2021
+### Participants : Shweata, Bhavini, Ayush, Radhu, Sagar
+### Key Points :- 
+- Code review of ethic statements named entity recognition miniproject using spacy by Shweata. Debugging and logging of the code was performed. Docstrings were added to improve documentation. 
 
