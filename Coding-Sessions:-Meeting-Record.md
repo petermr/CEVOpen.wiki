@@ -31,7 +31,7 @@
 - Jupyter Notebooks can come in handy for the machine learning project. Merits: Ease of packaging. 
 # Meeting Record 3
 ### Date : June 16 2021
-### Participants : Shweata, Bhavini, Ayush, Radhu, Sagar
+### Participants : Shweata, Bhavini, Ayush, Radhu, Sagar, PMR
 ### Key Points :- 
 - Code review of ethic statements named entity recognition miniproject using spacy by Shweata. Debugging and logging of the code was performed. Docstrings were added to improve documentation. 
 
