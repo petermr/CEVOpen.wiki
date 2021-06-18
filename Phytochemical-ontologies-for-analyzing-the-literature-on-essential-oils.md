@@ -457,43 +457,77 @@ The most fundamental output is the complete data table. It is a rectangular tabl
 
 The co-occurrence of ami search results provides numerical values associated with each entity in our objective and the graphical relationships between them, which aids us in addressing scientific questions from the open-access literature as followed.
 
-•	To determine the most commonly encountered activity associated with essential oil compounds, we create a graphical representation of the data from the ami search co-occurrence result.
+   - To determine the most commonly encountered activity associated with essential oil compounds, we create a graphical representation of the data from the ami search co-occurrence result.
+   
+   ![image](https://user-images.githubusercontent.com/70321942/122555045-662eb000-d057-11eb-9535-e05b97ab06a9.png)
+
+``Figure 11: Comparative visualization of medicinal activity with essential oil compounds``
+
+According to the graph above, the medicinal activities ‘antioxidant’ and ‘antimicrobial’ are associated with the essential oil compounds 'thymo', 'carvacrol', and 'caryophyllene' in open scientific literature.
+
+   - To identifies which essential oil plants are associated with specific activities, we create a graphical representation of the data from the ami search co-occurrence result.
+
+   ![image](https://user-images.githubusercontent.com/70321942/122555216-a0984d00-d057-11eb-8202-123254b07e96.png)
+
+``Figure 12: Comparative visualization of medicinal activity with essential oil plants``
+
+According to the graph above, the essential oil plants _'Origanum vulgar'_, _'Rosmarinus officinalis'_, _'Ocimum basilicum'_ mostly consist the medicinal activities such as 'antioxidant' and 'antimicrobial'.
+
+   - To identifies which essential oil plants are associated with specific essential oil compounds, we create a graphical representation of the data from the ami search co-occurrence result.
  
-Figure 16: Comparative visualization of medicinal activity with essential oil compounds
-According to the graph above, the medicinal activities ‘antioxidant’ and ‘antimicrobial’ are associated with the essential oil compounds ‘thymo’, ‘carvacrol’, and ‘caryophyllene’ in open scientific literature.
+   ![image](https://user-images.githubusercontent.com/70321942/122555339-cd4c6480-d057-11eb-9bda-d3092c4c4b95.png)
 
+``Figure 13: Comparative visualization of  essential oil plants with essential oil compounds``
 
+According to the graph above, the essential oil plants _'Origanum vulgar'_, _'Rosmarinus officinalis'_, _' Ocimum basilicum'_ mostly associated with the compound of the essential oil 'thymo', 'carvacrol'.
 
+   - To find out exactly which plants are the most common and in which countries they are most likely to occur.
 
-
-
-
-•	To identifies which essential oil plants are associated with specific activities, we create a graphical representation of the data from the ami search co-occurrence result.
+   ![image](https://user-images.githubusercontent.com/70321942/122555594-1b616800-d058-11eb-941c-010ca073f148.png)
  
-Figure 17: Comparative visualization of medicinal activity with essential oil plants
-According to the graph above, the essential oil plants ‘Origanum vulgar’, ‘Rosmarinus officinalis’, ‘Ocimum basilicum’ mostly consist the medicinal activities such as ‘antioxidant’ and ‘antimicrobial’.
+``Figure 14: Comparative visualization of  essential oil plants with the countries``
 
+According to the graph above, the essential oil plants _' Origanum vulgar'_, _'Rosmarinus officinalis'_, _' Ocimum basilicum'_ mostly occur in the countries such as 'China', 'India' and 'Turkey' which mentioned in the open scientific literature.
 
+   ![image](https://user-images.githubusercontent.com/70321942/122556403-12bd6180-d059-11eb-9c5d-cacf044252c1.png)
 
+``Figure 15: Medicinal Activities observed in the mini corpus of the open scientific literature``
 
+This graph gives an insight into the total medicinal activities present in the mini corpus of open access scientific literature. From the above graphs, we state the antioxidant and antimicrobial activity is  19.2 % and 15.7 % respectively while antifungal and anti-inflammatory activity is  13.5 % and 11.8% respectively in the overall mini corpus. Other activities are also observed but it is present in very less amount.
 
-
-
-•	To identifies which essential oil plants are associated with specific essential oil compounds, we create a graphical representation of the data from the ami search co-occurrence result.
+   ![image](https://user-images.githubusercontent.com/70321942/122556519-3e404c00-d059-11eb-8ce4-f0ba47742c67.png)
  
-Figure 18: Comparative visualization of  essential oil plants with essential oil compounds
-According to the graph above, the essential oil plants ‘Origanum vulgar’, ‘Rosmarinus officinalis’, ‘Ocimum basilicum’ mostly associated with the compound of the essential oil ‘thymo’, ‘carvacrol’.
+``Figure 16: Plant compounds observed in the mini corpus of the open scientific literature``
 
+This graph gives an insight into the total essential oil compound present in the mini corpus of open access scientific literature. From the above graphs, we state the carvacrol and thymol are 11.9% and 11.5% respectively while caryophyllene and p-cymene are 9.9% and 8.6 % respectively in the overall mini corpus. Other essential oil compounds are also observed but it is present in very less amount.
 
+   ![image](https://user-images.githubusercontent.com/70321942/122556593-5617d000-d059-11eb-99a4-977df42b507a.png)
 
+``Figure 17: Essential oil plants observed in the mini corpus of the open scientific literature``
 
+This graph gives an insight into the total essential oil plants present in the mini corpus of open access scientific literature. From the above graphs, we state the _Rosmarinus officinalis_ and _Origanum vulgar _is  15.7% and 11.2% respectively while _Thymus vulgaris_ and is _Ocimum basilicum_ 10.3% and 10.2  respectively in the overall mini corpus. Other essential oil plants are also observed but it is present in very less amount.
 
-
-
-•	To find out exactly which plants are the most common and in which countries they are most likely to occur
+   ![image](https://user-images.githubusercontent.com/70321942/122556732-7c3d7000-d059-11eb-93a3-12a4c9a41fc6.png)
  
-Figure 19: Comparative visualization of  essential oil plants with the countries
-According to the graph above, the essential oil plants ‘Origanum vulgar’, ‘Rosmarinus officinalis’, ‘Ocimum basilicum’ mostly occur in the countries such as ‘China’, `India` and ‘Turkey’ which mentioned in the open scientific literature.
+``Figure 18: Countries observed in the mini corpus of the open scientific literature``
+
+This graph gives an insight into the total countries where essential oil plants occur and this data are present in the mini corpus of open access scientific literature. From the above graphs, we state the China and India are 13.7% and 11.1% respectively while the United States and Italy are 6.4 % and 5.6%  respectively in the overall mini corpus. Other countries where essential oil plants occur are also observed but it is present in very less amount.
+
+## 4.2 Discussion 
+
+The results interpreted describes antioxidant, antimicrobial activities of various essential oil compounds like thymol which is responsible to improve digestion and attenuates respiratory problems, carvacrol is found to have the most potent anti-microbial and anti-inflammatory properties. Based on our searches and results the interpretation of different compounds usually results to have many hits several times. Thus it is of utmost importance to know the application range of these compounds. _Organum vulgar_ which is most suitable as a flavoring compound to many dishes is found to have abundant medicinal activity and anti-oxidant activity. Similarly,_Rosmarinus officinalis_ and _Occimum bacilicum_ are also relevant to oregano. It is also suggested that essential oil compounds like carvacrol, thymol which are mentioned in the first graph are associated with the compounds mentioned in the second draft. Thus, it can be discussed that all these essential oil compounds are stronger and have the most significant properties to solve many therapeutics issues to treat human diseases. The major countries where some of these oil compounds occur are China, India, Turkey. However, this information is available in the open scientific literature for future studies.
+
+# CHAPTER 5: CONCLUSION 
+
+Ontologies for phytochemicals were developed based on the literature, with a particular emphasis on essential oil compounds from plants. This was possible because a dictionary search was created to analyse scientific literature, and to solve this problem, a corpus of medicinal activity of essential oil compounds was created, and all methods were performed and appropriate results were determined with the assistance of getpapers. The project's major findings are based on open source literature on essential oil compounds and their medicinal properties.
+
+
+
+
+
+
+ 
+
 
 
 
