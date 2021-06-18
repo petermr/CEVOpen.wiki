@@ -10,7 +10,7 @@ https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5
 </ack>
 ```
 
-## 2. Flattening the `XML` into text format for readability. 
+## 2. Further we flattened the `XML` into text format for readability. 
 https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5454990/sections/2_back/0_ack.txt
 ## 3. We have 2 major problem statements:  
 - Not all sections are labelled with universally accepted vocabulary. 
@@ -19,10 +19,10 @@ https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5
  - We plan on extracting keywords and phrases using NLTK rake. We create a bag of words and tf-idf representation of the data. We manually agree on the labels we want to use for topic modelling. https://en.wikipedia.org/wiki/Tf%E2%80%93idf 
  - We want to work with different tools and libraries in python and discover the tools which serves our purpose best. 
 ## 5. Tools: 
- - Scikit-learn clustering models 
- - gensim 
- - countvectorizer 
- - tf-idf
- - LDA 
- - cosine similarity 
- - spacy 
+ - Scikit-learn clustering models https://scikit-learn.org/stable/modules/clustering.html
+ - gensim https://pypi.org/project/gensim/
+ - countvectorizer https://www.geeksforgeeks.org/using-countvectorizer-to-extracting-features-from-text/
+ - tf-idf https://en.wikipedia.org/wiki/Tf%E2%80%93idf 
+ - LDA https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation
+ - cosine similarity https://en.wikipedia.org/wiki/Cosine_similarity
+ - spacy  https://spacy.io/models#conventions
