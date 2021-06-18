@@ -18,6 +18,7 @@ https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5
 ## 4. Goals 
  - We plan on extracting keywords and phrases using NLTK rake. We create a bag of words and tf-idf representation of the data. We manually agree on the labels we want to use for topic modelling. https://en.wikipedia.org/wiki/Tf%E2%80%93idf 
  - We want to work with different tools and libraries in python and discover the tools which serves our purpose best. 
+ - Create a robust open access knowledge resource for invasive plant species and aromatic plants. 
 ## 5. Tools: 
  - Scikit-learn clustering models https://scikit-learn.org/stable/modules/clustering.html
  - gensim https://pypi.org/project/gensim/
@@ -26,3 +27,4 @@ https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5
  - LDA https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation
  - cosine similarity https://en.wikipedia.org/wiki/Cosine_similarity
  - spacy  https://spacy.io/models#conventions
+ - Jupyter Notebook for ease of collaboration, documentation and packaging.  
