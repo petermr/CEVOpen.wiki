@@ -1,6 +1,7 @@
 We are devising Gold Standard for future work on classification and Machine and Learning. As a primer, we are doing a fun activity of manually annotating abstracts of papers in oil26 corpus. Specifically, we are scavenging for mentions of plants, compounds, activity, country and plant part in the papers.
 
 The end result would be a curated `.csv` with stand-off annotation from all annotators. We can, then, compare the annotations to check for agreements.
+This is a blinded experiment, meaning each annotator will go off annotate individually without helping each other. We will agree on a date to publish all of our annotations. 
 
 ## Mini-corpus
 - oil26 (https://github.com/petermr/openDiagram/tree/master/physchem/resources/oil26)
@@ -9,8 +10,9 @@ The end result would be a curated `.csv` with stand-off annotation from all anno
 - Should contain: 
     - Two words (usually in Italics) with first word abbreviated, sometimes
 - Will not include:
-    - common name, synonymns, family names etc. 
+    - common name, synonyms, family names etc. 
     - only genus name
+Note: You might want to spend time understanding the hierarchy of organism classification before the exercise.  
 ### `plant_part`
 - Will include: 
     - plant parts like root, rhizome, leaf, stem, flower, seed, etc. in English language
@@ -23,7 +25,7 @@ The end result would be a curated `.csv` with stand-off annotation from all anno
     - compounds likely created by a plant
 - Will not include: 
     - Not generic (i.e., not sugar, amino acid, etc.)
-Note: Essential oil is, sometimes, combination of different plant compounds. 
+Note: Essential oil is, sometimes, a combination of different plant compounds. 
 ### `country`
 - Will include:
     - countries with ISO codes
