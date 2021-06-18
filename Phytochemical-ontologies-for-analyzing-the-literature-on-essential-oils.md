@@ -1,5 +1,5 @@
 # OBJECTIVES
-The present research work entitled **“Phytochemical ontologies for analyzing the literature on essential oils”** was conducted remotely at the National Institute of Plant Genome Research (NIPGR), New Delhi, India with the following objectives:
+The present research work entitled **"Phytochemical ontologies for analyzing the literature on essential oils"** was conducted remotely at the National Institute of Plant Genome Research (NIPGR), New Delhi, India with the following objectives:
 - To establish a dictionary that can be used to search for annotated scientific literature.
 - To formulate a corpus of medicinal activity and essential oils by utilizing the getpapers toolkit, which is a web scraper for open-source scientific literature.
 - To get the possible insights from the open scientific literature regarding the association between the various essential oil plants and compounds with their medicinal activity.
@@ -8,15 +8,15 @@ To manage and resolve the critics in the open-source literature that is availabl
 
 The rationale of this project is to make information accessible to the community in an uncomplicated and coherent manner. In the OpenNotebook philosophy, we used GitHub as a storage portal, where all work is accomplished as OpenNotebookScience, where all activities are completely transparent and all resources are versioned. The project has grown significantly and branched out into different areas of research. These repositories are where the most recent dictionaries, mini-corpora, and software are located. 
 
-CEVOpen is a global network initiative led by a collaborative group of young scientists. This young scientific community is a group of individuals from diverse fields such as biosciences, statistics, mathematics, computational biology, computer science, etc. and they give their valuable contribution. CEVOpen's work is presented at various places, including Wikcite, COAR, and the Flash Forward Workshop, under the direction of Dr. Peter Murray-Rust.
+CEVOpen is a global network initiative led by a collaborative group of young scientists. This young scientific community is a group of individuals from diverse fields such as biosciences, statistics, mathematics, computational biology, computer science, etc. and they give their valuable contribution. CEVOpen's work is presented at various places, including Wikcite, COAR, and the Flash Forward Workshop, under the direction of Peter Murray-Rust.
 
-This thesis describes the methodology performed particularly for essential oils titled ‘Phytochemicals ontologies for the analyzing the literature on essential oil’.
+This thesis describes the methodology performed particularly for essential oils titled 'Phytochemicals ontologies for the analyzing the literature on essential oil'.
 
 ### 1.1 CEVOpen
 CEVOpen project aims to develop coherent knowledge tools and resources for automatic conversion of the open scientific literature to a semantic atlas of plant chemistry and properties. CEVOpen (ContentMine, EssoilDB, and Verriclear) are the three organizations that have started this project which is an OpenNotebook to facilitate the scientific approach which contains all primary records of research projects that are stored on any type of data portal that makes them publicly accessible as they are created.
-- ContentMine (https://github.com/petermr/contentMine): ContentMine was funded by the Shuttleworth Foundation (Fellowship to Peter Murray-Rust, University of Cambridge, UK). ContentMine uses machines to automatically extract and interpret content from the literature. ContentMine works on the philosophy of creating an open resource for everyone which is also created by everyone.
-- EssoilDB (http://www.nipgr.ac.in/Essoildb/): The ESSential OIL DataBase (Dr. Gitanjali Yadav, NIPGR, New Delhi, India) is a knowledge resource for plant's volatile emissions, containing experimental records of essential oil composition data, from published reports.
-- Verriclear (https://verriclear.com/): Verriclear was founded by Emanuel Faria, creates 100% plant-based natural skincare formulations for skin conditions. Verriclear Natural Skin Essentials Ltd., an innovative developer of phytotherapy skincare products derived from bioactive plant extracts from around the world. 
+- **ContentMine** (https://github.com/petermr/contentMine): ContentMine was funded by the Shuttleworth Foundation (Fellowship to Peter Murray-Rust, University of Cambridge, UK). ContentMine uses machines to automatically extract and interpret content from the literature. ContentMine works on the philosophy of creating an open resource for everyone which is also created by everyone.
+- **EssoilDB** (http://www.nipgr.ac.in/Essoildb/): The ESSential OIL DataBase (Dr. Gitanjali Yadav, NIPGR, New Delhi, India) is a knowledge resource for plant's volatile emissions, containing experimental records of essential oil composition data, from published reports.
+- **Verriclear** (https://verriclear.com/): Verriclear was founded by Emanuel Faria, creates 100% plant-based natural skincare formulations for skin conditions. Verriclear Natural Skin Essentials Ltd., an innovative developer of phytotherapy skincare products derived from bioactive plant extracts from around the world. 
 
 ### 1.2 Open Literature
 Identifying pertinent scientific literature is a critical routine effort for researchers. Rapid access to a great volume of scientific literature is enabled by digital libraries and web information retrieval algorithms. Transparency, reproducibility, collection, inclusiveness, accessibility, accuracy, and re-use are the principles of open science. One of the most significant benefits of open access publishing is that it increases the visibility and reuse of academic research findings.
@@ -33,9 +33,9 @@ The general purpose of the thesis is to generate a rapid proof of concept that w
 
 Paracelsus (16th century) used the term "essential oil," referring to the active ingredient in each medication as "Quinta essentia." Terpenoids and aliphatic and aromatic chemicals such as aldehydes and phenols are among the 500 chemicals found in essential oils. It is conceivable for the major components to account for up to 85% of the oil's overall content. There are an estimated 3,000 well-known essential oils, with 300 of them being widely marketed. The essential oil composition is influenced by a number of elements, including environmental conditions, soil composition, and growing techniques.
 
-The antibacterial properties of oregano and thyme essential oils are attributed to the presence of their phenolic components, carvacrol, and thymol. The antimicrobial activity of oregano and thyme essential oils was proven in experiments comparing the two oils. Bacillus cereus, oregano, and thyme essential oils were found to be a little less effective than cinnamon essential oil, which had the most potent effect. One of the most effective is oregano, which inhibits the growth of all bacteria at a concentration of 1%. The antibacterial action of Ocimum micranthum essential oil, which is high in eugenol, was found to be stronger than that of Ocimum basilicum against E. faecalis, P. aeruginosa, and E. coli.
+The antibacterial properties of oregano and thyme essential oils are attributed to the presence of their phenolic components, carvacrol, and thymol. The antimicrobial activity of oregano and thyme essential oils was proven in experiments comparing the two oils. Bacillus cereus, oregano, and thyme essential oils were found to be a little less effective than cinnamon essential oil, which had the most potent effect. One of the most effective is oregano, which inhibits the growth of all bacteria at a concentration of 1%. The antibacterial action of _Ocimum micranthum_ essential oil, which is high in eugenol, was found to be stronger than that of _Ocimum basilicum_ against _E. faecalis_, _P. aeruginosa_, and _E. coli_.
 
-Artemisia jordanica (AJ) is a folklore medicinal herb that thrives in the harsh conditions of the Al-Naqab desert and is used by Palestinian Bedouins to treat diabetes and gastrointestinal ailments. The current study aims to identify the components of (AJ) essential oil (EO) and evaluate EO's antioxidant, anti-obesity, antidiabetic, antibacterial, anti-inflammatory, and cytotoxic effects for the first time. The antioxidant, anti-obesity, and anti-diabetic properties of (AJ) EO were evaluated using recognized biochemical techniques, while the antioxidant, anti-obesity, and anti-diabetic properties were evaluated using the gas chromatography-mass spectrometer (GC-MS) technique. The broth microdilution assay was used to determine the microbicidal efficacy of (AJ) EO. In addition, the cytotoxic activity was calculated using the (MTS) method. Finally, using a COX inhibitory screening test kit, the anti-inflammatory activity was determined.
+_Artemisia jordanica_ (AJ) is a folklore medicinal herb that thrives in the harsh conditions of the Al-Naqab desert and is used by Palestinian Bedouins to treat diabetes and gastrointestinal ailments. The current study aims to identify the components of (AJ) essential oil (EO) and evaluate EO's antioxidant, anti-obesity, antidiabetic, antibacterial, anti-inflammatory, and cytotoxic effects for the first time. The antioxidant, anti-obesity, and anti-diabetic properties of (AJ) EO were evaluated using recognized biochemical techniques, while the antioxidant, anti-obesity, and anti-diabetic properties were evaluated using the gas chromatography-mass spectrometer (GC-MS) technique. The broth microdilution assay was used to determine the microbicidal efficacy of (AJ) EO. In addition, the cytotoxic activity was calculated using the (MTS) method. Finally, using a COX inhibitory screening test kit, the anti-inflammatory activity was determined.
 
 The existence of 19 molecules in the (AJ) EO was discovered by an analytical examination. Oxygenated terpenoids, such as bornyl acetate (63.40%) and endo-borneol (17.75%), were shown to be significant components of the (AJ) EO. When compared to Trolox, the EO had a strong antioxidant impact, but a modest anti-lipase impact when compared to orlistat. In addition, as compared to the positive control acarbose, the tested EO had a significant -amylase inhibiting action. In comparison to the positive control acarbose, the (AJ) EO had a high -glucosidase inhibitory capability. The EO exhibited a cytotoxic impact on all of the tumor cells that were tested. In fact, (AJ) EO exhibited antibacterial activity.  The antioxidant, antibacterial, antifungal, anti-amylase, anti-glucosidase, and COX inhibitory properties of the (AJ) EO make it a promising option for the treatment of neurological illnesses caused by damaging free radicals, microbial resistance, diabetes, and inflammation. Further research on the significance of such therapeutic plants is required.
 
@@ -43,10 +43,10 @@ Essential oils are complex volatile molecules that are produced spontaneously by
 - Antimicrobial activity:
 Antimicrobial activity has been tested on a range of essential oils. Plant-derived essential oils have antibacterial properties that are used in a variety of applications, including food preservation, aromatherapy, and medicine. According to Cowan (1999), there are now around 3,000 essential oils known. Of these, 300 are economically significant and widely used in the pharmaceutical industry.
 - Antibacterial activity: 
-Conner (1993) discovered that cinnamon, clove, pimento, thyme, oregano, and rosemary plants showed potent antibacterial properties against a variety of microorganisms. Due to the presence of phenolic components such as carvacrol, eugenol, and thymol, essential oils derived from various medicinal plants have been shown to have antibacterial activity against all five tested food-borne pathogens (Kim et al.). Arora and Kaur (1999) looked at the antimicrobial activity of garlic, ginger, clove, black pepper, and green chili against human pathogenic bacteria such as Bacillus sphaericus, Enterobacter aerogenes, E. coli, P. aeruginosa, S. aureus, S. epidermidis, S. typhi, and Shiguella flexneri, and found that aqueous garlic extracts were the most sensitive of all. Sakagami et al., (2000) studied the effect of clove extracts on the synthesis of verotoxin by enterohemorrhagic Escherichia coli O157:H7, and the study revealed that clove extracts suppressed verotoxin formation. Elgayyar et al. (2001) investigated the efficacy of essential oils of cardamom, anise, basil, coriander, rosemary, parsley, dill, and angelica.
-Sakandamis et al., (2002) investigated the effects of oregano essential oils on Salmonella typhimurium behavior in sterile and naturally contaminated beef fillets maintained in aerobic and modified environments. They concluded that adding oregano essential oils to the mix prevented the bacterial pathogens understudy from reducing their initial population.
+Conner (1993) discovered that _cinnamon_, _clove_, _pimento_, _thyme_, _oregano_, and _rosemary_ plants showed potent antibacterial properties against a variety of microorganisms. Due to the presence of phenolic components such as carvacrol, eugenol, and thymol, essential oils derived from various medicinal plants have been shown to have antibacterial activity against all five tested food-borne pathogens (Kim et al.). Arora and Kaur (1999) looked at the antimicrobial activity of garlic, ginger, clove, black pepper, and green chili against human pathogenic bacteria such as _Bacillus sphaericus_, _Enterobacter aerogenes_, _E. coli_, _P. aeruginosa_, _S. aureus_, _S. epidermidis_, _S. typhi_, and _Shiguella flexneri_, and found that _aqueous garlic_ extracts were the most sensitive of all. Sakagami et al., (2000) studied the effect of clove extracts on the synthesis of verotoxin by enterohemorrhagic Escherichia coli O157:H7, and the study revealed that clove extracts suppressed verotoxin formation. Elgayyar et al. (2001) investigated the efficacy of essential oils of _cardamom_, _anise_, _basil_, _coriander_, _rosemary_, _parsley_, _dill_, and _angelica_.
+Sakandamis et al., (2002) investigated the effects of oregano essential oils on _Salmonella typhimurium_ behavior in sterile and naturally contaminated beef fillets maintained in aerobic and modified environments. They concluded that adding oregano essential oils to the mix prevented the bacterial pathogens understudy from reducing their initial population.
 - Antifungal activity:
-Molds have been successfully combated using essential oils and their components. Essential oil extracts from a variety of plants, including basil, citrus, fennel, lemongrass, oregano, rosemary, and thyme, have demonstrated significant antifungal action against a variety of fungal infections (Kivanc, 1991). The sensitivity of essential oils of spices against various fungal infections was studied by Arora and Kaur (1999), who concluded that garlic and clove were the most sensitive. Candida acutus, Candida albicans, Candida apicola, and Candida catenulata were all found to be resistant to the extracts. Trignopsis variabilis, C.inconspicua, C. tropicalis, Rhodotorula rubra, Sacharomyces cerevisae, and C.inconspicua. Delaquis and Mazza (1995) reported that isothiocyanates extracted from onion and garlic plants had antibacterial properties and that isothiocyanates may inactivate extracellular enzymes by oxidative disulfide bond cleavage.
+Molds have been successfully combated using essential oils and their components. Essential oil extracts from a variety of plants, including _basil_, _citrus_, _fennel_, _lemongrass_, _oregano_, _rosemary_, and _thyme_, have demonstrated significant antifungal action against a variety of fungal infections (Kivanc, 1991). The sensitivity of essential oils of spices against various fungal infections was studied by Arora and Kaur (1999), who concluded that garlic and clove were the most sensitive. _Candida acutus_, _Candida albicans_, _Candida apicola_, and _Candida catenulata_ were all found to be resistant to the extracts. _Trignopsis variabilis_, _C.inconspicua_, _C. tropicalis_, _Rhodotorula rubra_, _Sacharomyces cerevisae_, and _C.inconspicua_. Delaquis and Mazza (1995) reported that isothiocyanates extracted from onion and garlic plants had antibacterial properties and that isothiocyanates may inactivate extracellular enzymes by oxidative disulfide bond cleavage.
 Because essential oils are present in most therapeutic plants, they have antibacterial properties. The antibacterial action of essential oils is influenced by nature, structural composition, and functional groups contained in them. Essential oils contain a wide range of volatile molecules, including terpenes and terpenoids, as well as aromatic and aliphatic chemicals generated from phenols.
 
 Essential oils immediately influence the pathogenic microorganism's cell membrane, increasing permeability and allowing key intracellular ingredients to seep out, ultimately disrupting cell respiration and the microbial enzyme system. Furthermore, according to their kind and concentration, they had cytotoxic effects on live cells. As a result, it has been proposed that essential oils be used. 
@@ -64,7 +64,7 @@ Installation:https://github.com/petermr/tigr2ess/blob/master/installation/window
 2. To install the node, `run nvm install latest` in the command-line
 3. To install the getpapers, run  `npm install --global getapapers`
 
-Run the command getpapers in the command line to check the successful installation and it gives the command option used for getpapers as below:
+Run the command `getpapers` in the command line to check the successful installation and it gives the command option used for getpapers as below:
 ```
 C:\Users\DELL>getpapers
 
@@ -103,7 +103,7 @@ Installation: https://github.com/petermr/pygetpapers/blob/main/README.md#6-insta
 2. Cloned the repository using git clone command to the local computer: `git clone https://github.com/petermr/pygetpapers`
 3. Run the command: `pip install git+git://github.com/petermr/pygetpapers`
 
-Run the command pygetpapers in the command line to check the successful installation and it gives the command option used for getpapers as below:
+Run the command `pygetpapers` in the command line to check the successful installation and it gives the command option used for getpapers as below:
 ```
 C:\Users\DELL>pygetpapers
 usage: pygetpapers [-h] [--config CONFIG] [-v] [-q QUERY] [-o OUTPUT] [--save_query] [-x] [-p] [-s]
@@ -201,7 +201,7 @@ pyami is a search engine similar to the ami interface for reading and analyzing 
 
       - Show Project  gives number of hardcoded corpora / projects including `[liion10, ffml20, oil26, oil186, cct, disease, diffprot, worc_synth, worc_explosion, activity, hydrodistil, invasive, plantpart]`
 
-We require the following to run ami_gui: Cloned the repositories for CEVOpen, dictionary, and opemDiagram. To modify the source code in accordance with the HOME directory of the system. The file should be saved in the same directory as the previous one and executed via the command line. After running the command `python ami gui.py` on path ``openDiagram\physchem\python the command line, the following window screen is displayed.
+We require the following to run ami_gui: Cloned the repositories for `CEVOpen`, `dictionary`, and `opemDiagram`. To modify the source code in accordance with the HOME directory of the system. The file should be saved in the same directory as the previous one and executed via the command line. After running the command `python ami gui.py` on path `openDiagram\physchem\python` the command line, the following window screen is displayed.
 
    ![image](https://user-images.githubusercontent.com/70321942/122550695-9a06d700-d051-11eb-80cd-a8d9ae3da492.png)
 
@@ -242,7 +242,7 @@ The tool named "getpapers", was used to build a mini-corpus of open scientific l
 ```
 getpapers -q "(medicinal activity) AND (essential oil)" -o activity -x -p -k 100 -f activity/log.txt
 ```
-The command getpapers will initiate the process and -q refers to the query, which is to be searched. The query is entered in inverted commas as is done in** "(medicinal activity) AND (essential oil)"**. The next element is -o which refers to the output directory and the parameter that follows it in the name of the directory, which is an **activity** in my case. Then, -x -p corresponds to xml and pdf files to be included in the search, and -k 100 limits our search to 100 files only. After successful completion of the command, I got the Corpus of 100 papers and is available at the following link: 
+The command getpapers will initiate the process and -q refers to the query, which is to be searched. The query is entered in inverted commas as is done in **"(medicinal activity) AND (essential oil)"**. The next element is -o which refers to the output directory and the parameter that follows it in the name of the directory, which is an **activity** in my case. Then, -x -p corresponds to xml and pdf files to be included in the search, and -k 100 limits our search to 100 files only. After successful completion of the command, I got the Corpus of 100 papers and is available at the following link: 
 https://github.com/petermr/CEVOpen/tree/master/minicorpora/activity 
 
 As shown in the image below, this query aids in the creation of a corpus of 100 research articles in full text and xml file format on a local machine.
@@ -269,13 +269,13 @@ The format of dictionaries is straightforward and is best supported by XML or JS
 
 The following procedure used to create an "activity" dictionary is as follows:
 
-1.To collect wikidata IDs from the existing dictionary of activity, which is a dictionary of 438 essential oil or constituent compound biochemical and/or biological activities, 340 of which are resolved to wikidata IDs, and 336 with descriptions of 250 characters or less, created by Emanuel Faria.
+1. To collect wikidata IDs from the existing dictionary of activity, which is a dictionary of 438 essential oil or constituent compound biochemical and/or biological activities, 340 of which are resolved to wikidata IDs, and 336 with descriptions of 250 characters or less, created by Emanuel Faria.
 
-2.In this project, I had to create a dictionary from the wikidata which is an open-source database that stores information in a semantically organized manner. 
+2. In this project, I had to create a dictionary from the wikidata which is an open-source database that stores information in a semantically organized manner. 
 
-3.Go to https://www.wikidata.org/wiki/Wikidata:Main_Page and click on 'Query Service' in the left column. This will redirect to the Wikidata Query Service page where I can create a SPARQL query for the activity dictionary.
+3. Go to https://www.wikidata.org/wiki/Wikidata:Main_Page and click on 'Query Service' in the left column. This will redirect to the Wikidata Query Service page where I can create a SPARQL query for the activity dictionary.
 
-4.The following SPARQL query was used for the creation of the dictionary activity using the wikidata ID as values. This query contains the item, label, itemLabel, itemAltLabel, and different languages such as English, Hindi, Tamil, Spanish, French, German, Chinese, and Urdu.
+4. The following SPARQL query was used for the creation of the dictionary activity using the wikidata ID as values. This query contains the item, label, itemLabel, itemAltLabel, and different languages such as English, Hindi, Tamil, Spanish, French, German, Chinese, and Urdu.
 
 ```
 ## Selecting the prefered label
@@ -489,11 +489,15 @@ According to the graph above, the essential oil plants _'Origanum vulgar'_, _'Ro
 
 According to the graph above, the essential oil plants _' Origanum vulgar'_, _'Rosmarinus officinalis'_, _' Ocimum basilicum'_ mostly occur in the countries such as 'China', 'India' and 'Turkey' which mentioned in the open scientific literature.
 
+- #### Medicinal Activity in Open scientific literature
+
    ![image](https://user-images.githubusercontent.com/70321942/122556403-12bd6180-d059-11eb-9c5d-cacf044252c1.png)
 
 ``Figure 15: Medicinal Activities observed in the mini corpus of the open scientific literature``
 
 This graph gives an insight into the total medicinal activities present in the mini corpus of open access scientific literature. From the above graphs, we state the antioxidant and antimicrobial activity is  19.2 % and 15.7 % respectively while antifungal and anti-inflammatory activity is  13.5 % and 11.8% respectively in the overall mini corpus. Other activities are also observed but it is present in very less amount.
+
+- ####  Essential oil plant compounds in Open scientific literature
 
    ![image](https://user-images.githubusercontent.com/70321942/122556519-3e404c00-d059-11eb-8ce4-f0ba47742c67.png)
  
@@ -501,11 +505,15 @@ This graph gives an insight into the total medicinal activities present in the m
 
 This graph gives an insight into the total essential oil compound present in the mini corpus of open access scientific literature. From the above graphs, we state the carvacrol and thymol are 11.9% and 11.5% respectively while caryophyllene and p-cymene are 9.9% and 8.6 % respectively in the overall mini corpus. Other essential oil compounds are also observed but it is present in very less amount.
 
+- ####  Essential oil plants in Open scientific literature
+
    ![image](https://user-images.githubusercontent.com/70321942/122556593-5617d000-d059-11eb-99a4-977df42b507a.png)
 
 ``Figure 17: Essential oil plants observed in the mini corpus of the open scientific literature``
 
 This graph gives an insight into the total essential oil plants present in the mini corpus of open access scientific literature. From the above graphs, we state the _Rosmarinus officinalis_ and _Origanum vulgar _is  15.7% and 11.2% respectively while _Thymus vulgaris_ and is _Ocimum basilicum_ 10.3% and 10.2  respectively in the overall mini corpus. Other essential oil plants are also observed but it is present in very less amount.
+
+- ####  Countries in Open scientific literature
 
    ![image](https://user-images.githubusercontent.com/70321942/122556732-7c3d7000-d059-11eb-93a3-12a4c9a41fc6.png)
  
