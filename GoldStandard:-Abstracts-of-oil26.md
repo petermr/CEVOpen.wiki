@@ -5,23 +5,38 @@ The end result would be a curated `.csv` with stand-off annotation from all anno
 ## Mini-corpus
 - oil26 (https://github.com/petermr/openDiagram/tree/master/physchem/resources/oil26)
 ## Dictionaries and the criteria:
-- `activity`
-- `eoPlant`
-All terms in the dictio
-
-- `plant_part`
-- `eoPlant_compound`
-- `country`
-   
-## Criteria
-When you are annotating these are the foll
-### `eoplant`
+### `eoPlant`
+- Should contain: 
+    - Two words (usually in Italics) with first word abbreviated, sometimes
+- Will not include:
+    - common name, synonymns, family names etc. 
+    - only genus name
+### `plant_part`
+- Will include: 
+    - plant parts like root, rhizome, leaf, stem, flower, seed, etc. in English language
+- Will not include: 
+   - terms like trees, branches, etc used in the computer science context
+### `eoPlant_compound`
+- Will include: 
+    - specific chemical
+    - Well-known common name
+    - compounds likely created by a plant
+- Will not include: 
+    - Not generic (i.e., not sugar, amino acid, etc.)
+Note: Essential oil is, sometimes, combination of different plant compounds. 
+### `country`
+- Will include:
+    - countries with ISO codes
+- Will not include:
+    - regions, cities, geographical location, etc. 
+### `activity`
+-  Should contain: 
+    - Biological activity like antiseptic, antimicrobial, and so on. 
 ## Annotators
 - Bhavini
 - Chaitanya
 - Radhu
 - Kanishka
-- Shweata
 - Sagar
 - Talha
 - Vasant
@@ -34,7 +49,7 @@ If two humans disagree we discuss how to create a rule and then we all agree on 
 * creating a term in the dictionary 
 * creating search rules which the machine must carry out
 
-Any human using the dictionary and following the rules should get the same results as any other. But it's often difficult to write the rules precisely for humans and to encode them for machines. We also expect different agreements for different dictionaries - e.g. a dictionary of binomial plant names will lead to ?better agreement than a dictionary of common taxon names.
+Any human using the dictionary and following the rules should get the same results as any other. But it's often difficult to write the rules precisely for humans and to encode them for machines. We also expect different agreements for different dictionaries - e.g. a dictionary of binomial plant names will lead to better agreement than a dictionary of common taxon names.
 
 ## Instructions:
 - Each one of you will go through individual abstracts, looking for mentions of:
@@ -83,6 +98,3 @@ Here is the annotation:
 |PMC5411863|Kundmannia anatolica X 3|Turkey |Fruits    |a-Pinene, ?-Pinene, ?-Thujene, l-Limonene,  ?-Phellandrene |
 |          |                        |       |          |                                                           |
 |          |                        |       |          |                                                           |         |
-
-
-@PMR: I'm not sure whether we should include monoterpenes and sesquiterpene as compounds.
