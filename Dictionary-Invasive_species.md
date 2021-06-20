@@ -98,5 +98,9 @@ Link to run search_lib and know more about it: https://github.com/petermr/openDi
 ### ami_gui.py: this tool is developed to etract information present in the papers downloaded by using pygetpapers. The tools helps to retrieve information from the various sections of paper published.
 - the extracted data from the 'invasive' minicorpora of dictionary Invasive Species - https://drive.google.com/file/d/1gj5HFqptXdUvhOqj7C5Bz15CQHr_cohB/view?usp=sharing
 
+### ami search result data for the invasive_species dictionary and the country dictionary-
+https://docs.google.com/spreadsheets/d/1P6qHaF7G05up0WDjzMC_wj9bDKlXCbMj/edit#gid=9874770
+
+
 
 Currently, there are 187 Wikidata Items. 
