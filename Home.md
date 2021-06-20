@@ -42,6 +42,25 @@ Welcome to the CEVOpen wiki! This page outlines the key components of the projec
 |Shweata N. Hegde [@ShweataNHegde](https://github.com/shweataNHegde)     |[organization](https://github.com/petermr/dictionary/blob/main/openVirus20210120/organization/organization.xml), [plant_genus](https://github.com/petermr/CEVOpen/blob/master/dictionary/plant_genus/plant_genus.xml), [ethics_statement](https://github.com/petermr/dictionary/blob/main/ethics_statement_project/results/rake/ethics_statement.xml)                                      | [Ethics Statement](https://github.com/petermr/dictionary/blob/main/ethics_statement_project/ethics_statement_project.md)                       |Project Manager, Record Keeping, [Outreach](https://github.com/petermr/openVirus/wiki/Outreach)|01-06-2021               |01-09-2021               |
 
 ## 1.2. Mini-projects
+pose_research question
+research previous work
+repeat {
+* initial search
+* build dictionary
+} until useful or not_useful
+* build minicorpus
+* analyze search_results in light of hypothesis
+* run public demo
+
+for technology it's more like:
+* outline goal 
+* research previous work
+repeat {
+* test tool
+* document
+* add to toolkit if useful
+} until useful_collection
+* run public demo
 - chemotype
 - genotype
 - activities (medicinal)
