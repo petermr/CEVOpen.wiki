@@ -35,3 +35,24 @@
 ### Key Points :- 
 - Code review of ethic statements named entity recognition miniproject using spacy by Shweata. Debugging and logging of the code was performed. Docstrings were added to improve documentation. 
 
+### Date: June 23, 2021
+### Agenda
+**PLEASE SUBMIT REQUESTS FOR ITEMS**
+- These can be:
+    - things you have done (e.g. systems to present)
+    - code reviews
+    - major problems
+    - discussions of style and conformance
+- Please support these with Wiki pages, Github code, etc.
+- Possible items (please indicate whether you wish to present.) Arbitrary order.
+pygetpapers (@Ayush Garg)
+- pyami config.ini files and strategy (@Peter Murray-Rust); these will provide symbolic names for
+    - dictionaries
+    - projects
+    - support files (e.g. stopwords)
+- These will form the basis of pyami software and require individual users to use config files that they can configure to point to the projects and dictionaries.
+- review of ML software (@Chaitanya Sharma). Please include what data will be input and what ancillary files are needed
+- review of data display/analysis (@Bhavini Malhotra). Please include what data will be input and what ancillary files are needed
+
+### Participants: PMR, Ayush, Bhavini, Chaitanya, Radhu, Sagar, Shweata,
+
