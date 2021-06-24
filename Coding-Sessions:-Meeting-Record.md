@@ -59,4 +59,10 @@
 - https://github.com/petermr/CEVOpen/issues/97
 
 ### Participants: PMR, Ayush, Bhavini, Chaitanya, Radhu, Sagar, Shweata,
+### Key Points: 
+- Data visualization and historically significant infographics. We discussed Florence Nightingale's Rose Graph and watched a video on climate change data over the past 50 years. The importance of visual information was discussed as a mode of communication and understanding. 
+- Explored .ini files in `pyami` . 
+- Reviewed ML miniproject. TODO:  Text preprocessing . 
+- Tried fixing Radhu and Sagar's duplicate synonyms problem. 
+- Display of pygetpapers crossref and use cases. 
 
