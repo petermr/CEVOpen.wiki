@@ -11,8 +11,8 @@
    was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
 7. Gene identifiers are important component of literature. Gene identifier IDs such as AT5G23960 for Arabidopsis (TPS21) are being used in literature. 
    (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268506/table/t02_01/) 
-   So, I mapped Primary and secondary identifiers from Phytomine 
+8. So, I mapped Primary and secondary identifiers from Phytomine 
    (https://phytozome.jgi.doe.gov/phytomine/template.do?name=Proteins%20with%20Two%20PFAM%20Domains&scope=all)
    I retrieved Gene identifier IDs for 1607 Genes (around 18 species including for Arabidopsis).
-8. Please, find Gene dictionary here (https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/eoGene/eo_Gene.xml)
+9. Please, find Gene dictionary here (https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/eoGene/eo_Gene.xml)
    (https://github.com/petermr/CEVOpen/blob/master/dictionary/eoGene/eo_Gene_identifier.xml)
