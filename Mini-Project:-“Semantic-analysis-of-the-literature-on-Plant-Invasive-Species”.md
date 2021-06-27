@@ -71,9 +71,10 @@ Apart from being harmful to the native habitat, the invasive plants are being in
 - They can also alter the abundance or diversity of species that are important habitat for native life.
 - In their new habitat invasive species may become predator, competitor, parasite and disease of native or domesticated plant and animal. 
 
-#### One of the famous quotes by ‘Sean Henna’
+#### One of the famous quotes by **‘Sean Henna’**
 
-“Once an invasive species arrives it’s about impossible to get rid of it.”
+**“Once an invasive species arrives it’s about impossible to get rid of it.”**
+
 Invasive plant species have a drastic impact on the native population, species, community and ecosystem. According to biologists, the complete eradication of invasive species is difficult because of their varying seasons but a control strategy can be feasible for the impact caused by invasive species.
 
 - Some of the methods used are:
