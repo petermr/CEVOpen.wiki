@@ -84,7 +84,7 @@ Figure2: Showing the GISD database webpage.
 # Chapter 2: LITERATURE REVIEW
 Invasive, alien or non- native species are the plant species which show major threat to local or global biodiversity, including negative socio- economic and human health impacts. The positive socio- economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies, and legislation rules are in place to regulate the spread of invasive alien species in the forest eco-system. Hybridisation, species competition and spread of diseases are the major threats cause by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is by human activities, a large number of human activities has been found responsible for the spread of invasive plant species for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with the human activities’ natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition for example- Impatiens parviflora in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intra species competition for limited resources.
 
-Invasive species have a negative environmental impact and social impacts, including loss to biodiversity Thereby understanding the impact of invasive plant species has important application for invasive species management in general. By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
+Invasive species have a negative environmental impact and social impacts, including loss to biodiversity, thereby understanding the impact of invasive plant species has important application for invasive species management in general. By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
 
 # Chapter 3: TOOLS AND DATABASES
 1. Collection of data from scholarly publications and analyse from installed software and change it in an easily readable form and post on wiki page.
@@ -212,7 +212,7 @@ Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 •	To assemble a subset of terms that express a high-level concept of plant invasive and properties.
 ***Structure of dictionary-***
 - Dictionaries is supported by XML, JSON. The section defines specific elements and their associated attributes.
-- **Dictionary/Title**: It is root element containing the title and must be a single word and MUST be the filename’s base.
+- **Dictionary/Title**: It is root element containing the title, must be a single word and MUST be the filename’s base.
 - **Header/ Description**: There are zero or more <desc> description elements in the header. These can include metadata about dates, maintenance and provenance.
 - **Entry/ Body**: A dictionary’s primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q- number), obviating the need for ongoing identifier maintenance.
 ### Procedure to create dictionary- 
@@ -293,7 +293,7 @@ amidict -vv --dictionary invasive_plants --directory plantinvasivespecies --inpu
 
 7. Dictionary Invasive_plant has about 460 invasive plant entries.
  
-8. Attributes in the dictionary are : WikidataID, WikidataURL, Description, Common name, plant IUCN status, Image, map view, taxon, taxon common name, synonyms etc.
+8. Attributes in the dictionary are : WikidataID, WikidataURL, Description, Common name, plant IUCN status, Image, map view, taxon, taxon common name, synonyms etc for all the species mentioned, however "map view" is not present for each species.
 
 ![image](https://user-images.githubusercontent.com/77184334/123541329-92d27e00-d761-11eb-8157-1df3adc85a77.png)
 Figure 9: Showing invasive plant dictionary page.
@@ -302,15 +302,15 @@ Figure 9: Showing invasive plant dictionary page.
 
 The description parameter defines a string that describe the entry. It is frequently generated directly from Wikidata.
 
-** The name is the preferred name for the term. It is case- sensitive and frequently appears in the text, the name and term may or may or may not be synonymous.
+* The **name** is the preferred name for the term. It is case- sensitive and frequently appears in the text, the name and term may or may or may not be synonymous.
 
-** The taxon_common_name is name for plant taxon name.
+* The **taxon_common_name** is name for plant taxon name.
 
-** The wikidata ID & URL are the wikidata item’s identifier. 
+* The **wikidata ID & URL** are the wikidata item’s identifier. 
 
-** The Wikipedia page is referred to as Wikipedia. It is frequently used as term which gives the detail information of species.
+* The Wikipedia page is referred to as Wikipedia. It is frequently used as term which gives the detail information of species.
 
-** The map.view it gives the information about the geographical location of the plant.
+* The **map.view** it gives the information about the geographical location of the plant.
 
 - Dictionary link: https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species
 
