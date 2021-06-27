@@ -11,6 +11,7 @@ The aim of the project is to make information accessible to the community in coh
 Project aims to develop semantic atlas of invasive plant and their properties like geographical location, their chemistry.
 
 The link to the project page: https://github.com/petermr/CEVOpen#readme
+
 It includes:
 
 - Contentmining of Open Phytochemical literature for plant medicinal activities.
@@ -23,6 +24,7 @@ Plant name and its identity
 Plant phytochemical composition (chemicals)
 Literature survey
 Experimental determination of activity.
+
 ![image](https://user-images.githubusercontent.com/77184334/123540594-73395680-d75d-11eb-8639-94617bd8f59e.png)
 
 Figure 1: Showing the Introduction of CEVOpen project.
