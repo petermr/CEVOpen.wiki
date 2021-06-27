@@ -46,11 +46,17 @@ Figure 1: Showing the Introduction of CEVOpen project.
 
 
 •	Rapid reproduction 
-•	Fast growth 
-•	High dispersal rate 
+
+•	Fast growth
+ 
+•	High dispersal rate
+ 
 •	Phenotypic plasticity: the ability to grow in the new introduced environment.
+
 •	Ecological competence: to high tolerance for a wide range of environmental conditions.
+
 •	Ability to feed on a range of foods.
+
 
 #### Importance of Invasive Species: 
 
@@ -106,7 +112,7 @@ Figure 2: Showing the GISD database webpage.
 
 # Chapter 2: LITERATURE REVIEW
 
-Invasive, alien or non- native species are the plant species which show major threat to local or global biodiversity, including negative socio- economic and human health impacts. The positive socio- economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies, and legislation rules are in place to regulate the spread of invasive alien species in the forest eco-system. Hybridisation, species competition and spread of diseases are the major threats cause by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is by human activities, a large number of human activities has been found responsible for the spread of invasive plant species for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with the human activities’ natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition for example- Impatiens parviflora in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intra species competition for limited resources.
+Invasive, alien or non- native species are the plant species which show major threat to local or global biodiversity, including negative socio- economic and human health impacts. The positive socio- economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies, and legislation rules are in place to regulate the spread of invasive alien species in the forest eco-system. Hybridisation, species competition and spread of diseases are the major threats cause by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is by human activities, a large number of human activities has been found responsible for the spread of invasive plant species for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with the human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition for example- Impatiens parviflora in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intra species competition for limited resources.
 
 Invasive species have a negative environmental impact and social impacts, including loss to biodiversity, thereby understanding the impact of invasive plant species has important application for invasive species management in general. By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
 
