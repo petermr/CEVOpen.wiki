@@ -24,6 +24,7 @@ Plant phytochemical composition (chemicals)
 Literature survey
 Experimental determination of activity.
 ![image](https://user-images.githubusercontent.com/77184334/123540594-73395680-d75d-11eb-8639-94617bd8f59e.png)
+
 Figure 1: Showing the Introduction of CEVOpen project.
 
 ### 1.2 INVASIVE SPECIES
@@ -72,7 +73,8 @@ Researchers across the world teamed up to built up information about the worldwi
 To find information about invasive species refer the following link-
 - GISD DATABASE (http://www.iucngisd.org/gisd/)
 ![image](https://user-images.githubusercontent.com/77184334/123540763-476aa080-d75e-11eb-94df-994430702c79.png)
-Figure2: Showing the GISD database webpage.
+
+Figure 2: Showing the GISD database webpage.
 
 ### 1.3 MY AIM IN THE PROJECT
 - Collect information from all freely visible scientific publications on plant invasive species and transform them to uniform form.
@@ -124,6 +126,7 @@ j)	vscode
 3. To install the getpapers, run  `npm install --global getapapers`
 - Give command `getpapers` in command line to check for installation, cmd should look like-
 ![image](https://user-images.githubusercontent.com/77184334/123540949-40905d80-d75f-11eb-9beb-f29ea41932ec.png)
+
 Figure 3: Showing cmd window for getpaper installation.
 -General syntax: getpapers -q < “project title”> -o <output directory> -x<xml> -p<pdf> -k <limit of papers>
 
@@ -137,6 +140,7 @@ Figure 3: Showing cmd window for getpaper installation.
 3. Run the command: `pip install git+git://github.com/petermr/pygetpapers`
 - Give command `pygetpapers` in command line to check for installation, the cmd window should look like-
 ![image](https://user-images.githubusercontent.com/77184334/123540996-936a1500-d75f-11eb-9590-1e46fac7a4a3.png)
+
 Figure 4: showing cmd window for successful installation of pygetpapers.
 - General syntax: pygetpapers -q < “project title”> -o <output directory> -x <xml> -p <pdf> -k <paper limit> -c <csv metadata file>
 
@@ -178,18 +182,21 @@ The command is used to convert sparql output of SPARQL endpoint into dictionary 
 ### Running: ami_gui.py after cloning the repositories.
 Command on cmd: C:\Users\HP PC\openDiagram\physchem\python>python ami_gui.py
 ![image](https://user-images.githubusercontent.com/77184334/123541100-34f16680-d760-11eb-9377-445c8213b38e.png)
+
 Figure 5: Showing a tk window for ami_gui.py run for invasive species against invasive corpora for different sections.
 
 ### WIKIDATA
 It is free and open source of knowledge accessible by both humans and machines. It acts as a central storage for data including Wikipedia, Wikitionary, Wikisource, and others. It is document oriented database, focusing on items, property and identifiers (QID).
 
 ![image](https://user-images.githubusercontent.com/77184334/123541113-636f4180-d760-11eb-95bc-47992aae7198.png)
+
 Figure 6: Showing wikidata search page finding information of Lantana camara (aggressive invasive species).
 
 ### Wikidata SPARQL query service
 
 -It is a semantic query language to formulate queries using knowledge databases. 
 ![image](https://user-images.githubusercontent.com/77184334/123541143-8ef22c00-d760-11eb-89fb-6398f24dd55b.png)
+
 Figure 7: showing wikidata query service page.
 
 ### search_lib.py
@@ -202,6 +209,7 @@ Give command on cmd- C:\Users\HP PC\openDiagram\physchem\python>python search_li
 
 This is the process workflow for searching open repositories using linked data dictionaries, based on wikidata, retrieving information, and performing machine learning analysis to produce catalogues and knowledge graphs. 
 ![image](https://user-images.githubusercontent.com/77184334/123541196-ceb91380-d760-11eb-86a8-7060afbbc0cf.png)
+
 Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 
 # Chapter 5: METHODOLOGY
@@ -296,6 +304,7 @@ amidict -vv --dictionary invasive_plants --directory plantinvasivespecies --inpu
 8. Attributes in the dictionary are : WikidataID, WikidataURL, Description, Common name, plant IUCN status, Image, map view, taxon, taxon common name, synonyms etc for all the species mentioned, however "map view" is not present for each species.
 
 ![image](https://user-images.githubusercontent.com/77184334/123541329-92d27e00-d761-11eb-8157-1df3adc85a77.png)
+
 Figure 9: Showing invasive plant dictionary page.
 
 - The dictionary provides the following attributes for biological activities as well as metadata about the different entities as follows:
@@ -335,25 +344,30 @@ The following results from the material and methods, which enable us to address 
 ### Result of ami section 
 The successful completion of ami section command, the papers are divided into the following sections:
 ![image](https://user-images.githubusercontent.com/77184334/123541536-bea23380-d762-11eb-9464-11f88bb39246.png)
+
 Figure 10: Showing ami section result of downloaded paper.
 
 ### Result of ami search
 The successful completion of ami section command, generates a complete data table representing searches in row.
 (link- https://github.com/petermr/CEVOpen/blob/master/dictionary/Invasive_species/full.dataTables.html )
 ![image](https://user-images.githubusercontent.com/77184334/123541581-ebeee180-d762-11eb-9df0-044bd3f263d0.png)
+
 Figure 11: Showing data table picture.
 
 ### Result of ami_gui.py
 The successful completion of ami_gui.py command for corpus ‘invasive’ in the Invasive species dictionary gives the histograms related to various sections of paper. After analysing the data, I prepared a list of 25 plant invasive species which were common in various sections of papers like- title, table, references etc.
 ![image](https://user-images.githubusercontent.com/77184334/123541619-13de4500-d763-11eb-8699-4f72fcfaae98.png)
+
 Figure 12: Designed Excel Sheet for ami_gui.py results.
 
 ![image](https://user-images.githubusercontent.com/77184334/123541656-3e300280-d763-11eb-9a1a-460c5bf2d03b.png)
+
 Figure 13: Bar Chart representing the name of plant invasive species present in the downloaded literature. 
 
 The bar chart depicts that the ‘abstract’ and ‘title’ section of paper contains most of the names of plant invasive species. For example- All 25 species mentioned appeared in ‘abstract’ section of paper.
 
 ![image](https://user-images.githubusercontent.com/77184334/123541693-67509300-d763-11eb-9d47-b96aca6df79a.png)
+
 Figure 14: The bar chart represents the comparative visualisation of plant invasive species with the countries. 
 
 According to the bar graph above, United State act as a major hub for plant invasive species representing almost 24 plant species invasions, followed by Europe and China. From the above bar diagram Puerto Rico has the list amount of invasive plant species in the country.
