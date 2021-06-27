@@ -5,7 +5,7 @@
 - To create a corpus of invasive plant by using getpapers toolkit.
 - To get the possible information about geographical location of invasive plants.
 # Chapter 1: INTRODUCTION
-The project will develop and implement open-source tools such as- Wikipedia, Wikidata, Python, Java and data mining in combination with conceptual tools for discovering, combining, cleaning and semantically categorizing scholarly documents that contain significant number of plant invasive species.
+The project will develop and implement open-source tools such as- **Wikipedia**, **Wikidata**, **Python**, **Java** and **data mining** in combination with conceptual tools for discovering, combining, cleaning and semantically categorizing scholarly documents that contain significant number of plant invasive species.
 The aim of the project is to make information accessible to the community in coherent manner. Here, we used GitHub as Open Notebook tool to store the information of each activity. The project has grown significantly and branched out into different areas of research. The various parts of the project are as follows: 
 ### 1.1 CEVOpen
 Project aims to develop semantic atlas of invasive plant and their properties like geographical location, their chemistry.
