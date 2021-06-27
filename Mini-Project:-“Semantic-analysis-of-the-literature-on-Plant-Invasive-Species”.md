@@ -395,23 +395,23 @@ Figure 11: Showing data table picture.
 The successful completion of ami_gui.py command for corpus ‘invasive’ in the Invasive species dictionary gives the histograms related to various sections of paper. After analysing the data, I prepared a list of 25 plant invasive species which were common in various sections of papers like- title, table, references etc.
 ![image](https://user-images.githubusercontent.com/77184334/123541619-13de4500-d763-11eb-8699-4f72fcfaae98.png)
 
-Figure 12: Designed Excel Sheet for ami_gui.py results.
+Figure 12: Designed Excel Sheet for ami_gui.py results, containing the species which are present in different sections of downloaded papers along with the new species and the words used to address invasive species.
 
 ![image](https://user-images.githubusercontent.com/77184334/123541656-3e300280-d763-11eb-9a1a-460c5bf2d03b.png)
 
 Figure 13: Bar Chart representing the name of plant invasive species present in the downloaded literature. 
 
-The bar chart depicts that the ‘abstract’ and ‘title’ section of paper contains most of the names of plant invasive species. For example- All 25 species mentioned appeared in ‘abstract’ section of paper.
+The above mentioned bar chart depicts that the ‘abstract’ and ‘title’ section of paper contains most of the names of plant invasive species. For example- All 25 species mentioned appeared in ‘abstract’ section of paper.
 
 ![image](https://user-images.githubusercontent.com/77184334/123541693-67509300-d763-11eb-9d47-b96aca6df79a.png)
 
 Figure 14: The bar chart represents the comparative visualisation of plant invasive species with the countries. 
 
-According to the bar graph above, United State act as a major hub for plant invasive species representing almost 24 plant species invasions, followed by Europe and China. From the above bar diagram Puerto Rico has the list amount of invasive plant species in the country.
+According to the bar graph above, **United State** act as a major hub for plant invasive species representing almost 24 plant species invasions, followed by **Europe** and **China**. From the above bar diagram **Puerto Rico** has the list amount of invasive plant species in the country.
 
 ## DISCUSSION
 
-The results interpret that most of invasive species like- Lantana camara, Prosopis juliflora, Alliaria petiole etc are the most studied and comes under the world topmost aggressive plant invasive species. Regions like- United states, Europe are more prominent to the invasive plant invasion, reason for which could be the high rate of tourism across the countries, still further studies are required to get to any conclusion. There are many Federal and State agencies involved in regulating the invasive species but still there are not accepted standard for regulating all types of invasive species in all geographic areas.  We have included the following information resources from the open access literature for the information purpose, thereby should not be considered to be complete, as the dictionary and the resources are subject to change with time or addition of new information. The present study can extend to retrieve information about the chemical compounds present in or extracted by the invasive plant species.
+The results interpret that most of invasive species like- _Lantana camara_, _Prosopis juliflora_, _Alliaria petiole_ etc are the most studied and comes under the world topmost aggressive plant invasive species. Regions like- United states, Europe are more prominent to the invasive plant invasion, reason for which could be the high rate of tourism across the countries, still further studies are required to get to any conclusion. There are many Federal and State agencies involved in regulating the invasive species, but still there are not accepted standard for regulating all types of invasive species in all geographic areas.  We have included the following information resources from the open access literature for the information purpose, thereby should not be considered to be complete, as the dictionary and the resources are subject to change with time or addition of new information. The present study can extend to retrieve information about the chemical compounds present in or extracted by the invasive plant species which will help to study their spread.
 
 # Chapter 7: CONCLUSION
 Analysis of invasive plant species was based on open access literature, with a particular emphasis on their geographical location or countries. This was possible because a dictionary search was created to analyse scientific literature and to solve this problem, a corpus of invasive plant species was developed, and information was retrieved with the assistance of getpapers. The project’s main findings are based on open-source literature on plant invasion in various countries.
