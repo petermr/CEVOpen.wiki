@@ -214,7 +214,7 @@ Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 - **Dictionary/Title**: It is root element containing the title and must be a single word and MUST be the filename’s base.
 - **Header/ Description**: There are zero or more <desc> description elements in the header. These can include metadata about dates, maintenance and provenance.
 - **Entry/ Body**: A dictionary’s primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q- number), obviating the need for ongoing identifier maintenance.
-# Procedure to create dictionary- 
+### Procedure to create dictionary- 
 - **Step 1.** I downloaded a list of 469 plant invasive species from the GISD database site.
 https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species
 (file name export_gisd (1).csv )
@@ -301,17 +301,17 @@ Figure 9: Showing invasive plant dictionary page.
 
 The description parameter defines a string that describe the entry. It is frequently generated directly from Wikidata.
 
-The name is the preferred name for the term. It is case- sensitive and frequently appears in the text, the name and term may or may or may not be synonymous.
+** The name is the preferred name for the term. It is case- sensitive and frequently appears in the text, the name and term may or may or may not be synonymous.
 
-The taxon_common_name is name for plant taxon name.
+** The taxon_common_name is name for plant taxon name.
 
-The wikidata ID & URL are the wikidata item’s identifier. 
+** The wikidata ID & URL are the wikidata item’s identifier. 
 
-The Wikipedia page is referred to as Wikipedia. It is frequently used as term which gives the detail information of species.
+** The Wikipedia page is referred to as Wikipedia. It is frequently used as term which gives the detail information of species.
 
-The map.view it gives the information about the geographical location of the plant.
+** The map.view it gives the information about the geographical location of the plant.
 
-Dictionary link: https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species
+- Dictionary link: https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species
 
 
 ### 5.2 Test search tools with DICTIONARY against MINICORPUS
@@ -329,7 +329,55 @@ command- c:\Users\HP PC\CEVOpen\minisorpora>ami -p “invasive” search --dicti
 Additionally, we are looking for alternative dictionaries on country to get the possible insights from the open scientific literature regarding the association between invasive plant and their geographical education. 
 The link for other dictionaries: https://github.com/petermr/CEVOpen/tree/master/dictionary
 
+# Chapter 6: RESULT AND DISCUSSION
+The following results from the material and methods, which enable us to address the scientific question regarding plant invasive species and countries associated with them.
+### Result of ami section 
+The successful completion of ami section command, the papers are divided into the following sections:
+![image](https://user-images.githubusercontent.com/77184334/123541536-bea23380-d762-11eb-9464-11f88bb39246.png)
+Figure 10: Showing ami section result of downloaded paper.
 
+### Result of ami search
+The successful completion of ami section command, generates a complete data table representing searches in row.
+(link- https://github.com/petermr/CEVOpen/blob/master/dictionary/Invasive_species/full.dataTables.html )
+![image](https://user-images.githubusercontent.com/77184334/123541581-ebeee180-d762-11eb-9df0-044bd3f263d0.png)
+Figure 11: Showing data table picture.
+
+### Result of ami_gui.py
+The successful completion of ami_gui.py command for corpus ‘invasive’ in the Invasive species dictionary gives the histograms related to various sections of paper. After analysing the data, I prepared a list of 25 plant invasive species which were common in various sections of papers like- title, table, references etc.
+![image](https://user-images.githubusercontent.com/77184334/123541619-13de4500-d763-11eb-8699-4f72fcfaae98.png)
+Figure 12: Designed Excel Sheet for ami_gui.py results.
+
+![image](https://user-images.githubusercontent.com/77184334/123541656-3e300280-d763-11eb-9a1a-460c5bf2d03b.png)
+Figure 13: Bar Chart representing the name of plant invasive species present in the downloaded literature. 
+
+The bar chart depicts that the ‘abstract’ and ‘title’ section of paper contains most of the names of plant invasive species. For example- All 25 species mentioned appeared in ‘abstract’ section of paper.
+
+![image](https://user-images.githubusercontent.com/77184334/123541693-67509300-d763-11eb-9d47-b96aca6df79a.png)
+Figure 14: The bar chart represents the comparative visualisation of plant invasive species with the countries. 
+
+According to the bar graph above, United State act as a major hub for plant invasive species representing almost 24 plant species invasions, followed by Europe and China. From the above bar diagram Puerto Rico has the list amount of invasive plant species in the country.
+
+## DISCUSSION
+
+The results interpret that most of invasive species like- Lantana camara, Prosopis juliflora, Alliaria petiole etc are the most studied and comes under the world topmost aggressive plant invasive species. Regions like- United states, Europe are more prominent to the invasive plant invasion, reason for which could be the high rate of tourism across the countries, still further studies are required to get to any conclusion. There are many Federal and State agencies involved in regulating the invasive species but still there are not accepted standard for regulating all types of invasive species in all geographic areas.  We have included the following information resources from the open access literature for the information purpose, thereby should not be considered to be complete, as the dictionary and the resources are subject to change with time or addition of new information. The present study can extend to retrieve information about the chemical compounds present in or extracted by the invasive plant species.
+
+# Chapter 7: CONCLUSION
+Analysis of invasive plant species was based on open access literature, with a particular emphasis on their geographical location or countries. This was possible because a dictionary search was created to analyse scientific literature and to solve this problem, a corpus of invasive plant species was developed, and information was retrieved with the assistance of getpapers. The project’s main findings are based on open-source literature on plant invasion in various countries.
+
+# Chapter 8: REFERENCES
+- Murray-Rust, https://github.com/petermr/openVirus
+- Murray-Rust, https://github.com/petermr/CEVOpen
+- Murray-Rust, https://github.com/petermr/openDiagram
+- https://time.com/4375137/invasive-species-united states/#:~:text=Researchers%20also%20found%20that%20the,invasive%20species%20already%20found%20there.
+- https://phys.org/news/2016-08-global-countries-invasive-species-response.html
+- https://www.therichest.com/rich-list/6-of-the-worlds-most-invasive-plant-species/
+- https://www.frontiersin.org/articles/10.3389/fpls.2020.524969/full 
+- Martin, P.A., Shackelford, G.E., Bullock, J.M. et al. Management of UK priority invasive alien plants: a systematic review protocol. Environ Evid 9, 1 (2020). https://doi.org/10.1186/s13750-020-0186-y
+
+
+
+
+ 
 
 
 
