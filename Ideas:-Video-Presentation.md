@@ -7,7 +7,7 @@ Shweata, Radhu, Kanishka
 
 ### For Invasive Plant Species part - Kanishka Parashar
 - I think, I will follow up the same pattern video recording which I did last time.
-- This time what I will add on is more of pictures along with a brief description. Also, a major emphasis on the map view presentation of the invasive species in the 'invasive' corpora and its findings.
+- This time what I will add on is more of pictures along with a brief description. Also, a major emphasis on the map view presentation of the invasive species using the 'invasive' corpora and its findings.
 
 How you feel about it @Shweata, you can also suggest or add on to it.
 
