@@ -47,7 +47,7 @@ Figure 1: Showing the Introduction of CEVOpen project.
 •	Ability to feed on a range of foods.
 
 #### Importance of Invasive Species: 
-Apart being harmful to the native habitat, the invasive plants are being introduced by people in their country knowingly or unknowingly by considering them as “ornamental plant” also because of a short benefit they provide.
+Apart from being harmful to the native habitat, the invasive plants are being introduced by people in their country knowingly or unknowingly by considering them as “ornamental plant” also because of a short benefit they provide.
 - Invasive species also helps the environment by providing food, nesting sites, and shelter.
 - They help to prevent soil erosion by securing sediment and soil.
 
