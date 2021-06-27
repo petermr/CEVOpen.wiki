@@ -145,6 +145,7 @@ j)	vscode
 ![image](https://user-images.githubusercontent.com/77184334/123540949-40905d80-d75f-11eb-9beb-f29ea41932ec.png)
 
 Figure 3: Showing cmd window for getpaper installation.
+
 -General syntax: ``` getpapers -q < “project title”> -o <output directory> -x<xml> -p<pdf> -k <limit of papers> ```
 
 ### pygetpapers
@@ -159,6 +160,7 @@ Figure 3: Showing cmd window for getpaper installation.
 ![image](https://user-images.githubusercontent.com/77184334/123540996-936a1500-d75f-11eb-9590-1e46fac7a4a3.png)
 
 Figure 4: showing cmd window for successful installation of pygetpapers.
+
 - General syntax: ``` pygetpapers -q < “project title”> -o <output directory> -x <xml> -p <pdf> -k <paper limit> -c <csv metadata file> ```
 
 ### ami
@@ -172,23 +174,26 @@ Installation: https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
 
 ### ami section: 
 
-General syntax: ami -p <cproject> section
-The command is used to divide downloaded papers into sections- front, body, back, floats and groups.
+General syntax: ``` ami -p <cproject> section ```
+
+- The command is used to divide downloaded papers into sections- front, body, back, floats and groups.
 
 ### ami search:
-General syntax: ami -p <cproject><directory> search -dictionary <path>
-It analyses and searches the keywords in repository and create a frequency data table and histogram.
+General syntax: ``` ami -p <cproject><directory> search -dictionary <path> ```
+
+-It analyses and searches the keywords in repository and create a frequency data table and histogram.
 
 ### ami dict:
 General syntax: ``amidict -vv –dictionary <name of dictionary> --directory <Path of the directory folder> --input <SPARQL endpoint output name> create --informat wikisparqlxml --sparqlmap wikidataURL = item, name = itemLabel, term = itemLabel --transformName wikidataID=EXTRACT(wikidataURL,./(.))``
-The command is used to convert sparql output of SPARQL endpoint into dictionary format.
+
+- The command is used to convert sparql output of SPARQL endpoint into dictionary format.
 
 ### pyami/ ami_gui.py:
 - It is the python version of ami tool. It helps to read and analyse data by displaying search frequencies graphs.
 - To run ami_gui.py, it is important to clone the following repositories into the local machine by using command line service.
 
 ### git clone:
--To run software, following repositories have to be cloned into the local machinery by giving command on command line prompt (cmd) : git clone (copy path of specific repository)
+-To run software, following repositories have to be cloned into the local machinery by giving command on command line prompt (cmd) : ``` git clone (copy path of specific repository) ```
 - dictionary: git clone https://github.com/petermr/dictionary
 
 - CEVOpen: git clone https://github.com/petermr/CEVOpen
