@@ -20,10 +20,13 @@ It includes:
 
 - It includes the information like:
 
-Plant name and its identity
-Plant phytochemical composition (chemicals)
-Literature survey
-Experimental determination of activity.
+-- Plant name and its identity
+
+-- Plant phytochemical composition (chemicals)
+
+-- Literature search
+
+-- Experimental determination of activity.
 
 ![image](https://user-images.githubusercontent.com/77184334/123540594-73395680-d75d-11eb-8639-94617bd8f59e.png)
 
