@@ -48,16 +48,20 @@ Figure 1: Showing the Introduction of CEVOpen project.
 •	Ability to feed on a range of foods.
 
 #### Importance of Invasive Species: 
+
 Apart from being harmful to the native habitat, the invasive plants are being introduced by people in their country knowingly or unknowingly by considering them as “ornamental plant” also because of a short benefit they provide.
 - Invasive species also helps the environment by providing food, nesting sites, and shelter.
 - They help to prevent soil erosion by securing sediment and soil.
 
 #### Why it is important to study about Invasive Species:
+
 - It is important to study about invasive species as they have devastating impacts on native biota or natural ecosystem by destroying or replacing native food. 
 - They can disturb the food chain.
 - They can also alter the abundance or diversity of species that are important habitat for native life.
 - In their new habitat invasive species may become predator, competitor, parasite and disease of native or domesticated plant and animal. 
+
 #### One of the famous quotes by ‘Sean Henna’
+
 “Once an invasive species arrives it’s about impossible to get rid of it.”
 Invasive plant species have a drastic impact on the native population, species, community and ecosystem. According to biologists, the complete eradication of invasive species is difficult because of their varying seasons but a control strategy can be feasible for the impact caused by invasive species.
 
@@ -88,6 +92,7 @@ To find information about invasive species refer the following link-
 Figure 2: Showing the GISD database webpage.
 
 ### 1.3 MY AIM IN THE PROJECT
+
 - Collect information from all freely visible scientific publications on plant invasive species and transform them to uniform form.
 
 - Use of text mining machines to extract meaning from articles.
@@ -95,6 +100,7 @@ Figure 2: Showing the GISD database webpage.
 - To build a dictionary containing around 400 plant invasive species with terms, synonyms, common names, taxon name, wikidata ID, wikidata url, Wikipedia url, image, map view for search, classification and understanding.
 
 # Chapter 2: LITERATURE REVIEW
+
 Invasive, alien or non- native species are the plant species which show major threat to local or global biodiversity, including negative socio- economic and human health impacts. The positive socio- economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies, and legislation rules are in place to regulate the spread of invasive alien species in the forest eco-system. Hybridisation, species competition and spread of diseases are the major threats cause by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is by human activities, a large number of human activities has been found responsible for the spread of invasive plant species for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with the human activities’ natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition for example- Impatiens parviflora in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intra species competition for limited resources.
 
 Invasive species have a negative environmental impact and social impacts, including loss to biodiversity, thereby understanding the impact of invasive plant species has important application for invasive species management in general. By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
@@ -139,7 +145,7 @@ j)	vscode
 ![image](https://user-images.githubusercontent.com/77184334/123540949-40905d80-d75f-11eb-9beb-f29ea41932ec.png)
 
 Figure 3: Showing cmd window for getpaper installation.
--General syntax: getpapers -q < “project title”> -o <output directory> -x<xml> -p<pdf> -k <limit of papers>
+-General syntax: ``` getpapers -q < “project title”> -o <output directory> -x<xml> -p<pdf> -k <limit of papers> ```
 
 ### pygetpapers
 
@@ -153,7 +159,7 @@ Figure 3: Showing cmd window for getpaper installation.
 ![image](https://user-images.githubusercontent.com/77184334/123540996-936a1500-d75f-11eb-9590-1e46fac7a4a3.png)
 
 Figure 4: showing cmd window for successful installation of pygetpapers.
-- General syntax: pygetpapers -q < “project title”> -o <output directory> -x <xml> -p <pdf> -k <paper limit> -c <csv metadata file>
+- General syntax: ``` pygetpapers -q < “project title”> -o <output directory> -x <xml> -p <pdf> -k <paper limit> -c <csv metadata file> ```
 
 ### ami
 
