@@ -34,7 +34,7 @@ Figure 1: Showing the Introduction of CEVOpen project.
 - Species may include organisms like- plants, animals, algae, fungi, microbes etc.
 
 
-- They are also called as ‘Allen species.’
+- They are also called as ‘Alien species.’
 
 - There are some characteristics shown by invasive species:
 
