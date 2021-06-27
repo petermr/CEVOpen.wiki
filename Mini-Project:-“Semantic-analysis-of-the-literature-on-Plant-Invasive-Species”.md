@@ -87,16 +87,16 @@ c)	Reduction of their population size by biochemical methods- biocides.
 #### World’s most affected countries:
 
 Researchers across the world teamed up to built up information about the worldwide spread of invasive species and their threats, providing a global- scale outlook at how the introduction and spread of invasive species could shift in coming decades as a result of increasing globalization and climate change.
-- According, to “The Times” data, researchers found that the United States and China act as the top sources of invasive species because of high level of trade across the world. It has been reported that countries like- Peru, Thailand, Afghanistan, Angola etc are at the high risk of invasive species invasion and they have a low capacity to respond to the invasion because of lack of resources.
+- According, to** “The Times” data,** researchers found that the United States and China act as the top sources of invasive species because of high level of trade across the world. It has been reported that countries like- Peru, Thailand, Afghanistan, Angola etc are at the high risk of invasive species invasion and they have a low capacity to respond to the invasion because of lack of resources.
 
 #### World’s most aggressive invasive Plant species:
 
-- Some of the most aggressive Invasive Plant species are Lantana camara native species of Central and South America, Prosopis juliflora, native to Mexico, Central northern South America. Followed by Kudzu, this invasive plant has become a very serious problem in countries like United States Fiji, Australia, New Zealand, Italy, and Canada. Other Plant species namely Caulerpa Seaweed, Cheat grass, Giant Hogweeds also among the most aggressive Invasive Plant species found around the world.  Cheat grass is mostly found in United states and Giant Hogweed possibly the newest most aggressive plant Invasive species on earth, it has become a huge concern that is rapidly spreading across Canada.
+- Some of the most aggressive Invasive Plant species are _Lantana camara_ native species of Central and South America, _Prosopis juliflora_, native to Mexico, Central northern South America. Followed by Kudzu, this invasive plant has become a very serious problem in countries like United States Fiji, Australia, New Zealand, Italy, and Canada. Other Plant species namely Caulerpa Seaweed, Cheat grass, Giant Hogweeds also among the most aggressive Invasive Plant species found around the world.  Cheat grass is mostly found in United states and Giant Hogweed possibly the newest most aggressive plant Invasive species on earth, it has become a huge concern that is rapidly spreading across Canada.
 
 #### Information sources to study about Invasive species:
 
 To find information about invasive species refer the following link-
-- GISD DATABASE (http://www.iucngisd.org/gisd/)
+- **GISD DATABASE** - Global Invasive Species Database (http://www.iucngisd.org/gisd/)
 
 ![image](https://user-images.githubusercontent.com/77184334/123540763-476aa080-d75e-11eb-94df-994430702c79.png)
 
@@ -108,7 +108,7 @@ Figure 2: Showing the GISD database webpage.
 
 - Use of text mining machines to extract meaning from articles.
 
-- To build a dictionary containing around 400 plant invasive species with terms, synonyms, common names, taxon name, wikidata ID, wikidata url, Wikipedia url, image, map view for search, classification and understanding.
+- To build a dictionary containing around 400 plant invasive species with **terms, synonyms, common names, taxon name, wikidata ID, wikidata url, Wikipedia url, image, map view for search, classification and understanding.**
 
 # Chapter 2: LITERATURE REVIEW
 
