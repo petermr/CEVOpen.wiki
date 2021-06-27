@@ -202,7 +202,8 @@ General syntax: ``amidict -vv –dictionary <name of dictionary> --directory <Pa
 - openDiagram: git clone https://github.com/petermr/openDiagram
 
 ### Running: ami_gui.py after cloning the repositories.
-Command on cmd: C:\Users\HP PC\openDiagram\physchem\python>python ami_gui.py
+Command on cmd: ``` C:\Users\HP PC\openDiagram\physchem\python>python ami_gui.py ```
+
 ![image](https://user-images.githubusercontent.com/77184334/123541100-34f16680-d760-11eb-9377-445c8213b38e.png)
 
 Figure 5: Showing a tk window for ami_gui.py run for invasive species against invasive corpora for different sections.
@@ -224,7 +225,7 @@ Figure 7: showing wikidata query service page.
 ### search_lib.py
 
 To run search_lib.py
-Give command on cmd- C:\Users\HP PC\openDiagram\physchem\python>python search_lib.py
+Give command on cmd- ``` C:\Users\HP PC\openDiagram\physchem\python>python search_lib.py ```
 - Test report for search_lib.py : https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib 
 
 ### Basic workflow of the tools:
@@ -235,7 +236,7 @@ This is the process workflow for searching open repositories using linked data d
 Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 
 # Chapter 5: METHODOLOGY
-### 5.1 ***Creation of Dictionary “plant_invasive”**
+### 5.1 ** Creation of Dictionary “plant_invasive” **
 - Dictionary are collections of terms accompanied by supporting information such as descriptions, wikidataIDs, the purpose of the project dictionaries is to:
 •	Identify words and phrases (“entities”) within the documents.
 •	To establish connections between their meaning and context (“ontologies”).
@@ -245,7 +246,9 @@ Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 - **Dictionary/Title**: It is root element containing the title, must be a single word and MUST be the filename’s base.
 - **Header/ Description**: There are zero or more <desc> description elements in the header. These can include metadata about dates, maintenance and provenance.
 - **Entry/ Body**: A dictionary’s primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q- number), obviating the need for ongoing identifier maintenance.
-### Procedure to create dictionary- 
+- The dictionary consists of 469 plant invasive species terms, with their wikiData IDs, synonyms in English as well as other languages like- Chinese, French etc.
+
+### ** Procedure to create dictionary- ** 
 - **Step 1.** I downloaded a list of 469 plant invasive species from the GISD database site.
 https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species
 (file name export_gisd (1).csv )
