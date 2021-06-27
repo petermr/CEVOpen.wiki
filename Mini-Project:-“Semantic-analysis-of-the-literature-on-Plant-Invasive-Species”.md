@@ -196,6 +196,7 @@ Figure 7: showing wikidata query service page.
 
 To run search_lib.py
 Give command on cmd- C:\Users\HP PC\openDiagram\physchem\python>python search_lib.py
+- Test report for search_lib.py : https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib 
 
 ### Basic workflow of the tools:
 
