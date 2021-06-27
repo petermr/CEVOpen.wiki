@@ -29,3 +29,21 @@ SERVICE wikibase:label {
 GROUP BY ?item ?itemLabel ?itemAltLabel ?itemDescription ?wikipedia ?chemical_formula
 ORDER BY ?item
 ```
+- After getting results, Click on 'Link' and then "SPARQL endpoint' . SPARQL file will start downloading automatically.
+- Using amidict for SPARQL mapping will be done. Command for the same:
+
+
+```
+amidict -vv --dictionary plant_compound --directory plant_compound --input sparql create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,Description=itemDescription,Hindi=hindiLabel,Hindi_description=hindi,Hindi_altLabel=hindialtLabel,Tamil=tamilLabel,Tamil_description=tamil,Tamil_altLabel=tamilaltLabel,Spanish=esLabel,Spanish_description=es,Spanish_altLabel=esaltLabel,French=frLabel,French_description=fr,French_altLabel=fraltLabel,Germam=deLabel,German_description=de,German_altLabel=dealtLabel,Chinese=zhLabel,Chinese_altLabel=zhaltLabel,Chinese_description=zh,Urdu=urLabel,Urdu_altLabel=uraltLabel,=ur --transformName wikidataID=EXTRACT(wikidataURL,./(.)) --synonyms=itemAltLabel
+```
+
+
+- Upload on Github
+- The dictionary contains  WikidataID, wikidataURL, description, etc.
+- Removed the duplicate terms that were present.
+ 
+## running ami search for the dictionary plant_compound
+- For our dictionary we searched in the pcpapers100 corpus.
+- for ami search ,plant_compound and plant_material_history dictionary were used usinf the following command ami -p "pcpapers100" search --dictionary plant_material_history.xml plant_compound.xml.
+- After running the code on cmd the HTML documents were created in the minicorpora/pcpapers100 folder and all the papers were classified.
+
