@@ -96,9 +96,9 @@ amidict -vv --dictionary Activity --directory Activity --input sparql create --i
 ```
 6. Commit all these results in Github.
 
-7. Activity dictionary has 158 entries in it.
+7. Activity dictionary has 148 entries in it.
 
-8. The attributes in the dictionary includes WikidataID, wikidataURL, description, etc.
+8. The attributes in the dictionary includes WikidataID, wikidataURL, description, term, name etc.
 
 ## Running `ami search` for the "activity dictionary" 
 1. For this dictionary we are searching in the `oil186 corpus`. 
