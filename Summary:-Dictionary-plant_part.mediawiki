@@ -1,0 +1,4 @@
+{| class="wikitable"
+|+ Summary
+|-
+! Intern !! Dictionary !! Entry attributes !
