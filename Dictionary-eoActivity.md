@@ -3,7 +3,8 @@
 ### Dictionary link
 [Find the dictionary Activity here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoActivity/eo_activity/activity.xml)
 ##  Overview:
-Creating Dictionary using SPARQL query 
+Creating Dictionary using SPARQL query For that I collect wikidata IDs from the existing dictionary of activity, which is a dictionary of 438 essential oil or constituent compound biochemical and/or biological activities, 340 of which are resolved to wikidata IDs, and 336 with descriptions of 250 characters or less, created by Emanuel Faria. https://github.com/petermr/CEVOpen/tree/master/dictionary/eoActivity/eo_activity/emanuel
+
 ##  Procedure
 1. Go to [https://www.wikidata.org/wiki/Wikidata:Main_Page](https://www.wikidata.org/wiki/Wikidata:Main_Page) and click on 'Query Service' at the left column. This will redirect you to Wikidata Query Service page where you can create your SPARQL query.
 2. Run SPARQL query using following command:
