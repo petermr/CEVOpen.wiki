@@ -1,6 +1,6 @@
 {| class="wikitable"
-|+ Intern Dictionaries
+|+ Summary of plant_part dictionary
 |-
-! Sno.!! Entry attributes!! Attribute Status !
+! Topics !! Entry attributes!! Attribute Status!
 |-
 |1|| State of dictionary<br/>number of terms<br/>number of terms with synonyms<br/>Percentage of entries with wikidataIDs<br/>percentage of entries with Wikipages<br/>Summary of page count in non-En laguages<br/>percentage of entries with images<br/>other links (Taxon,formal sites etc.)<br/>images<br/>Work still to be done<br/>user-facing documentation || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage|| C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/>C|| 
