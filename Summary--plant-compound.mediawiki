@@ -4,9 +4,9 @@
 |-
 ! Topics !! Entry attributes!! Attribute Status 
 |-
-|State of dictionary||Number of terms<br/>Number of terms with synonyms<br/>Percentage of entries with wikidataIDs<br/>Percentage of entries with Wikipages<br/>Summary of page count in non-En laguages<br/>Percentage of entries with images<br/>other links (Taxon,formal sites etc.)<br/>Images<br/>Work still to be done<br/>User-facing documentation || 898<br/>165<br/>100%<br/>100%<br/>NA<br/>95%<br/>.<br/>.<br/>.<br/>.<br/>|| 
+|State of dictionary||Number of terms<br/>Number of terms with synonyms<br/>Percentage of entries with wikidataIDs<br/>Percentage of entries with Wikipages<br/>Summary of page count in non-En laguages<br/>Percentage of entries with images<br/>other links (Taxon,formal sites etc.)<br/>Images<br/>Work still to be done<br/>User-facing documentation || 898<br/>165<br/>100%<br/>100%<br/>NA<br/>95%<br/>https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/plant_compound_image_chemform_1.xml<br/>https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/plant_compound_image_1.xml<br/>need to add synonyms<br/>.<br/>|| 
 |-
-|Searching with dictionary|| Test corpus used<br/>commands used<br/>Brief tutorial and link to output<br/>Searches with more than one dictioanry<br/>Problems in searching<br/>|| || 
+|Searching with dictionary|| Test corpus used<br/>commands used<br/>Brief tutorial and link to output<br/>Searches with more than one dictioanry<br/>Problems in searching<br/>||https://github.com/petermr/CEVOpen/tree/master/minicorpora/plantcompond || 
 |-
 |Use of dictionary|| Demonstration that other colleagues can use this dictionary<br/>Analysis of outputs<br/>searches with more than one dictioanry<br/>Problems in searching<br/>|| ||
 |-
