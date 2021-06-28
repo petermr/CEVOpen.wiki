@@ -1,4 +1,4 @@
 {| class="wikitable"
-|+ Summary
+|+ Intern Dictionaries
 |-
-! Intern !! Dictionary !! Entry attributes !
+! Sno.!! Entry attributes !! Attribute Status !
