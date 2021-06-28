@@ -1,6 +1,12 @@
 ## Owner: Vasant Kumar
 ## Dictionary Link
 - https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart/eoplant_part.xml
+## Overview:
+### Motivation and goals:
+- The goal is to construct a dictionary that has information about numerous plant parts as well as a brief description of each, including synonyms, descriptions, and names in multiple languages. In addition, the dictionary can be used to research or compare with other dictionaries to gain additional knowledge.
+### What I did:
+- Downloaded 1000 papers about plant parts.
+- Gathered the wikidata Ids for various plant parts and used them in a sparql query and transformed them to a dictionary using `amidict`.
 
 ## Aim: Creating Dictionary `plant_part `using SPARQL query.
 
