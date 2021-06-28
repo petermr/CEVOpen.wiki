@@ -43,7 +43,7 @@ amidict -vv --dictionary plant_compound --directory plant_compound --input sparq
 - Removed the duplicate terms that were present.
  
 ## running ami search for the dictionary plant_compound
-- For our dictionary we searched in the pcpapers100 corpus.
-- for ami search ,plant_compound and plant_material_history dictionary were used usinf the following command ami -p "pcpapers100" search --dictionary plant_material_history.xml plant_compound.xml.
-- After running the code on cmd the HTML documents were created in the minicorpora/pcpapers100 folder and all the papers were classified.
+- For our dictionary we searched in the plant compound corpus.
+- for ami search ,plant_compound disease and country were used usinf the following command ami -p plantcompound search --dictionary country disease.
+- After running the code on cmd the HTML documents were created in the minicorpora/plantcompound folder and all the papers were classified.
 
