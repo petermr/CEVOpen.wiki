@@ -7,8 +7,9 @@
 ### What I did:
 - Downloaded 1000 papers about plant parts.
 - Gathered the wikidata Ids for various plant parts and used them in a sparql query and transformed them to a dictionary using `amidict`.
-### IssuesI faced:
+### Issues I faced:
 - Earlier I was experiencing issues running queries as I did not posses much computational knowledge, However, through practice  I was able to run them 
+
 ## Aim: Creating Dictionary `plant_part `using SPARQL query.
 
 ## Steps:
