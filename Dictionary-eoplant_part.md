@@ -106,6 +106,6 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 - After running the code on cmd the HTML documents were created in the minicorpora/plantpart folder and all the papers were classified according to _plantpart_ .
 ![HTML file](https://user-images.githubusercontent.com/78352043/122606954-6c448100-d097-11eb-85fd-403f9f0f2141.jpg)
 
-
-
+## Running search_lib for the "Dictionary plant_part"
+-
  
