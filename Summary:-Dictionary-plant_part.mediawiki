@@ -2,7 +2,7 @@
 |+ Summary of plant_part dictionary
 |+ Dictionary owner: Vasant Kumar
 |-
-! Topics !! Entry attributes       !! Attribute Status 
+! Topics !! Entry attributes                         !! Attribute Status 
 |-
 |State of dictionary||Number of terms<br/>Number of terms with synonyms<br/>Percentage of entries with wikidataIDs<br/>Percentage of entries with Wikipages<br/>Summary of page count in non-En laguages<br/>Percentage of entries with images<br/>other links (Taxon,formal sites etc.)<br/>Images<br/>Work still to be done<br/>User-facing documentation ||112<br/>107<br/>100%<br/>80.3%(90 Wikipages)<br/>-<br/>24.46%<br/>-<br/>33<br/>-<br/>-|| 
 |-
