@@ -116,6 +116,8 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 - After running the code on cmd the HTML documents were created in the minicorpora/plantpart folder and all the papers were classified according to _plantpart_ .
 ![HTML file](https://user-images.githubusercontent.com/78352043/122606954-6c448100-d097-11eb-85fd-403f9f0f2141.jpg)
 - To do ami search using different dictionary for the corpus plant_part we can use `ami -p plantpart search --dictionary activity.xml`
+![Common data table2](https://user-images.githubusercontent.com/78352043/123586026-c664e500-d801-11eb-8133-3095397ce2a2.jpg)
+
 ## Running search_lib for the "Dictionary` plant_part`"
 - Results of`search_lib` can be seen here: https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib 
  
