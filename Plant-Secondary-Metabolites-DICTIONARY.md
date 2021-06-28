@@ -4,4 +4,5 @@
    the Wikidata IDs were searched manually.
 2. I searched papers (supplementary data) of genome wide association studies of Arabidopsis and Rice as well as Tomato (Introgression Lines) (Alseekh et 
    al., 2015; Matsuda et al., 2014).  
-3. [Plant secondary metabolites](https://drive.google.com/file/d/1vwwV8cjIB1vFs9aWgxHKJBO5tA6N26ef/view?usp=sharing)
+3. Presently, 1285 plant secondary metabolites are in dictionary.
+   [Plant secondary metabolites](https://drive.google.com/file/d/1vwwV8cjIB1vFs9aWgxHKJBO5tA6N26ef/view?usp=sharing)
