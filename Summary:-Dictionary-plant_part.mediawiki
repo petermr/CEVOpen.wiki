@@ -1,6 +1,8 @@
 {| class="wikitable"
 |+ Summary of plant_part dictionary
 |-
-! Topics !! Entry attributes!! Attribute Status!
+! Topics !! Entry attributes!! Attribute Status !
 |-
-|1|| State of dictionary<br/>number of terms<br/>number of terms with synonyms<br/>Percentage of entries with wikidataIDs<br/>percentage of entries with Wikipages<br/>Summary of page count in non-En laguages<br/>percentage of entries with images<br/>other links (Taxon,formal sites etc.)<br/>images<br/>Work still to be done<br/>user-facing documentation || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage|| C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/>C|| 
+|State of dictionary|| Number of terms<br/>Number of terms with synonyms<br/>Percentage of entries with wikidataIDs<br/>Percentage of entries with Wikipages<br/>Summary of page count in non-En laguages<br/>Percentage of entries with images<br/>other links (Taxon,formal sites etc.)<br/>Images<br/>Work still to be done<br/>User-facing documentation || || 
+|-
+|Searching with dictionary|| Test corpus used<br/>commands used<br/>Brief tutorial and link to output<br/>searches with more than one dictioanry<br/>Problems in searching<br/>|| || 
