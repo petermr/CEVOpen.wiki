@@ -10,4 +10,4 @@
 |-
 |Use of dictionary|| Demonstration that other colleagues can use this dictionary<br/>Analysis of outputs<br/>searches with more than one dictioanry<br/>Problems in searching<br/>|| ||
 |-
-|State of Report|| Method section<br/>Result section<br/>|| ||
+|State of Report|| Method section<br/>Result section<br/>|| https://github.com/950vasant/Vasant-/wiki/Thesis-Title:--Semantic-analysis-of-the-Literature-on-essential-oils-from-different-part-of-plants-with-reported-medicinal-activity||
