@@ -1,4 +1,6 @@
 ## Owner: Vasant Kumar
+## Dictionary Link
+- https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart/eoplant_part.xml
 
 ## Aim: Creating Dictionary `plant_part `using SPARQL query.
 
