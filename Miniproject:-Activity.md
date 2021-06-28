@@ -1,7 +1,5 @@
 ## **OWNER: Radhu Ladani**
-***
-## Title of the Thesis: 
-To build ontologies for annotating medicinal activity and essential oil's scientific literature in order to mine knowledge about the activities with specific compounds 
+
 ## Objective:
 - Development of activity dictionary to serve as a tool searching and annotating  scientific articles
 - Testing of getpapers; a web scrapper for open-source scientific literature and using it for the creation of a corpus of medicinal activity and essential oils scientific papers
