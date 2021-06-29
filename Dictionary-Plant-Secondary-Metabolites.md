@@ -10,7 +10,7 @@
    ?instance_of wdt:P31 wd:Q11173.
 
    ?instance_of wdt:P31 **wd:Q331818**.}
-   (replacing wd:Q331818 with wd:Q70702, wd:Q32528, wd:Q80218 and wd:Q222174
+   (replacing wd:Q331818 with wd:Q70702, wd:Q32528, wd:Q80218, wd:Q3234924 and wd:Q222174)
 
 
 2. I searched papers (supplementary data) of genome wide association studies of Arabidopsis and Rice as well as Tomato (Introgression Lines) (Alseekh et 
