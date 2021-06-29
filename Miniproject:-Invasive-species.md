@@ -1,14 +1,14 @@
 # InvasiveSpecies
 
 
-Use this template to collect data in the print/hack and continue afterwards. Include it your wikipage. You can "steal" design ideas from other miniprojects. At the end miniprojects should have a common structure but try to use your own words. Good scientists use simple words if possible. .
-
 ## Owner and collaborators
 
 * Kanishka Parashar
 
 ## Overview
 1. The dictionary contains information about aggressive invasive plants present worldwide.
+2. It consists of 469 plant invasive species.
+3. The dictionary contains: terms, name, taxon_name, taxon_common_name,synonyms, wikidataIDs, wikidataURL, wikipedia page, image, map of present invasive species.
  
 This should be "1-page" at a level that your classmates can understand. The world will also be looking at this. You can add hyperlinks if necessary.
 
