@@ -86,3 +86,34 @@ Figure: OUTPUT of AMI search in table with frequency.
 
 Figure: Plot of .SVG file.
 
+
+# Summary
+
+State of Dictionary|		
+entry|	831|
+term|	470|	
+synonym| 1340|	
+wikidataID| 463|	
+Map|	19|
+wikipediaPage|	401|	
+taxon_name|	916|	
+taxon_common_name| 460|	
+image|	639|
+map|	19|	
+language (Non-english)|	Chinease, Portugese,Swedish, Cebuano, Spanish, German, Urdu, Bohemian|	
+Name|	1383|	
+wikidataURL|	460|	
+		
+Searching with dictionary|		
+test corpus (corpora used)|	100 papers|	https://github.com/petermr/CEVOpen/tree/master/minicorpora/invasive|
+example of search commands:|	ami -p invasive sections, ami -p invasive search --dictionary invaisve_plant.xml|	
+brief tutorial on how to search with your dictionary|	https://github.com/petermr/CEVOpen/wiki/Miniproject:-Invasive-species|	
+use of dictionary|	demonstration that other collegues can and have used your dictionary:Radhu.|
+analysis of outputs|	United states has seen highly invasion followed by Europe and China.	|
+analysis of result|	https://github.com/petermr/CEVOpen/wiki/Mini-Project:-%E2%80%9CSemantic-analysis-of-the-literature-on-Plant-Invasive-Species%E2%80%9D|	
+		
+state of report|		
+methods section	|https://github.com/petermr/CEVOpen/wiki/Mini-Project:-%E2%80%9CSemantic-analysis-of-the-literature-on-Plant-Invasive-Species%E2%80%9D#chapter-5- methodology|	
+results section|	https://github.com/petermr/CEVOpen/wiki/Mini-Project:-%E2%80%9CSemantic-analysis-of-the-literature-on-Plant-Invasive-Species%E2%80%9D#chapter-6- result and discussion|	
+
+
