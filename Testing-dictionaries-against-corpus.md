@@ -17,3 +17,8 @@
    [Country Invasive plant](https://drive.google.com/file/d/1PmaTWoY2lh0SSJF3-zbkfg4459uJDzdk/view?usp=sharing)
 
    [Compound Invasive plant](https://drive.google.com/file/d/1ZpMUOHy33iQcTPDpiO7rCByxv9fxlDr2/view?usp=sharing)
+
+   [plant_material_history](https://drive.google.com/file/d/1Wuvbs84_OqYtxH5JuUSaCC-5BI1k2uwA/view?usp=sharing)
+
+4. invasive_plant, country, plant_material_history and plant_compound dictionaries are working well. After analyzing, I found values are coming from 
+   "Reference" section also. So, I will be analyzing results from ami_gui.   
