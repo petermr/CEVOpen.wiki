@@ -261,11 +261,11 @@ Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 - The dictionary consists of 469 plant invasive species terms, with their wikiData IDs, synonyms in English as well as other languages like- Chinese, French etc.
 
 ### ** Procedure to create dictionary- ** 
-- **Step 1.** I downloaded a list of 469 plant invasive species from the GISD database site.
+- **Step 1.** A list of 469 plant invasive species was downloaded from the GISD database site.
 https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species
 (file name export_gisd (1).csv )
 
-- **Step 2.** After I got the list. I found wikidataID for each plant and run a sparql query to build a dictionary ‘invasive_plant.xml’
+- **Step 2.**   WikidataID for each plant was mentioned and a sparql query was created to build a dictionary ‘invasive_plant.xml’
 
 Creation of dictionary- 
 Procedure:
