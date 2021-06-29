@@ -1,6 +1,6 @@
 **Testing dictionaries against corpus**
 
-1. I created "invasive plant" minicorpus using 
+1. I created "invasive plant" minicorpus of 500 research articles using 
 
    ``getpapers -q "invasive plant" -o corpora1 -x -p -k 500 -f corpora1/log.txt``
 
