@@ -400,8 +400,7 @@ https://github.com/petermr/CEVOpen/blob/master/dictionary/eoActivity/eo_activity
 
 The activity dictionary provides the following attributes for biological activities, as well as metadata about the different entities as follows:
 
-   The **description** parameter defines a human-readable string that describes the entry. It is frequently generated directly from Wikidata and can be used for grouping or disambiguation purposes.
-
+     The **description** parameter defines a human-readable string that describes the entry. It is frequently generated directly from Wikidata and can be used for grouping or disambiguation purposes.
    - The **name** is the preferred name for the term. It is case-sensitive and frequently appears in the text; the name and term may or may not be synonymous.
    - The **term** is the entry's one-of-a-kind lexical string (word). Terms are always written in lowercase and begin with a letter. In documents, the term may or may not be the linguistic entity.
    - The **wikidata ID & URL** is the Wikidata item's identifier. It resolves to the following address: https://wikidata.org/wiki/wikidata>. A Wikidata item has a unique identifier, and the relationships and graphs are language-independent.
