@@ -352,7 +352,7 @@ SELECT * WHERE {
 }
 
 ```
-5. The output of the above query generates the following results including a description, a WikiData ID, synonyms, terms, and the Wikipedia URL, as well as descriptions and synonyms in multiple languages. To download the entire result of the SPARQL document on a local machine follow the click on the  `Link` option and then `SPARQL endpoint`. 
+5. The output of the above query generates the following results including a description, a WikiData ID, synonyms, terms, and the Wikipedia URL, as well as descriptions and synonyms in multiple languages. To download the entire result of the SPARQL document on a local machine follow the click on the  'Link' option and then 'SPARQL endpoint'. 
 
     ![image](https://user-images.githubusercontent.com/70321942/122552949-99237480-d054-11eb-88ca-9551a61ba5c6.png)
 
