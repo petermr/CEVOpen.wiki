@@ -22,5 +22,5 @@
 
    [plant_genus](https://drive.google.com/file/d/101srT7lVzmfO1Ng9TCQeZ0pWii9ZBOEV/view?usp=sharing)
 
-4. invasive_plant, country, plant_material_history and plant_compound dictionaries are working well. After analyzing, I found values are coming from 
+4. invasive_plant, country, plant_material_history, plant_genus and plant_compound dictionaries are working well. After analyzing, I found values are coming from 
    "Reference" section also. So, I will be analyzing results from ami_gui.   
