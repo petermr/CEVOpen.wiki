@@ -12,7 +12,7 @@
 
    c. ``ami -p "corpora1" search --dictionary plant_compound.xml invasive_plant.xml``
 
-3. I am analyzing following data tables.
+3. I obtained following data tables.
 
    [Country Invasive plant](https://drive.google.com/file/d/1PmaTWoY2lh0SSJF3-zbkfg4459uJDzdk/view?usp=sharing)
 
