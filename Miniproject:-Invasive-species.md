@@ -9,11 +9,12 @@
 1. The dictionary contains information about aggressive invasive plants present worldwide.
 2. It consists of 469 plant invasive species.
 3. The dictionary contains: terms, name, taxon_name, taxon_common_name,synonyms, wikidataIDs, wikidataURL, wikipedia page, image, map of present invasive species.
+Link to dictionary: https://github.com/petermr/CEVOpen/blob/master/dictionary/Invasive_species/invasive_plant.xml
  
 ## Objectives:
 - Development of dictionary **plant_invasive** to serve as a tool searching and annotating scientific articles
 - Testing of getpapers; a web scrapper for open-source scientific literature and using it for the creation of a corpus "invasive"
-- Running a dictionary-based search within the created corpus and drawing relationships between plant sources and compounds with medicinal activity
+- Running a dictionary-based search within the created corpus and drawing relationships between plants and country.
 ## things you have done 
 
  - Created a SPARQL Query by using values.
