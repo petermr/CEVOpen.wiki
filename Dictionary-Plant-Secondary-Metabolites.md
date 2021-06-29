@@ -1,7 +1,7 @@
 **Plant Secondary Metabolites DICTIONARY:**
 
-1. I used wikipedia page (https://en.wikipedia.org/wiki/Secondary_metabolite#Plant_secondary_metabolites) to find out plant secondary metabolites. Most 
-   of the Wikidata IDs were searched manually. I also used SPARQL query
+1. I used wikipedia page (https://en.wikipedia.org/wiki/Secondary_metabolite#Plant_secondary_metabolites) to find out only name of plant secondary 
+   metabolites. Most of the Wikidata IDs were searched manually. I also used following SPARQL queries
 
    SELECT ?instance_of ?instance_ofLabel WHERE {
   
