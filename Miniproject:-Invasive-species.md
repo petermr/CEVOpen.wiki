@@ -82,6 +82,7 @@ Figure: OUTPUT of "ami-section"
 Figure: OUTPUT of AMI search in table with frequency.
 
 ![image](https://user-images.githubusercontent.com/77184334/123837525-93694100-d928-11eb-853d-de3a9758c1dc.png)
+![image](https://user-images.githubusercontent.com/77184334/123839886-49358f00-d92b-11eb-85ab-3bc2feba740d.png)
 
 Figure: Plot of .SVG file.
 
