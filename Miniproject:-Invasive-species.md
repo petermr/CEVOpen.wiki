@@ -58,3 +58,30 @@ For search_lib, download PAPERS into PROJECTS , find SECTIONS and index with (DI
 **General code syntax**: `python search_lib.py --dict --sect --proj`
 
 Link for search_lib result (Tester 3- Kanishka Parashar): https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib
+
+## Result and Discussion
+#### Result of getpapers.
+- Collected freely available paper from EUROPMC. Once command executive.
+
+![image](https://user-images.githubusercontent.com/77184334/123834757-67988c00-d925-11eb-864a-55dc4cd65015.png)
+
+Figure: Showing output of getpapers.
+
+#### Result of AMI section
+- Result of ami section. It sections the papers in directory.
+
+![image](https://user-images.githubusercontent.com/77184334/123835754-8d726080-d926-11eb-98ae-b785c56508d3.png)
+
+Figure: OUTPUT of "ami-section"
+
+#### Result of AMI search
+-Results are in the form of table , histogram and in the each folder results.
+
+![image](https://user-images.githubusercontent.com/77184334/123541581-ebeee180-d762-11eb-9df0-044bd3f263d0.png)
+
+Figure: OUTPUT of AMI search in table with frequency.
+
+![image](https://user-images.githubusercontent.com/77184334/123837525-93694100-d928-11eb-853d-de3a9758c1dc.png)
+
+Figure: Plot of .SVG file.
+
