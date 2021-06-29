@@ -1,0 +1,13 @@
+**Testing dictionaries against corpus**
+
+1. I created "invasive plant" minicorpus using 
+   getpapers -q "invasive plant" -o corpora1 -x -p -k 500 -f corpora1/log.txt
+
+2. I ran following commands
+   ami -p "corpora1" section
+   ami -p "corpora1" search --dictionary country.xml invasive_plant.xml
+   ami -p "corpora1" search --dictionary plant_compound.xml invasive_plant.xml
+
+3. I am analyzing following data tables.
+   [Country Invasive plant](https://drive.google.com/file/d/1PmaTWoY2lh0SSJF3-zbkfg4459uJDzdk/view?usp=sharing)
+   [Compound Invasive plant](https://drive.google.com/file/d/1ZpMUOHy33iQcTPDpiO7rCByxv9fxlDr2/view?usp=sharing)
