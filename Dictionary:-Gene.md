@@ -180,8 +180,9 @@ For all instances, gene name = locus name. Many genes have multiple names, eithe
 - All the locus Ids were provided by Gita mam in the XL sheet format
 
 ## _A. thaliana_
-- To get synonyms for the _A. thaliana_ for different locus Id I used `https://www.arabidopsis.org/` this website.
-- Uploaded the csv file on git hub ` https://github.com/petermr/CEVOpen/blob/master/dictionary/eoGene/plant_gene%20Arabidopsis.csv`
+- To get synonyms for the _A. thaliana_ for different locus Id I used https://www.arabidopsis.org/  website.
+- Websites contains all the data related Arabidopsis
+- Uploaded the csv file on git hub https://github.com/petermr/CEVOpen/blob/master/dictionary/eoGene/plant_gene%20Arabidopsis.csv
 ## _M. domestica ,E. grandis_
-- Information of synonyms were retireved using different literature `https://github.com/petermr/CEVOpen/tree/master/dictionary`
+- Information of synonyms were retireved using different literature https://github.com/petermr/CEVOpen/tree/master/dictionary
 
