@@ -1,6 +1,6 @@
 **Plant Secondary Metabolites DICTIONARY:**
 
-1. Presently, **2957 ****plant **secondary metabolites are in dictionary. I have to remove few duplicates. Please, find dictionary.
+1. Presently, **2957** **plant** secondary metabolites are in dictionary. I have to remove few duplicates. Please, find dictionary.
 
    [Plant secondary metabolites version 1](https://drive.google.com/file/d/12rT4vyaY57S00DOLMZ9jNNtjKJx8xeUa/view?usp=sharing)
 
