@@ -259,6 +259,7 @@ Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 - **Header/ Description**: There are zero or more <desc> description elements in the header. These can include metadata about dates, maintenance and provenance.
 - **Entry/ Body**: A dictionary’s primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q- number), obviating the need for ongoing identifier maintenance.
 - The dictionary consists of 469 plant invasive species terms, with their wikiData IDs, synonyms in English as well as other languages like- Chinese, French etc.
+- Link to the summary of dictionary content: https://github.com/petermr/CEVOpen/wiki/Miniproject:-Invasive-species
 
 ### ** Procedure to create dictionary- ** 
 - **Step 1.** A list of 469 plant invasive species was downloaded from the GISD database site.
