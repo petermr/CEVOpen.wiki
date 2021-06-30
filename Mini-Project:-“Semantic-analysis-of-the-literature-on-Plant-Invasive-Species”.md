@@ -3,22 +3,22 @@
 **“Semantic analysis of literature on Plant Invasive Species”** the research work was conducted at the interface of National Institute of Plant Genome Research (NIPGR), New Delhi, India and University of Cambridge, UK, with the following objective:
 - To establish a dictionary which will be used to search for annotated scientific literature. 
 - To create a corpus of an invasive plant by using the getpapers toolkit.
-- To get the possible information about geographical location of invasive plants.
+- To get possible information about geographical location of invasive plants.
 # Chapter 1: INTRODUCTION
-The project will develop and implement open-source tools such as- **Wikipedia**, **Wikidata**, **Python**, **Java** and **data mining** in combination with conceptual tools for discovering, combining, cleaning and semantically categorizing scholarly documents that contain significant number of plant invasive species.
-The aim of the project is to make information accessible to the community in coherent manner. Here, we used GitHub as Open Notebook tool to store the information of each activity. The project has grown significantly and branched out into different areas of research. The various parts of the project are as follows: 
+The project will develop and implement open-source tools such as **Wikipedia**, **Wikidata**, **Python**, **Java** and **data mining** in combination with conceptual tools for discovering, combining, cleaning and semantically categorizing scholarly documents that contain a significant number of plant invasive species.
+The project aims to make information accessible to the community incoherent manner. Here, we used GitHub as an Open Notebook tool to store the information of each activity. The project has grown significantly and branched out into different areas of research. The various parts of the project are as follows: 
 ### 1.1 CEVOpen
-Project aims to develop semantic atlas of invasive plant and their properties like geographical location, their chemistry.
+The project aims to develop a semantic atlas of invasive plant and their properties like geographical location, their chemistry.
 
 The link to the project page: https://github.com/petermr/CEVOpen#readme
 
 It includes:
 
-- Contentmining of Open Phytochemical literature for plant medicinal activities.
+- Content mining of Open Phytochemical literature for plant medicinal activities.
 
 - It is an open project, started to analyse or study the activity and composition of plant essential oils available in open excess literature, using EuropePMC and ContentMine’s pygetpapers/ami.
 
-- It includes the information like:
+- It includes information like:
 
 -- Plant name and its identity
 
@@ -30,19 +30,19 @@ It includes:
 
 ![image](https://user-images.githubusercontent.com/77184334/123540594-73395680-d75d-11eb-8639-94617bd8f59e.png)
 
-Figure 1: Showing the Introduction of CEVOpen project.
+Figure 1: Showing Introduction of the CEVOpen project.
 
 ### 1.2 INVASIVE SPECIES
 - The word "invasive" originated from the french word "invasif" meaning "tending to invade" or "aggressive".
 
-- These are the species which are not naturally found in a native environment, they are introduced by the people in an environment willingly or accidently. 
+- These are the species that are not naturally found in a native environment, they are introduced by the people in an environment willingly or accidentally. 
 
-- The new species has a negative impact to its new environment. It invades the habitat/ region, causing ecological, environmental, and economic damage.
+- The new species has a negative impact on its new environment. It invades the habitat/ region, causing ecological, environmental, and economic damage.
 
 - Species may include organisms like- plants, animals, algae, fungi, microbes etc.
 
 
-- They are also called as ‘Alien species.’
+- They are also called ‘Alien species.’
 
 - There are some characteristics shown by invasive species:
 
@@ -53,25 +53,25 @@ Figure 1: Showing the Introduction of CEVOpen project.
  
 •	High dispersal rate
  
-•	Phenotypic plasticity: the ability to grow in the new introduced environment.
+•	Phenotypic plasticity: the ability to grow in the newly introduced environment.
 
-•	Ecological competence: to high tolerance for a wide range of environmental conditions.
+•	Ecological competence: a too high tolerance for a wide range of environmental conditions.
 
 •	Ability to feed on a range of foods.
 
 
 #### Importance of Invasive Species: 
 
-Apart from being harmful to the native habitat, the invasive plants are being introduced by people in their country knowingly or unknowingly by considering them as “ornamental plant” also because of a short benefit they provide.
+Apart from being harmful to the native habitat, the invasive plants are being introduced by people in their country knowingly or unknowingly by considering them as “ornamental plants” also because of a short benefit they provide.
 - Invasive species also helps the environment by providing food, nesting sites, and shelter.
 - They help to prevent soil erosion by securing sediment and soil.
 
-#### Why it is important to study about Invasive Species:
+#### Why it is important to study Invasive Species:
 
-- It is important to study about invasive species as they have devastating impacts on native biota or natural ecosystem by destroying or replacing native food. 
+- It is important to study invasive species as they have devastating impacts on native biota or natural ecosystems by destroying or replacing native food. 
 - They can disturb the food chain.
-- They can also alter the abundance or diversity of species that are important habitat for native life.
-- In their new habitat invasive species may become predator, competitor, parasite and disease of native or domesticated plant and animal. 
+- They can also alter the abundance or diversity of species that are important habitats for native life.
+- In their new habitat, invasive species may become predators, competitors, parasites and diseases of native or domesticated plants and animals. 
 
 #### One of the famous quotes by **‘Sean Henna’**
 
@@ -83,22 +83,22 @@ Invasive plant species have a drastic impact on the native population, species, 
 
 a)	Mechanical removal of invasive plants from an area.
 
-b)	Construction of barrier to prevent their spread.
+b)	Construction of barriers to prevent their spread.
 
 c)	Reduction of their population size by biochemical methods- biocides.
 
 #### World’s most affected countries:
 
-Researchers across the world teamed up to built up information about the worldwide spread of invasive species and their threats, providing a global- scale outlook at how the introduction and spread of invasive species could shift in coming decades as a result of increasing globalization and climate change.
-- According, to** “The Times” data,** researchers found that the United States and China act as the top sources of invasive species because of high level of trade across the world. It has been reported that countries like- Peru, Thailand, Afghanistan, Angola etc are at the high risk of invasive species invasion and they have a low capacity to respond to the invasion because of lack of resources.
+Researchers across the world teamed up to built-up information about the worldwide spread of invasive species and their threats, providing a global-scale outlook at how the introduction and spread of invasive species could shift in coming decades as a result of increasing globalization and climate change.
+- According, to** “The Times” data,** researchers found that the United States and China act as the top sources of invasive species because of the high level of trade across the world. It has been reported that countries like- Peru, Thailand, Afghanistan, Angola etc are at the a high risk of invasive species invasion and they have a low capacity to respond to the invasion because of lack of resources.
 
 #### World’s most aggressive invasive Plant species:
 
-- Some of the most aggressive Invasive Plant species are _Lantana camara_ native species of Central and South America, _Prosopis juliflora_, native to Mexico, Central northern South America. Followed by Kudzu, this invasive plant has become a very serious problem in countries like United States Fiji, Australia, New Zealand, Italy, and Canada. Other Plant species namely Caulerpa Seaweed, Cheat grass, Giant Hogweeds also among the most aggressive Invasive Plant species found around the world.  Cheat grass is mostly found in United states and Giant Hogweed possibly the newest most aggressive plant Invasive species on earth, it has become a huge concern that is rapidly spreading across Canada.
+- Some of the most aggressive Invasive Plant species are _Lantana camara_ native species of Central and South America, _Prosopis juliflora_, native to Mexico, Central northern South America. Followed by Kudzu, this invasive plant has become a very serious problem in countries like United States Fiji, Australia, New Zealand, Italy, and Canada. Other Plant species namely Caulerpa Seaweed, Cheatgrass, Giant Hogweeds also among the most aggressive Invasive Plant species found around the world.  Cheatgrass is mostly found in the United States and Giant Hogweed possibly the newest most aggressive plant Invasive species on earth, it has become a huge concern that is rapidly spreading across Canada.
 
 #### Information sources to study about Invasive species:
 
-To find information about invasive species refer the following link-
+To find information about invasive species refer to the following link-
 - **GISD DATABASE** - Global Invasive Species Database (http://www.iucngisd.org/gisd/)
 
 ![image](https://user-images.githubusercontent.com/77184334/123540763-476aa080-d75e-11eb-94df-994430702c79.png)
@@ -107,54 +107,54 @@ Figure 2: Showing the GISD database webpage.
 
 ### 1.3 MY AIM IN THE PROJECT
 
-- Collect information from all freely visible scientific publications on plant invasive species and transform them to uniform form.
+- Collect information from all freely visible scientific publications on plant invasive species and transform them into an uniform form.
 
 - Use of text mining machines to extract meaning from articles.
 
-- To build a dictionary containing around 400 plant invasive species with **terms, synonyms, common names, taxon name, wikidata ID, wikidata url, Wikipedia url, image, map view for search, classification and understanding.**
+- To build a dictionary containing around 400 plant invasive species with **terms, synonyms, common names, taxon name, wiki data ID, wiki data URL, Wikipedia URL, image, map view for search, classification and understanding.**
 
 # Chapter 2: LITERATURE REVIEW
 
-Invasive, alien or non- native species are the plant species which show major threat to local or global biodiversity, including negative socio- economic and human health impacts. The positive socio- economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies, and legislation rules are in place to regulate the spread of invasive alien species in the forest eco-system. Hybridisation, species competition and spread of diseases are the major threats cause by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is by human activities, a large number of human activities has been found responsible for the spread of invasive plant species for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with the human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition for example- Impatiens parviflora in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intra species competition for limited resources.
+Invasive, alien or non-native species are the plant species which show a major threat to local or global biodiversity, including negative socio-economic and human health impacts. The positive socio-economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies and legislation rules are in place to regulate the spread of invasive alien species in the forest ecosystem. Hybridisation, species competition and the spread of diseases are the major threats caused by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is human activities, a large number of human activities has been found responsible for the spread of invasive plant species, for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition for example- _Impatiens parviflora_ in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intraspecies competition for limited resources.
 
-Invasive species have a negative environmental impact and social impacts, including loss to biodiversity, thereby understanding the impact of invasive plant species has important application for invasive species management in general. By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
+Invasive species have a negative environmental impact and social impacts, including biodiversity loss, thereby understanding the impact of invasive plant species has important application for invasive species management in general. By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
 
 # Chapter 3: TOOLS AND DATABASES
-1. Collection of data from scholarly publications and analyse from installed software and change it in an easily readable form and post on wiki page.
+1. Collection of data from scholarly publications and analyse from installed software and change it in an easily readable form and post on the wiki page.
 
 2. Essential software and system run
 
 
-a)	pygetpapers
+  a)	pygetpapers
 
-b)	pyami
+  b)	pyami
 
-c)	ami_search
+  c)	ami_search
 
-d)	search_lib.py
+  d)	search_lib.py
 
-e)	python and jupyter notebook
+  e)	python and jupyter notebook
 
-f)	gui
+  f)	gui
 
-g)	ami_gui
+  g)	ami_gui
 
-h)	py ami_gui
+  h)	py ami_gui
 
-i)	pycharm
+  i)	pycharm
 
-j)	vscode
+  j)	vs code
 
 # Chapter 4: MATERIALS AND METHODS
 
 ### getpapers
 
-- It is a tool developed for searching research articles from the EuropePMC, IEEE, ArXiv and Crossref API by using command line service.
-- Further read at: https://github.com/ContentMine/getpapers
+- It is a tool developed for searching research articles from the EuropePMC, IEEE, ArXiv and Crossref API by using the command line service.
+- Further read at:``` https://github.com/ContentMine/getpapers ```
 - Installation: https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
 1. Go to the `nvm-windows` and download the latest version of `nvm-setup.zip`
 2. To install the node, `run nvm install latest` in the command-line
-3. To install the getpapers, run  `npm install --global getapapers`
+3. To install the getpapers, run  `npm install --global getpapers`
 - Give command `getpapers` in command line to check for installation, cmd should look like-
 ![image](https://user-images.githubusercontent.com/77184334/123540949-40905d80-d75f-11eb-9beb-f29ea41932ec.png)
 
@@ -164,13 +164,13 @@ Figure 3: Showing cmd window for getpaper installation.
 
 ### pygetpapers
 
-- It is a python version of getpapers. This software is developed to access to open scientific repositories, gather hits and download articles in a systematic and non- interactive manner.
+- It is a python version of getpapers. This software is developed to access open scientific repositories, gather hits and download articles in a systematic and non-interactive manner.
 - Further read: https://github.com/petermr/pygetpapers
 - Installation: https://github.com/petermr/pygetpapers/blob/main/README.md#6-installation
 1. Download python along with pip from: https://www.python.org/downloads/ 
 2. Cloned the repository using git clone command to the local computer: `git clone https://github.com/petermr/pygetpapers`
 3. Run the command: `pip install git+git://github.com/petermr/pygetpapers`
-- Give command `pygetpapers` in command line to check for installation, the cmd window should look like-
+- Give command `pygetpapers` in the command line to check for installation, the cmd window should look like-
 ![image](https://user-images.githubusercontent.com/77184334/123540996-936a1500-d75f-11eb-9590-1e46fac7a4a3.png)
 
 Figure 4: showing cmd window for successful installation of pygetpapers.
@@ -179,12 +179,12 @@ Figure 4: showing cmd window for successful installation of pygetpapers.
 
 ### ami
 
-It is toolkit to analyse collected document on local storage. The software is written in Java. It turns documents into knowledge. It includes features tools for downloading scientific papers, creating sections and xml, analyzing componets (text, tables, diagrams), creating dictionaries and searching.
+It is a toolkit to analyse collected document on local storage. The software is written in Java. It turns documents into knowledge. It includes features tools for downloading scientific papers, creating sections and XML, analyzing components (text, tables, diagrams), creating dictionaries and searching.
 Further read: https://github.com/petermr/ami3
 Installation: https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
-1. Download the backend software such as java, jdk, maven and git and set the path for them
+1. Download the backend software such as java, JDK, maven and git and set the path for them
 2. Open the command line and git clone the repository ami3: `git clone https://github.com/petermr/ami3`
-3. In ami3 path, run the command: `mvn install -Dmaven.test.skip=true`
+3. In ami3 path, run the command: `MVN install -Dmaven.test.skip=true`
 
 ### ami section: 
 
@@ -195,19 +195,19 @@ General syntax: ``` ami -p <cproject> section ```
 ### ami search:
 General syntax: ``` ami -p <cproject><directory> search -dictionary <path> ```
 
--It analyses and searches the keywords in repository and create a frequency data table and histogram.
+-It analyses and searches the keywords in the repository and create a frequency data table and histogram.
 
 ### ami dict:
 General syntax: ``amidict -vv –dictionary <name of dictionary> --directory <Path of the directory folder> --input <SPARQL endpoint output name> create --informat wikisparqlxml --sparqlmap wikidataURL = item, name = itemLabel, term = itemLabel --transformName wikidataID=EXTRACT(wikidataURL,./(.))``
 
-- The command is used to convert sparql output of SPARQL endpoint into dictionary format.
+- The command is used to convert the sparql output of SPARQL endpoint into dictionary format.
 
 ### pyami/ ami_gui.py:
 - It is the python version of ami tool. It helps to read and analyse data by displaying search frequencies graphs.
 - To run ami_gui.py, it is important to clone the following repositories into the local machine by using command line service.
 
 ### git clone:
--To run software, following repositories have to be cloned into the local machinery by giving command on command line prompt (cmd) : ``` git clone (copy path of specific repository) ```
+-To run the software, following repositories have to be cloned into the local machinery by giving the command on command line prompt (cmd) : ``` git clone (copy path of specific repository) ```
 - dictionary: git clone https://github.com/petermr/dictionary
 
 - CEVOpen: git clone https://github.com/petermr/CEVOpen
@@ -223,7 +223,7 @@ Command on cmd: ``` C:\Users\HP PC\openDiagram\physchem\python>python ami_gui.py
 Figure 5: Showing a tk window for ami_gui.py run for invasive species against invasive corpora for different sections.
 
 ### WIKIDATA
-It is free and open source of knowledge accessible by both humans and machines. It acts as a central storage for data including Wikipedia, Wikitionary, Wikisource, and others. It is document oriented database, focusing on items, property and identifiers (QID).
+It is a free and an open source of knowledge accessible by both humans and machines. It acts as a central storage for data including Wikipedia, Wikitionary, Wikisource, and others. It is document oriented database, focusing on items, property and identifiers (QID).
 
 ![image](https://user-images.githubusercontent.com/77184334/123541113-636f4180-d760-11eb-95bc-47992aae7198.png)
 
@@ -242,25 +242,25 @@ To run search_lib.py
 Give command on cmd- ``` C:\Users\HP PC\openDiagram\physchem\python>python search_lib.py ```
 - Test report for search_lib.py : https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib 
 
-### Basic workflow of the tools:
+### The basic workflow of the tools:
 
-This is the process workflow for searching open repositories using linked data dictionaries, based on wikidata, retrieving information, and performing machine learning analysis to produce catalogues and knowledge graphs. 
+This is the process workflow for searching open repositories using linked data dictionaries, based on wiki data, retrieving information, and performing machine learning analysis to produce catalogs and knowledge graphs. 
 ![image](https://user-images.githubusercontent.com/77184334/123541196-ceb91380-d760-11eb-86a8-7060afbbc0cf.png)
 
 Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 
 # Chapter 5: METHODOLOGY
 ### 5.1 ** Creation of Dictionary “plant_invasive” **
-- Dictionary are collections of terms accompanied by supporting information such as descriptions, wikidataIDs, the purpose of the project dictionaries is to:
+- Dictionary is a collection of terms accompanied by supporting information such as descriptions, wikidataIDs, the purpose of the project dictionaries is to:
 •	Identify words and phrases (“entities”) within the documents.
 •	To establish connections between their meaning and context (“ontologies”).
 •	To assemble a subset of terms that express a high-level concept of plant invasive and properties.
 ***Structure of dictionary-***
-- Dictionaries is supported by XML, JSON. The section defines specific elements and their associated attributes.
-- **Dictionary/Title**: It is root element containing the title, must be a single word and MUST be the filename’s base.
+- The dictionary is supported by XML, JSON files. The section defines specific elements and their associated attributes.
+- **Dictionary/Title**: It is the root element containing the title, must be a single word and MUST be the filename’s base.
 - **Header/ Description**: There are zero or more <desc> description elements in the header. These can include metadata about dates, maintenance and provenance.
-- **Entry/ Body**: A dictionary’s primary component is its entries. An entry is a well-defined object that is typically associated with a Wikidata item. This assigns it a unique identifier (Q- number), obviating the need for ongoing identifier maintenance.
-- The dictionary consists of 469 plant invasive species terms, with their wikiData IDs, synonyms in English as well as other languages like- Chinese, French etc.
+- **Entry/ Body**: A dictionary’s primary component is its entries. An entry is a well-defined object that is typically associated with a Wiki data item. This assigns it a unique identifier (Q- number), obviating the need for ongoing identifier maintenance.
+- The dictionary consists of 469 plant invasive species terms, with their wiki Data IDs, synonyms in English as well as other languages like- Chinese, French etc.
 - Link to the summary of dictionary content: https://github.com/petermr/CEVOpen/wiki/Miniproject:-Invasive-species
 
 ### ** Procedure to create dictionary- ** 
@@ -268,13 +268,13 @@ Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species
 (file name export_gisd (1).csv )
 
-- **Step 2.**   WikidataID for each plant was mentioned and a sparql query was created to build a dictionary ‘invasive_plant.xml’
+- **Step 2.**   WikidataIDs for each plant was mentioned and a SPARQL query was created to build a dictionary ‘invasive_plant.xml’
 
 Creation of dictionary- 
 Procedure:
 
-1. Go to wikidata query page: https://query.wikidata.org/ and create SPARQL query.
-2. Run SPARQL query using following command
+1. Go to wiki data query page: https://query.wikidata.org/ and create a SPARQL query.
+2. Run the SPARQL query using following command
 
 ```
 ## Selecting the prefered label
@@ -329,19 +329,19 @@ wd:Q2086536 wd:Q190887 wd:Q310208 wd:Q1316058 wd:Q932729 wd:Q2701053 wd:Q2673511
 } 
 
 ```
-3. After getting result download SPARQL endpoint from the link and get the SPARQL file.
-4. Open SPARQL file in notepad
+3. After getting  the result, a SPARQL endpoint from the link was downloaded and got the SPARQL file.
+4. Open the SPARQL file in notepad
 5. Use amidict for SPARQL mapping by the following command:
 
 ``` 
 amidict -vv --dictionary invasive_plants --directory plantinvasivespecies --input sparql/sparql4 create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,Description=itemDescription,_p627_iucn_taxonid=ICUN_taxon_ID,_p225_taxon_name=taxon_name,_p1843_taxon_common_name=t --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*)) --synonyms=itemAltLabel 
 
 ```
-6. Commit changes in github.
+6. Commit changes in Github.
 
 7. Dictionary Invasive_plant has about 460 invasive plant entries.
  
-8. Attributes in the dictionary are : WikidataID, WikidataURL, Description, Common name, plant IUCN status, Image, map view, taxon, taxon common name, synonyms etc for all the species mentioned, however "map view" is not present for each species.
+8. Attributes in the dictionary are: WikidataIDs, WikidataURLs, Description, Common name, plant IUCN status, Image, map view, taxon, taxon common name, synonyms etc for all the species mentioned, however "map view" is not present for each species.
 
 ![image](https://user-images.githubusercontent.com/77184334/123541329-92d27e00-d761-11eb-8157-1df3adc85a77.png)
 
@@ -349,34 +349,35 @@ Figure 9: Showing invasive plant dictionary page.
 
 - The dictionary provides the following attributes for biological activities as well as metadata about the different entities as follows:
 
-The description parameter defines a string that describe the entry. It is frequently generated directly from Wikidata.
+The description parameter defines a string that describes the entry. It is frequently generated directly from Wiki data.
 
-* The **name** is the preferred name for the term. It is case- sensitive and frequently appears in the text, the name and term may or may or may not be synonymous.
+* The **name** is the preferred name for the term. It is case-sensitive and frequently appears in the text, the name and term may or may or may not be synonymous.
 
 * The **taxon_common_name** is name for plant taxon name.
 
-* The **wikidata ID & URL** are the wikidata item’s identifier. 
+* The **wiki data ID & URL** are the wiki data item’s identifiers. 
 
-* The Wikipedia page is referred to as Wikipedia. It is frequently used as term which gives the detail information of species.
+* The Wikipedia page is referred to as Wikipedia. It is frequently used as term that gives a detailed information of species.
 
-* The **map.view** it gives the information about the geographical location of the plant.
+* The **map.View** it gives information about the geographical location of the plant.
 
 - Dictionary link: https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species
 
 
 ### 5.2 Test search tools with DICTIONARY against MINICORPUS
-Develop minicorpus ‘invasive’
+Develop mini corpus ‘invasive’
 •	Query: getpapers -q "(invasive plant species)" -n -x -o invasive -f invasive/log.txt
 
-•	The command getpapers will initiate the process and -q refers to query which is to be searched. The query is entered in inverted commas as is done in "(invasive plant species)". The next element is -o which refers to output directory and the parameter that follows it in the name of the directory which is invasive in our case. Then, -x -p corresponds to xml and pdf files to be included in our search and -k 100 limits our search to 100 files only.
+•	The command getpapers will initiate the process and -q refers to query which is to be searched. The query is entered in inverted commas as is done in "(invasive plant species)". The next element is -o which refers to output directory and the parameter that follows it in the name of the directory which is invasive in our case. Then, -x -p corresponds to XML and PDF files to be included in our search and -k 100 limits our search to 100 files only.
 
-•	getpapers used to create corpus of medicinal activity.
+•	getpapers used to create corpus of plant invasive species.
 
-•	Created a html database by using ami search 
+•	Created an Html database by using ami search 
 
 command- c:\Users\HP PC\CEVOpen\minisorpora>ami -p “invasive” search --dictionary invasive_plant.xml eo_activity.xml plant_compound.xml https://github.com/petermr/CEVOpen/tree/master/minicorpora
 
-Additionally, we are looking for alternative dictionaries on country to get the possible insights from the open scientific literature regarding the association between invasive plant and their geographical education. 
+Additionally, we are looking for alternative dictionaries on country to get the possible insights from the open scientific literature regarding the association between invasive plant and their geographical location. 
+
 The link for other dictionaries: https://github.com/petermr/CEVOpen/tree/master/dictionary
 
 # Chapter 6: RESULT AND DISCUSSION
@@ -385,17 +386,17 @@ The following results from the material and methods, which enable us to address 
 The successful completion of ami section command, the papers are divided into the following sections:
 ![image](https://user-images.githubusercontent.com/77184334/123541536-bea23380-d762-11eb-9464-11f88bb39246.png)
 
-Figure 10: Showing ami section result of downloaded paper.
+Figure 10: Showing ami section result of the downloaded paper.
 
 ### Result of ami search
-The successful completion of ami section command, generates a complete data table representing searches in row.
+The successful completion of ami section command, generates a complete data table representing searches in a row.
 (link- https://github.com/petermr/CEVOpen/blob/master/dictionary/Invasive_species/full.dataTables.html )
 ![image](https://user-images.githubusercontent.com/77184334/123541581-ebeee180-d762-11eb-9df0-044bd3f263d0.png)
 
 Figure 11: Showing data table picture.
 
 ### Result of ami_gui.py
-The successful completion of ami_gui.py command for corpus ‘invasive’ in the Invasive species dictionary gives the histograms related to various sections of paper. After analysing the data, I prepared a list of 25 plant invasive species which were common in various sections of papers like- title, table, references etc.
+The successful completion of the ami_gui.py command for corpus ‘invasive’ in the Invasive species dictionary gives the histograms related to various sections of the paper. After analysing the data, I prepared a list of 25 plant invasive species which were common in various sections of papers like- title, table, references etc.
 ![image](https://user-images.githubusercontent.com/77184334/123541619-13de4500-d763-11eb-8699-4f72fcfaae98.png)
 
 Figure 12: Designed Excel Sheet for ami_gui.py results, containing the species which are present in different sections of downloaded papers along with the new species and the words used to address invasive species.
@@ -404,17 +405,17 @@ Figure 12: Designed Excel Sheet for ami_gui.py results, containing the species w
 
 Figure 13: Bar Chart representing the name of plant invasive species present in the downloaded literature. 
 
-The above mentioned bar chart depicts that the ‘abstract’ and ‘title’ section of paper contains most of the names of plant invasive species. For example- All 25 species mentioned appeared in ‘abstract’ section of paper.
+The above-mentioned bar chart depicts that the ‘abstract’ and ‘title’ section of paper contains most of the names of plant invasive species. For example- All 25 species mentioned appeared in the ‘abstract’ section of the paper.
 
 ![image](https://user-images.githubusercontent.com/77184334/123541693-67509300-d763-11eb-9d47-b96aca6df79a.png)
 
 Figure 14: The bar chart represents the comparative visualisation of plant invasive species with the countries. 
 
-According to the bar graph above, **United State** act as a major hub for plant invasive species representing almost 24 plant species invasions, followed by **Europe** and **China**. From the above bar diagram **Puerto Rico** has the list amount of invasive plant species in the country.
+According to the bar graph above, **United States** acts as a major hub for plant invasive species representing almost 24 plant species invasions, followed by **Europe** and **China**. From the above bar diagram, **Puerto Rico** has the least of invasive plant species in the country.
 
 ## DISCUSSION
 
-The results interpret that most of invasive species like- _Lantana camara_, _Prosopis juliflora_, _Alliaria petiole_ etc are the most studied and comes under the world topmost aggressive plant invasive species. Regions like- United states, Europe are more prominent to the invasive plant invasion, reason for which could be the high rate of tourism across the countries, still further studies are required to get to any conclusion. There are many Federal and State agencies involved in regulating the invasive species, but still there are not accepted standard for regulating all types of invasive species in all geographic areas.  We have included the following information resources from the open access literature for the information purpose, thereby should not be considered to be complete, as the dictionary and the resources are subject to change with time or addition of new information. The present study can extend to retrieve information about the chemical compounds present in or extracted by the invasive plant species which will help to study their spread.
+The results interpret that the most of invasive species like- _Lantana camara_, _Prosopis juliflora_, _Alliaria petiole_ etc are the most studied and comes under the world topmost aggressive plant invasive species. Regions like- United States, Europe are more prominent to the invasive plant invasion, reason for which could be the high rate of tourism across the countries, still further studies are required to get to any conclusion. There are many Federal and State agencies involved in regulating the invasive species, but still there are not accepted standard for regulating all types of invasive species in all geographic areas.  We have included the following information resources from the open access literature for the information purpose, thereby should not be considered to be complete, as the dictionary and the resources are subject to change with time or addition of new information. The present study can extend to retrieve information about the chemical compounds present in or extracted by the invasive plant species which will help to study their spread.
 
 # Chapter 7: CONCLUSION
 CEVOpen's goal is to work as an open- source for discovering, aggregating, and semantically enriching scholarly documents that contain significant amounts of information about plant invasive species; like- their geographical locations, countries they are found in. The objective of the project is to create an automated system which is capable of reading scientific literature and extracting its structure and meaning, with a particular emphasis in plant invasive species. 
