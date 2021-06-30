@@ -44,7 +44,7 @@ Figure 1: Showing Introduction of the CEVOpen project.
 
 - They are also called ‘Alien species.’
 
-- There are some characteristics shown by invasive species:
+- Some characteristics shown by invasive species:
 
 
 •	Rapid reproduction 
@@ -115,7 +115,7 @@ Figure 2: Showing the GISD database webpage.
 
 # Chapter 2: LITERATURE REVIEW
 
-Invasive, alien or non-native species are the plant species which show a major threat to local or global biodiversity, including negative socio-economic and human health impacts. The positive socio-economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies and legislation rules are in place to regulate the spread of invasive alien species in the forest ecosystem. Hybridisation, species competition and the spread of diseases are the major threats caused by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is human activities, a large number of human activities has been found responsible for the spread of invasive plant species, for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition for example- _Impatiens parviflora_ in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intraspecies competition for limited resources.
+Invasive, alien or non-native species are the plant species which show a major threat to local or global biodiversity, including negative socio-economic and human health impacts. The positive socio-economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies and legislation rules are in place to regulate the spread of invasive alien species in the forest ecosystem. Hybridisation, species competition and the spread of diseases are the major threats caused by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is human activities, a large number of human activities has been found responsible for the spread of invasive plant species, for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition, _Impatiens parviflora_ in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intraspecies competition for limited resources.
 
 Invasive species have a negative environmental impact and social impacts, including biodiversity loss, thereby understanding the impact of invasive plant species has important application for invasive species management in general. By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
 
@@ -222,14 +222,14 @@ Command on cmd: ``` C:\Users\HP PC\openDiagram\physchem\python>python ami_gui.py
 
 Figure 5: Showing a tk window for ami_gui.py run for invasive species against invasive corpora for different sections.
 
-### WIKIDATA
+### WIKI DATA
 It is a free and an open source of knowledge accessible by both humans and machines. It acts as a central storage for data including Wikipedia, Wikitionary, Wikisource, and others. It is document oriented database, focusing on items, property and identifiers (QID).
 
 ![image](https://user-images.githubusercontent.com/77184334/123541113-636f4180-d760-11eb-95bc-47992aae7198.png)
 
 Figure 6: Showing wikidata search page finding information of Lantana camara (aggressive invasive species).
 
-### Wikidata SPARQL query service
+### Wiki data SPARQL query service
 
 -It is a semantic query language to formulate queries using knowledge databases. 
 ![image](https://user-images.githubusercontent.com/77184334/123541143-8ef22c00-d760-11eb-89fb-6398f24dd55b.png)
@@ -255,22 +255,25 @@ Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 •	Identify words and phrases (“entities”) within the documents.
 •	To establish connections between their meaning and context (“ontologies”).
 •	To assemble a subset of terms that express a high-level concept of plant invasive and properties.
-***Structure of dictionary-***
+
+###**Structure of dictionary-**
+
 - The dictionary is supported by XML, JSON files. The section defines specific elements and their associated attributes.
-- **Dictionary/Title**: It is the root element containing the title, must be a single word and MUST be the filename’s base.
+- **Dictionary/Title**: It is the root element containing the title, must be a single word and mUST be the filename’s base.
 - **Header/ Description**: There are zero or more <desc> description elements in the header. These can include metadata about dates, maintenance and provenance.
 - **Entry/ Body**: A dictionary’s primary component is its entries. An entry is a well-defined object that is typically associated with a Wiki data item. This assigns it a unique identifier (Q- number), obviating the need for ongoing identifier maintenance.
 - The dictionary consists of 469 plant invasive species terms, with their wiki Data IDs, synonyms in English as well as other languages like- Chinese, French etc.
 - Link to the summary of dictionary content: https://github.com/petermr/CEVOpen/wiki/Miniproject:-Invasive-species
 
 ### ** Procedure to create dictionary- ** 
+
 - **Step 1.** A list of 469 plant invasive species was downloaded from the GISD database site.
 https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species
 (file name export_gisd (1).csv )
 
 - **Step 2.**   WikidataIDs for each plant was mentioned and a SPARQL query was created to build a dictionary ‘invasive_plant.xml’
 
-Creation of dictionary- 
+**Creation of dictionary-**
 Procedure:
 
 1. Go to wiki data query page: https://query.wikidata.org/ and create a SPARQL query.
@@ -365,8 +368,9 @@ The description parameter defines a string that describes the entry. It is frequ
 
 
 ### 5.2 Test search tools with DICTIONARY against MINICORPUS
-Develop mini corpus ‘invasive’
-•	Query: getpapers -q "(invasive plant species)" -n -x -o invasive -f invasive/log.txt
+ Mini corpus ‘invasive’ was developed:
+
+•	Query: ``` getpapers -q "(invasive plant species)" -n -x -o invasive -f invasive/log.txt ```
 
 •	The command getpapers will initiate the process and -q refers to query which is to be searched. The query is entered in inverted commas as is done in "(invasive plant species)". The next element is -o which refers to output directory and the parameter that follows it in the name of the directory which is invasive in our case. Then, -x -p corresponds to XML and PDF files to be included in our search and -k 100 limits our search to 100 files only.
 
@@ -374,7 +378,9 @@ Develop mini corpus ‘invasive’
 
 •	Created an Html database by using ami search 
 
-command- c:\Users\HP PC\CEVOpen\minisorpora>ami -p “invasive” search --dictionary invasive_plant.xml eo_activity.xml plant_compound.xml https://github.com/petermr/CEVOpen/tree/master/minicorpora
+command- ``` c:\Users\HP PC\CEVOpen\minisorpora>ami -p “invasive” search --dictionary invasive_plant.xml eo_activity.xml plant_compound.xml ``` 
+
+Link to the corpora https://github.com/petermr/CEVOpen/tree/master/minicorpora
 
 Additionally, we are looking for alternative dictionaries on country to get the possible insights from the open scientific literature regarding the association between invasive plant and their geographical location. 
 
