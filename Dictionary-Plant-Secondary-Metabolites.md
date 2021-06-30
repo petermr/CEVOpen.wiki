@@ -23,3 +23,6 @@
 
 3. Presently, 1285 plant secondary metabolites are in dictionary.
    [Plant secondary metabolites](https://drive.google.com/file/d/1vwwV8cjIB1vFs9aWgxHKJBO5tA6N26ef/view?usp=sharing)
+
+4. Here, we are focusing on only **plant** secondary metabolites. There are natural product databases available. However, they contain microbial natural 
+   products also and some such databases require subscription and are not open access. 
