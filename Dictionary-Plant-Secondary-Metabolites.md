@@ -10,14 +10,16 @@
    ?instance_of wdt:P31 wd:Q11173.
 
    ?instance_of wdt:P31 **wd:Q331818**.}
+
    (replacing wd:Q331818 with wd:Q70702, wd:Q32528, wd:Q80218, wd:Q3234924 and wd:Q222174)
 
 
 2. I searched papers (supplementary data) of genome wide association studies of Arabidopsis and Rice as well as Tomato (Introgression Lines) (Alseekh et 
-   al., 2015; Matsuda et al., 2014).  
+   al., 2015; Matsuda et al., 2014; Wu et al., 2018).  
    (https://academic.oup.com/plcell/article/27/3/485/6118131, 
     https://www.pnas.org/content/110/50/20320, 
-    https://onlinelibrary.wiley.com/doi/10.1111/tpj.12681)
+    https://onlinelibrary.wiley.com/doi/10.1111/tpj.12681,
+    https://doi.org/10.1016/j.molp.2017.08.012)
 
 3. Presently, 1285 plant secondary metabolites are in dictionary.
    [Plant secondary metabolites](https://drive.google.com/file/d/1vwwV8cjIB1vFs9aWgxHKJBO5tA6N26ef/view?usp=sharing)
