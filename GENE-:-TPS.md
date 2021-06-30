@@ -7,7 +7,6 @@
    genes from 378 species.
 
 3. Please, find Gene dictionary here (https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/eoGene/eo_Gene.xml)
-   (https://github.com/petermr/CEVOpen/blob/master/dictionary/eoGene/eo_Gene_identifier.xml).
 
 4. I have also mapped those Uniprot ids to EMBL/GenBank/DDBJ CDS IDs. 
    [GENE TPS Uniprot IDs for 8409 genes](https://drive.google.com/file/d/1pUwJsLAv-0sL46wgS7SjOyFBGi89Uljm/view?usp=sharing)
@@ -28,4 +27,9 @@
 
 10. Found 7 new plant species from 
    (https://digitalcommons.wustl.edu/cgi/viewcontent.cgi?filename=5&article=9240&context=open_access_pubs&type=additional)
+
+11. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for 539 new TPS genes. However, Uniprot IDs are not available for 
+    these 528 TPS genes. 
+
+12. So, now dictionary contain 8949 TPS genes from 385 species.
  
