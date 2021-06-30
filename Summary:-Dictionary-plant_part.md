@@ -1,15 +1,15 @@
 # Summary of plant_part dictionary
 ## State of dictionary:
-  - number of terms
-  - number of terms with synonyms
-  - percentage of entries with wikidataIDs
-  - percentage of entries with Wikipages
-  - summary of page count in non-EN languages
-  - percentage of entries with images
-  - other links (taxon, formal sites (GDIS, etc.)
-  - images 
-  - work still to be done on dictionary
-  - user-facing documentation on the dictionary
+  - number of terms : 112
+  - number of terms with synonyms: 107
+  - percentage of entries with wikidataIDs: 100%
+  - percentage of entries with Wikipages: 80.35
+  - summary of page count in non-EN languages: 
+  - percentage of entries with images: 24.46%
+  - other links (taxon, formal sites (GDIS, etc.): NA
+  - images: 33/112
+  - work still to be done on dictionary: 
+  - user-facing documentation on the dictionary:
 ## Searching with dictionary:
   - test corpus (corpora used)
   - examples of search commands
