@@ -165,7 +165,9 @@ Figure 3: Showing cmd window for getpaper installation.
 ### pygetpapers
 
 - It is a python version of getpapers. This software is developed to access open scientific repositories, gather hits and download articles in a systematic and non-interactive manner.
+
 - Further read: https://github.com/petermr/pygetpapers
+
 - Installation: https://github.com/petermr/pygetpapers/blob/main/README.md#6-installation
 1. Download python along with pip from: https://www.python.org/downloads/ 
 2. Cloned the repository using git clone command to the local computer: `git clone https://github.com/petermr/pygetpapers`
@@ -180,8 +182,11 @@ Figure 4: showing cmd window for successful installation of pygetpapers.
 ### ami
 
 It is a toolkit to analyse collected document on local storage. The software is written in Java. It turns documents into knowledge. It includes features tools for downloading scientific papers, creating sections and XML, analyzing components (text, tables, diagrams), creating dictionaries and searching.
-Further read: https://github.com/petermr/ami3
-Installation: https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
+
+-Further read: https://github.com/petermr/ami3
+
+-Installation: https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
+
 1. Download the backend software such as java, JDK, maven and git and set the path for them
 2. Open the command line and git clone the repository ami3: `git clone https://github.com/petermr/ami3`
 3. In ami3 path, run the command: `MVN install -Dmaven.test.skip=true`
@@ -193,21 +198,26 @@ General syntax: ``` ami -p <cproject> section ```
 - The command is used to divide downloaded papers into sections- front, body, back, floats and groups.
 
 ### ami search:
+
 General syntax: ``` ami -p <cproject><directory> search -dictionary <path> ```
 
 -It analyses and searches the keywords in the repository and create a frequency data table and histogram.
 
 ### ami dict:
+
 General syntax: ``amidict -vv –dictionary <name of dictionary> --directory <Path of the directory folder> --input <SPARQL endpoint output name> create --informat wikisparqlxml --sparqlmap wikidataURL = item, name = itemLabel, term = itemLabel --transformName wikidataID=EXTRACT(wikidataURL,./(.))``
 
 - The command is used to convert the sparql output of SPARQL endpoint into dictionary format.
 
 ### pyami/ ami_gui.py:
+
 - It is the python version of ami tool. It helps to read and analyse data by displaying search frequencies graphs.
 - To run ami_gui.py, it is important to clone the following repositories into the local machine by using command line service.
 
 ### git clone:
+
 -To run the software, following repositories have to be cloned into the local machinery by giving the command on command line prompt (cmd) : ``` git clone (copy path of specific repository) ```
+
 - dictionary: git clone https://github.com/petermr/dictionary
 
 - CEVOpen: git clone https://github.com/petermr/CEVOpen
@@ -216,6 +226,7 @@ General syntax: ``amidict -vv –dictionary <name of dictionary> --directory <Pa
 - openDiagram: git clone https://github.com/petermr/openDiagram
 
 ### Running: ami_gui.py after cloning the repositories.
+
 Command on cmd: ``` C:\Users\HP PC\openDiagram\physchem\python>python ami_gui.py ```
 
 ![image](https://user-images.githubusercontent.com/77184334/123541100-34f16680-d760-11eb-9377-445c8213b38e.png)
@@ -223,6 +234,7 @@ Command on cmd: ``` C:\Users\HP PC\openDiagram\physchem\python>python ami_gui.py
 Figure 5: Showing a tk window for ami_gui.py run for invasive species against invasive corpora for different sections.
 
 ### WIKI DATA
+
 It is a free and an open source of knowledge accessible by both humans and machines. It acts as a central storage for data including Wikipedia, Wikitionary, Wikisource, and others. It is document oriented database, focusing on items, property and identifiers (QID).
 
 ![image](https://user-images.githubusercontent.com/77184334/123541113-636f4180-d760-11eb-95bc-47992aae7198.png)
@@ -239,6 +251,7 @@ Figure 7: showing wikidata query service page.
 ### search_lib.py
 
 To run search_lib.py
+
 Give command on cmd- ``` C:\Users\HP PC\openDiagram\physchem\python>python search_lib.py ```
 - Test report for search_lib.py : https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib 
 
@@ -340,7 +353,7 @@ wd:Q2086536 wd:Q190887 wd:Q310208 wd:Q1316058 wd:Q932729 wd:Q2701053 wd:Q2673511
 amidict -vv --dictionary invasive_plants --directory plantinvasivespecies --input sparql/sparql4 create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,Description=itemDescription,_p627_iucn_taxonid=ICUN_taxon_ID,_p225_taxon_name=taxon_name,_p1843_taxon_common_name=t --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*)) --synonyms=itemAltLabel 
 
 ```
-6. Commit changes in Github.
+6. Commit changes in GitHub.
 
 7. Dictionary Invasive_plant has about 460 invasive plant entries.
  
