@@ -403,6 +403,8 @@ Figure 12: Designed Excel Sheet for ami_gui.py results, containing the species w
 
 ![image](https://user-images.githubusercontent.com/77184334/123541656-3e300280-d763-11eb-9a1a-460c5bf2d03b.png)
 
+Link for excel sheet https://github.com/petermr/CEVOpen/blob/master/dictionary/Invasive_species/Plant_invasive%20(1).xlsx
+
 Figure 13: Bar Chart representing the name of plant invasive species present in the downloaded literature. 
 
 The above-mentioned bar chart depicts that the ‘abstract’ and ‘title’ section of paper contains most of the names of plant invasive species. For example- All 25 species mentioned appeared in the ‘abstract’ section of the paper.
@@ -412,6 +414,8 @@ The above-mentioned bar chart depicts that the ‘abstract’ and ‘title’ se
 Figure 14: The bar chart represents the comparative visualisation of plant invasive species with the countries. 
 
 According to the bar graph above, **United States** acts as a major hub for plant invasive species representing almost 24 plant species invasions, followed by **Europe** and **China**. From the above bar diagram, **Puerto Rico** has the least of invasive plant species in the country.
+
+Link for the spreadsheet data used to make bar chart for plant invasive species and countries invaded https://github.com/petermr/CEVOpen/blob/master/dictionary/Invasive_species/plantinvasivespecies_country_data.csv
 
 ## DISCUSSION
 
