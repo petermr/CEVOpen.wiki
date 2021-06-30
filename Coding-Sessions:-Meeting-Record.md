@@ -66,3 +66,19 @@
 - Tried fixing Radhu and Sagar's duplicate synonyms problem. 
 - Display of pygetpapers crossref and use cases. 
 
+## Date: 2021-06-30
+## Participants: PMR, Shweata, Ayush
+- Ayush and Shweata updated about their work on Ethics Statement. They have come up with a prototype to build a feedback loop of looking for ethics committees and key phrases in labelled sections and using them to filter unlabeled ethics statements. They also spent a huge chunk of time debugging their code. They had to re-think their logic of getting the dictionary key by splitting the path. This resulted in getting only the last paragraphs of each section - which was the problem. We resolved it by changing the dictionary key to the section of the path independent of the users working directory. 
+- In relation to Ethics Statement. Comments from PMR:
+    - Linear workflow doesn't always work. As the project grows, it gets complex. There will be more looping and branching. 
+    - There are different levels that we are working with: Project -> CTree -> sections -> paragraphs -> sentences -> words. It's important, at each step, to know what you are working with. 
+    - KNIME: A tool to visualize workflow can be employed. 
+- We, then, moved on to `pyami`. The points we mainly discussed where 
+    - config.ini
+    - symbols
+    - loggers
+- We also discussed what made our project unique. What is it, 10 years down the line, users would use `pygetpapers` and `pyami` for? The answers that came up were:
+    - `pygetpapers` can act as a single point entry for multiple repositories, thanks to its modular format. It acts as a wrapper for all of what's out there. 
+    - The whole pygetpapers and `pyami` system gives **power to the readers**. 
+    - Even if people were to reinvent the wheels of the functionalities `pyami` has, the data structure (C-project structure) is something that will forever last. It is because it is based on strong ideas based on Linux. (Data Structure + Algorithm) = Program
+- PMR also mentioned the invitee to speak at the INYAS mid-year meeting. His primary focus for the talk would be open science - tools for liberating science in the context of the global south -  and the role of young scientists. The details will evolve over the week with active contributions from the team. 
