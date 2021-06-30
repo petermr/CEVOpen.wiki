@@ -1,13 +1,27 @@
 {| class="wikitable"
 |+ Summary of plant_part dictionary
-|+ Dictionary owner: Vasant Kumar
-|-
-! Topics !! Entry attributes !! Attribute Status 
-|-
-|State of dictionary||Number of terms<br/>Number of terms with synonyms<br/>Percentage of entries with wikidataIDs<br/>Percentage of entries with Wikipages<br/>Summary of page count in non-En laguages<br/>Percentage of entries with images<br/>other links (Taxon,formal sites etc.)<br/>Images<br/>Work still to be done<br/>User-facing documentation ||112<br/>107<br/>100%<br/>80.3%(90 Wikipages)<br/>-<br/>24.46%<br/>-<br/>33<br/>-<br/>-|| 
-|-
-|Searching with dictionary|| Test corpus used<br/>commands used<br/>Brief tutorial and link to output<br/>Searches with more than one dictioanry<br/>Problems in searching<br/>||<br/>https://github.com/petermr/CEVOpen/wiki/Dictionary-eoplant_part<br/> || 
-|-
-|Use of dictionary|| Demonstration that other colleagues can use this dictionary<br/>Analysis of outputs<br/>searches with more than one dictioanry<br/>Problems in searching<br/>|| ||
-|-
-|State of Report|| Method section<br/>Result section<br/>||https://github.com/950vasant/Vasant-/wiki/Thesis-Title:--Semantic-analysis-of-the-[…]-from-different-part-of-plants-with-reported-medicinal-activity||
+* state of dictionary:
+  - number of terms
+  - number of terms with synonyms
+  - percentage of entries with wikidataIDs
+  - percentage of entries with Wikipages
+  - summary of page count in non-EN languages
+  - percentage of entries with images
+  - other links (taxon, formal sites (GDIS, etc.)
+  - images 
+  - work still to be done on dictionary
+  - user-facing documentation on the dictionary
+* searching with dictionary:
+  - test corpus (corpora used)
+  - examples of search commands
+  - brief tutorial on how to search with your dictionary
+  - links to output of searches
+  - searches with more than one dictionary (cooccurrence)
+  - problems in searching
+* use of dictionary
+  - demonstration that other colleagues can and have used your dictionary
+  - analysis of outputs - frequency of terms WITH insightful commentary
+  - analysis of outputs - cooccurrence analysis
+ * state of report:
+  - methods section
+  - results section
