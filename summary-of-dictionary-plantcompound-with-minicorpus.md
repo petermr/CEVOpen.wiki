@@ -1,7 +1,7 @@
 ## **OWNER: Talha Hasan**
 
 ## creating dictionary
-To create this Dictionary using SPARQL query I collect wikidata IDs from the existing dictionary of Eocompound.
+To create this Dictionary using SPARQL query I collect wikidata IDs from the existing dictionary of eocompound.
 -which is A dictionary of 2114 constituent chemical compounds extracted from Essential Oils converted from essoldb1.0.
 -Dr. Gitanjali Yadav, Ph.D., Computational Biology Laboratory, NIPGR National Institute of Plant Genome Research, Lecturer, University of Cambridge Dept. of Plant Sciences and Ambarish Kumar are the respective authors for the dictionary.
 -Clyde Davies, https://www.chem4word.co.uk/, Peter Murray-Rust, Reader Emeritus in Molecular Informatics, Unilever Centre, Dept. Of Chemistry University of Cambridge, were the contributor and the last update was by Ambarish Kumar.
