@@ -13,8 +13,11 @@
 ## Aim: Creating Dictionary `plant_part `using SPARQL query.
 
 ## Steps:
+- Collected wikidata IDs from the previous dictionary created by Emanuel Faria containing 285 entries. 
+- Previous dictionary link : https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart/eoPlantPart.xml
 - Follow this link https://www.wikidata.org/wiki/Wikidata:Main_Page and click on the 'Query Service' visible a the left column. 
 - Then you will be redirect to Wikidata Query Service page where you have to create your SPARQL query.
+- I created a SPARQL query using the wikidata IDs that I collected from previous dictionary.
 - Following this command below you will be able to run SPARQL query.
 - Click on the blue play button available at down left side.
 ```
@@ -105,7 +108,8 @@ SELECT * WHERE {
 amidict -vv --dictionary plant_part --directory plant_part --input sparql create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,Description=itemDescription,Hindi=hindiLabel,Hindi_description=hindi,Hindi_altLabel=hindialtLabel,Tamil=tamilLabel,Tamil_description=tamil,Tamil_altLabel=tamilaltLabel,Spanish=esLabel,Spanish_description=es,Spanish_altLabel=esaltLabel,French=frLabel,French_description=fr,French_altLabel=fraltLabel,Germam=deLabel,German_description=de,German_altLabel=dealtLabel,Chinese=zhLabel,Chinese_altLabel=zhaltLabel,Chinese_description=zh,Urdu=urLabel,Urdu_altLabel=uraltLabel,Urdu_description=ur --transformName wikidataID=EXTRACT(wikidataURL,./(.)) --synonyms=itemAltLabel
 ```
 
-- Dictionary contains 112 entries.
+- At present dictionary contains 112 entries.
+-
 - Uploaded on Github
 - The dictionary contains  WikidataID, wikidataURL, description, etc.
 - Removed the unecessary terms that were present.
