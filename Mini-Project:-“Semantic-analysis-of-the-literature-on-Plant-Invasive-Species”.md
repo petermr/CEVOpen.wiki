@@ -8,7 +8,7 @@
 The project will develop and implement open-source tools such as **Wikipedia**, **Wikidata**, **Python**, **Java** and **data mining** in combination with conceptual tools for discovering, combining, cleaning and semantically categorizing scholarly documents that contain a significant number of plant invasive species.
 The project aims to make information accessible to the community incoherent manner. Here, we used GitHub as an Open Notebook tool to store the information of each activity. The project has grown significantly and branched out into different areas of research. The various parts of the project are as follows: 
 ### 1.1 CEVOpen
-The project aims to develop a semantic atlas of invasive plant and their properties like geographical location, their chemistry.
+The project aims to develop a semantic atlas of invasive plant and their properties like geographical location/country.
 
 The link to the project page: https://github.com/petermr/CEVOpen#readme
 
