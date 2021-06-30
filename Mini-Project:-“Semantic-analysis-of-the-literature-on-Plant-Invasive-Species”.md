@@ -265,14 +265,17 @@ Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 # Chapter 5: METHODOLOGY
 ### 5.1 ** Creation of Dictionary “plant_invasive” **
 - Dictionary is a collection of terms accompanied by supporting information such as descriptions, wikidataIDs, the purpose of the project dictionaries is to:
+
 •	Identify words and phrases (“entities”) within the documents.
+
 •	To establish connections between their meaning and context (“ontologies”).
+
 •	To assemble a subset of terms that express a high-level concept of plant invasive and properties.
 
 ###**Structure of dictionary-**
 
 - The dictionary is supported by XML, JSON files. The section defines specific elements and their associated attributes.
-- **Dictionary/Title**: It is the root element containing the title, must be a single word and mUST be the filename’s base.
+- **Dictionary/Title**: It is the root element containing the title, must be a single word and must be the filename’s base.
 - **Header/ Description**: There are zero or more <desc> description elements in the header. These can include metadata about dates, maintenance and provenance.
 - **Entry/ Body**: A dictionary’s primary component is its entries. An entry is a well-defined object that is typically associated with a Wiki data item. This assigns it a unique identifier (Q- number), obviating the need for ongoing identifier maintenance.
 - The dictionary consists of 469 plant invasive species terms, with their wiki Data IDs, synonyms in English as well as other languages like- Chinese, French etc.
