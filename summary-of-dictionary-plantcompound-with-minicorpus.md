@@ -43,13 +43,15 @@ amidict -vv --dictionary plant_compound --directory plant_compound --input sparq
 - Upload on Github
 - The dictionary contains  WikidataID, wikidataURL, description, etc.
 - Removed the duplicate terms that were present.
+### Dictionary link
+[Find the dictionary plant_compound.xml here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/plant_compound.xml)
 ## Objective:
 - Development of compound dictionary to serve as a tool for searching and annotating  scientific articles
 - Testing of getpapers; a web scrapper for open-source scientific literature and using it for the creation of a corpus of plant compound and essential oils scientific papers
 - Running a dictionary-based search within the created corpus and drawing relationships between plant compound and essential oils
 ## Introduction:
 - Creating minicorpus using `getpapers` and `ami` query. [Installation of getpapers & ami](https://github.com/petermr/openVirus/wiki/Documentation-of-getpapers-&-ami) 
--## Methods and Methodology:
+## Methods and Methodology:
 
 # Getpapers:
 - `getpapers` is a simple, powerful tool for querying repositories of scholarly articles using a simple one-line command.
