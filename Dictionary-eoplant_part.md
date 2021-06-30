@@ -109,7 +109,6 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 ```
 
 - At present dictionary contains 112 entries.
--
 - Uploaded on Github
 - The dictionary contains  WikidataID, wikidataURL, description, etc.
 - Removed the unecessary terms that were present.
