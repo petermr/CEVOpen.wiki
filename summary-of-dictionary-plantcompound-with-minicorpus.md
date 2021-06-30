@@ -48,6 +48,21 @@ amidict -vv --dictionary plant_compound --directory plant_compound --input sparq
 - Removed the duplicate terms that were present.
 ### Dictionary link
 [Find the dictionary plant_compound.xml here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/plant_compound.xml)
+
+* state of dictionary:
+  - number of terms- 898
+  - number of terms with synonyms- 165
+  - percentage of entries with wikidataIDs- 100%
+  - percentage of entries with Wikipages- 100%
+  - summary of page count in non-EN languages- NA
+  - percentage of entries with images- 46.3%
+  - work still to be done on dictionary- synonyms dictionary is resent in work folder, it is needed to be combined with the main dictionary
+  - user-facing documentation on the dictionary
+* searching with dictionary:
+  - test corpus (corpora used)- essential oil and plant compound
+  - examples of search commands- shown below
+  - brief tutorial on how to search with your dictionary-
+
 ## Objective:
 - Development of compound dictionary to serve as a tool for searching and annotating  scientific articles
 - Testing of getpapers; a web scrapper for open-source scientific literature and using it for the creation of a corpus of plant compound and essential oils scientific papers
