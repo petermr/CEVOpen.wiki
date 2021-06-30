@@ -33,6 +33,8 @@ It includes:
 Figure 1: Showing the Introduction of CEVOpen project.
 
 ### 1.2 INVASIVE SPECIES
+- The word "invasive" originated from the french word "invasif" meaning "tending to invade" or "aggressive".
+
 - These are the species which are not naturally found in a native environment, they are introduced by the people in an environment willingly or accidently. 
 
 - The new species has a negative impact to its new environment. It invades the habitat/ region, causing ecological, environmental, and economic damage.
