@@ -115,7 +115,7 @@ Figure 2: Showing the GISD database webpage.
 
 # Chapter 2: LITERATURE REVIEW
 
-Invasive, alien or non-native species are the plant species which show a major threat to local or global biodiversity, including negative socio-economic and human health impacts. The positive socio-economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies and legislation rules are in place to regulate the spread of invasive alien species in the forest ecosystem. Hybridisation, species competition and the spread of diseases are the major threats caused by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is human activities, a large number of human activities has been found responsible for the spread of invasive plant species, for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition, _Impatiens parviflora_ in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intraspecies competition for limited resources.
+Invasive, alien or non-native species are the plant species which show a major threat to local or global biodiversity, including negative socio-economic and human health impacts. The positive socio-economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies and legislation rules are in place to regulate the spread of invasive alien species in the forest ecosystem. Hybridization, species competition and the spread of diseases are the major threats caused by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is human activities, a large number of human activities has been found responsible for the spread of invasive plant species, for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition, _Impatiens parviflora_ in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intraspecies competition for limited resources.
 
 Invasive species have a negative environmental impact and social impacts, including biodiversity loss, thereby understanding the impact of invasive plant species has important application for invasive species management in general. By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
 
@@ -187,7 +187,7 @@ It is a toolkit to analyse collected document on local storage. The software is 
 
 -Installation: https://github.com/petermr/openVirus/wiki/INSTALLING-ami3
 
-1. Download the backend software such as java, JDK, maven and git and set the path for them
+1. Download the backend software such as Java, JDK, maven and git and set the path for them
 2. Open the command line and git clone the repository ami3: `git clone https://github.com/petermr/ami3`
 3. In ami3 path, run the command: `MVN install -Dmaven.test.skip=true`
 
@@ -370,7 +370,7 @@ Figure 9: Showing invasive plant dictionary page.
 
 The description parameter defines a string that describes the entry. It is frequently generated directly from Wiki data.
 
-* The **name** is the preferred name for the term. It is case-sensitive and frequently appears in the text, the name and term may or may or may not be synonymous.
+* The **name** is the preferred name for the term. It is case-sensitive and frequently appears in the text, the name and term may or may not be synonymous.
 
 * The **taxon_common_name** is name for plant taxon name.
 
@@ -418,7 +418,7 @@ The successful completion of ami section command, generates a complete data tabl
 Figure 11: Showing data table picture.
 
 ### Result of ami_gui.py
-The successful completion of the ami_gui.py command for corpus ‘invasive’ in the Invasive species dictionary gives the histograms related to various sections of the paper. After analysing the data, I prepared a list of 25 plant invasive species which were common in various sections of papers like- title, table, references etc.
+The successful completion of the ami_gui.py command for corpus ‘invasive’ in the Invasive species dictionary gives the histograms related to various sections of the paper. After analysing the data, A list of 25 plant invasive species was prepared which were common in various sections of papers like- title, table, references etc.
 ![image](https://user-images.githubusercontent.com/77184334/123541619-13de4500-d763-11eb-8699-4f72fcfaae98.png)
 
 Figure 12: Designed Excel Sheet for ami_gui.py results, containing the species which are present in different sections of downloaded papers along with the new species and the words used to address invasive species.
