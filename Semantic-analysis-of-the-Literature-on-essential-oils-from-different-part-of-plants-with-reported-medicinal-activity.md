@@ -131,11 +131,11 @@ dictionary: git clone https://github.com/petermr/dictionary
 
 # Dictionary
 - Dictionaries are the collections of terms, complemented with information such as descriptions, origin and, above all, links to other terminological resources, especially the Wikidata. It contains following terms:
-### ID: identifier that has been serialised.
-### Name: a human-readable string that describes the idea.
-### Term: a specific string that identifies a topic.
-### Wikidata: A unique identification for each normalised dictionary term that links to Wikidata.org, a free and open knowledge source that both people and machines may access and update.
-### Description: A brief description of the plant part that has been identified in that row.
+- ID: identifier that has been serialised.
+- Name: a human-readable string that describes the idea.
+- Term: a specific string that identifies a topic.
+- Wikidata: A unique identification for each normalised dictionary term that links to Wikidata.org, a free and open knowledge source that both people and machines may access and update.
+- Description: A brief description of the plant part that has been identified in that row.
 
 # Steps for creation of dictionary:
 - Collected wikidata IDs from the existing dictionary created by Emanuel Faria containing 285 entries. 
