@@ -18,8 +18,8 @@
    (replacing wd:Q331818 with wd:Q70702, wd:Q32528, wd:Q80218, wd:Q3234924 and wd:Q222174)
 
 
-2. I searched papers (supplementary data) of genome wide association studies of Arabidopsis and Rice as well as Tomato (Introgression Lines) (Alseekh et 
-   al., 2015; Matsuda et al., 2014; Wu et al., 2018).  
+2. To get names of plant secondary metabolites, I searched papers (supplementary data) of genome wide association studies of Arabidopsis and Rice as well 
+   as Tomato (Introgression Lines) (Alseekh et al., 2015; Matsuda et al., 2014; Wu et al., 2018).  
    (https://academic.oup.com/plcell/article/27/3/485/6118131, 
 
     https://www.pnas.org/content/110/50/20320, 
