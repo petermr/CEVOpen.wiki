@@ -1,3 +1,6 @@
+# Thoughts on the blog and key messages:
+- Simon
+- PMR
 ## Present Scenario:
 Climate change, pandemics, and so on. How to tackle these challenges as humanity progresses? We all are doing what we can. With the advent of technology and automation, we ought to make the best use of it. But are we really doing it? How can automation and mining text data help in contributing to solve global challenges? 
 ## Defining the problem
