@@ -20,6 +20,7 @@ The Biosynthseis of aromatic substances occurs in the leaves, which are where th
 -The following link gives a step-by-step tutorial for installing getpapers on your local system: 
  https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
 - Open a command line and enter getpapers, to validate the installation. 
+
 ``` 
 C:\Users\vasan>getpapers
 
@@ -44,7 +45,7 @@ C:\Users\vasan>getpapers
     --filter <filter object>  filter by key value pair, passed straight to the crossref api only
     -r, --restart             restart file downloads after failure
 ```
-
+ `getpapers -q <" Required title"> -o <output directory> -x<xml> -p<pdf> -k <amount/quantity of papers required>`
 ## pygetpapers
 - Pygetpapers is a python version of getpapers. It makes requests to open access scientific text repositories, analyses the hits, and downloads the articles without further interaction. Ayush Garg has created this tool that makes possible to search for scientific articles. The tool is available on GitHub.
 - The following link gives a step-by-step tutorial for installing getpapers on your local system:
@@ -96,10 +97,18 @@ optional arguments:
   -c, --makecsv         Stores the per-document metadata as csv. Works only with --api method.
   --synonym             Results contain synonyms as well.
 ```
-
+`pygetpapers -q <"project title"> -o <output directory> -x<xml> -p<pdf> -k <number of papers required> -c <csv metadata file>`
 ## ami
-- ami is a simple tool written in Java used for managing research papers according to our use. It can be used to download, annotate, analyze texts, tables and diagrams along with creating dictionaries. Papers can be divided into body,front,back and groups using `ami section`. Sectioning downloaded files provides a tree structure for us, allowing us to navigate the file's information more easily. `ami search` analyses and searches the keywords in the project repository, producing the term's frequency data table and the corpus's histogram. In order to convert the SPARQL end point results into the dictionary format, the `amidict` is used.
+- ami is a simple tool written in Java used for managing research papers according to our use. It can be used to download, annotate, analyze texts, tables and diagrams along with creating dictionaries. 
+- Papers can be divided into body,front,back and groups using `ami section`. Sectioning downloaded files provides a tree structure for us, allowing us to navigate the file's information more easily.`ami -p <cproject> section`
 
+
+- `ami search` analyses and searches the keywords in the project repository, producing the term's frequency data table and the corpus's histogram. `ami –p <cproject><directory> search –dictionary <path>`
+
+-In order to convert the SPARQL end point results into the dictionary format, the `amidict` is used.
+```
+amidict -vv –dictionary <name of dictionary> --directory <Path of the directory folder> --input <SPARQL endpoint output name> create --informat wikisparqlxml --sparqlmap wikidataURL = item, name = itemLabel, term = itemLabel --transformName wikidataID=EXTRACT(wikidataURL,./(.))
+```
 ## pyami/ami_gui.py
 - pyami is a search engine for reading and analysing documents that is analogous to the ami interface. pyami visually shows the search frequency values. Various queries can be made by clicking on different options of dictionaries, minicorpus and sections.  pyami can be used for analysing as well as downloading papers using pygetpapers.
 
@@ -212,6 +221,31 @@ SELECT * WHERE {
   OPTIONAL { ?urwikipedia schema:about ?item; schema:isPartOf <https://ur.wikipedia.org/> }
 }
 ```
+- The above query returns a description, a WikiData ID, synonyms, terms, and the Wikipedia URL, as well as descriptions and synonyms in several languages.
 - After obtaining the result, a SPARQL endpoint was retrieved and the SPARQL file was downloaded.
-- The SPARQL results were transformed into dictionary form using `amidict`.
-- 
+- The amidict command was used at the command prompt to convert the SPARQL endpoint output to the dictionary's standard xml format.
+```
+amidict -vv --dictionary plant_part --directory plant_part --input sparql create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,Description=itemDescription,Hindi=hindiLabel,Hindi_description=hindi,Hindi_altLabel=hindialtLabel,Tamil=tamilLabel,Tamil_description=tamil,Tamil_altLabel=tamilaltLabel,Spanish=esLabel,Spanish_description=es,Spanish_altLabel=esaltLabel,French=frLabel,French_description=fr,French_altLabel=fraltLabel,Germam=deLabel,German_description=de,German_altLabel=dealtLabel,Chinese=zhLabel,Chinese_altLabel=zhaltLabel,Chinese_description=zh,Urdu=urLabel,Urdu_altLabel=uraltLabel,Urdu_description=ur --transformName wikidataID=EXTRACT(wikidataURL,./(.)) --synonyms=itemAltLabel
+```
+
+
+- In the output directory, the dictionary was saved in xml format. The activity dictionary output from the CEVOpen GitHub repository is as follows:
+https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlantPart
+
+![SS dictionary](https://user-images.githubusercontent.com/78352043/124063012-87c46a00-da4f-11eb-8119-dde62188da1e.jpg)
+
+## Creation of minicorpus
+
+- The programme "getpapers" was used to create a mini-corpus of open scientific literature on "plant parts and essential oil" from EuroPMC
+`getpapers -q "(plant parts) AND (essential oil)" -o plantpart -x -p -k 100 `.
+Note : Pygetpapers can also be used to construct a corpus
+
+
+The query is denoted by -q.
+- `-o` refers to the output directory, which in my case is an `plantpart`.
+- `-x -p `denotes the addition of xml and pdf files in the search.
+- `-k 100` restricts our search to to 100 files.
+- A corpus of 100 papers was created once the command was successfully completed.
+
+
+![minicorpus images](https://user-images.githubusercontent.com/78352043/124072379-52734880-da5e-11eb-9380-606ea40818c0.jpg)
