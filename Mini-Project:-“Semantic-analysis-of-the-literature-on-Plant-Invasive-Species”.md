@@ -269,6 +269,103 @@ It is a toolkit to analyse collected document on local storage. The software is 
 2. Open the command line and git clone the repository ami3: `git clone https://github.com/petermr/ami3`
 3. In ami3 path, run the command: `MVN install -Dmaven.test.skip=true`
 
+#### on the command line service bar search for ``` ami --help ```
+
+```
+
+C:\Users\HP PC>ami --help
+[picocli WARN] Could not format '@|bold ami 2020.08.09_09.54-NEXT-SNAPSHOT|@
+(jar:file:/C:/Users/HP%20PC/ami3/target/appassembler/repo/ami3-2020.08.09_09.54-NEXT-SNAPSHOT.jar)' (Underlying error: Conversion = 'P'). Using raw String: '%n' format strings have not been replaced with newlines. Please ensure to escape '%' characters with another '%'.
+Usage: ami [OPTIONS] COMMAND
+
+`ami` is a command suite for managing (scholarly) documents: download, aggregate, transform, search, filter, index,
+annotate, re-use and republish.
+It caters for a wide range of inputs (including some awful ones), and creates de facto semantics and an ontology (based
+on Wikidata).
+`ami` is the basis for high-level science/tech applications including chemistry (molecules, spectra, reaction), Forest
+plots (metaanalyses of trials), phylogenetic trees (useful for virus mutations), geographic maps, and basic plots (x/y,
+scatter, etc.).
+
+Parameters:
+===========
+      [@<filename>...]       One or more argument files containing options.
+Options:
+========
+  -h, --help                 Show this help message and exit.
+  -V, --version              Print version information and exit.
+CProject Options:
+  -p, --cproject=DIR         The CProject (directory) to process. This can be (a) a child directory of cwd (current
+                               working directory) (b) cwd itself (use `-p .`) or (c) an absolute filename. The cProject
+                               name is the basename of the file.
+                              The default is: `C:\Users\HP PC/amiprojects/myproject`.
+                              You can control the default by setting the `AMIPROJECT` environment variable.
+  -r, --includetree=DIR[,DIR...]...
+                             Include only the CTrees in the list. (only works with --cproject). Currently must be
+                               explicit but we'll add globbing later.
+  -R, --excludetree=DIR...   Exclude the CTrees in the list. (only works with --cproject). Currently must be explicit
+                               but we'll add globbing later.
+CTree Options:
+  -t, --ctree=DIR            The CTree (directory) to process. This can be (a) a child directory of cwd (current
+                               working directory, usually cProject) (b) cwd itself, usually cTree (use -t .) or (c) an
+                               absolute filename. No defaults. The cTree name is the basename of the file.
+  -b, --includebase=PATH...  Include child files of cTree (only works with --ctree). Currently must be explicit or with
+                               trailing percent for truncated glob.
+  -B, --excludebase=PATH...  Exclude child files of cTree (only works with --ctree). Currently must be explicit or with
+                               trailing percent for truncated glob.
+General Options:
+  -i, --input=FILE           Input filename (no defaults)
+  -n, --inputname=PATH       User's basename for inputfiles (e.g. foo/bar/<basename>.png) or directories. By default
+                               this is often computed by AMI. However some files will have variable names (e.g. output
+                               of AMIImage) or from foreign sources or applications
+  -L, --inputnamelist=PATH...
+                             List of inputnames; will iterate over them, essentially compressing multiple commands into
+                               one. Experimental.
+  -f, --forcemake            Force 'make' regardless of file existence and dates.
+  -N, --maxTrees=COUNT       Quit after given number of trees; null means infinite.
+  -o, --output=output        Output filename (no defaults)
+Logging Options:
+  -v, --verbose              Specify multiple -v options to increase verbosity. For example, `-v -v -v` or `-vvv`. We
+                               map ERROR or WARN -> 0 (i.e. always print), INFO -> 1 (-v), DEBUG -> 2 (-vv)
+      --log4j=CLASS=LEVEL[,CLASS=LEVEL...]
+                             Customize logging configuration. Format: <classname>=<level>; sets logging level of class;
+                               e.g. org.contentmine.ami.lookups.WikipediaDictionary=INFO
+                             This option may be specified multiple times and accepts multiple values.
+Commands:
+=========
+  assert               Makes assertions about objects created by AMI. Currently requires a type (null),and maybe a
+                         SubdirectoryType.
+  clean                Cleans specific files or directories in project.
+  display              Displays files in CTree.
+  download             Downloads content from remote site.
+  dummy                Minimal AMI Tool for editing into more powerful classes.
+  figure               creates Figures from primitives (e.g. adds XML captions to figures).experimental.
+  files                Carries out file operations (copy, delete, etc.) on CProject and CTrees.
+  filter               FILTERs images (initally from PDFimages), but does not transform the contents.
+  forest               Analyzes ForestPlot images.
+  graphics             Transforms graphics contents (often from PDF/SVG).
+  grobid               Runs grobid.
+  image                Transforms image contents but only provides basic filtering (see ami-filter).
+  lucene               Runs Lucene (words and search) Experimental
+  makeproject          Processes a directory (CProject) containing files (e.g.*.pdf, *.html, *.xml) to be made into
+                         CTrees.
+  metadata             Manages metadata for both CProject and CTrees.
+  ocr                  Extracts text from OCR and (NYI) postprocesses HOCR output to create HTML.
+  pdfbox               Convert PDFs to SVG-Text, SVG-graphics and Images.
+  pixel                Analyzes bitmaps - both binary (black/white), but may be oligochrome.
+  regex                Searches with regex.
+  search               Searches text (and maybe SVG).
+  section              Splits all divisions in XML files into sections <using XPath.
+  summary              Summarizes the CTree files into a single toplevel CProject directory tree.Used to be hardcoded ,
+                         but now can be controlled by glob
+  svg                  Takes raw SVG from PDF2SVG and converts into structured HTML and higher graphics primitives.
+  table                Writes cProject or cTree to summary table.
+  transform            Runs XSLT transformation on XML (NYFI).
+  words                Analyzes word frequencies.
+  help                 Displays help information about the specified command
+  generate-completion  Generate bash/zsh completion script for ami.
+
+``` 
+
 ### ami section: 
 
 General syntax: ``` ami -p <cproject> section ```
