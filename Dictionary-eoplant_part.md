@@ -119,6 +119,7 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 
 ![Unnecessary terms](https://user-images.githubusercontent.com/78352043/124069007-299c8480-da59-11eb-9c22-6b3845abbc88.jpg)
 
+- Search for images using SPARQL query
 
  
 ## Aim : To run ami search for the dictionary plant_part
