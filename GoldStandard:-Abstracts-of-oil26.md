@@ -34,6 +34,10 @@ Note: Essential oil is, sometimes, a combination of different plant compounds.
 ### `activity`
 -  Should contain: 
     - Biological activity like antiseptic, antimicrobial, and so on. 
+
+## Coordinators
+- Bhavini
+- Shweata
 ## Annotators
 - Bhavini
 - Chaitanya
