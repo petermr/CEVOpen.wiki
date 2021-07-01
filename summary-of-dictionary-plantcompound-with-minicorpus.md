@@ -1,6 +1,6 @@
 ## **OWNER: Talha Hasan**
 
-## creating dictionary
+## Creating dictionary
 To create this Dictionary using SPARQL query I collect wikidata IDs from the existing dictionary of eocompound.
 -which is A dictionary of 2114 constituent chemical compounds extracted from Essential Oils converted from essoldb1.0.
 
@@ -9,7 +9,7 @@ To create this Dictionary using SPARQL query I collect wikidata IDs from the exi
 -Clyde Davies, https://www.chem4word.co.uk/, Peter Murray-Rust, Reader Emeritus in Molecular Informatics, Unilever Centre, Dept. Of Chemistry University of Cambridge, were the contributor and the last update was by Ambarish Kumar.
 
 -https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/work/eoCompound.xml (old dictionary link)
-##  how it is created
+##  How it is created
 1. Go to [https://www.wikidata.org/wiki/Wikidata:Main_Page](https://www.wikidata.org/wiki/Wikidata:Main_Page) and click on 'Query Service' at the left column. This will redirect you to Wikidata Query Service page where you can create your SPARQL query.
 2. Run SPARQL query using following command:
 
@@ -39,7 +39,7 @@ ORDER BY ?item
 
 
 ```
-amidict -vv --dictionary plant_compound --directory plant_compound --input sparql create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,Description=itemDescription,Hindi=hindiLabel,Hindi_description=hindi,Hindi_altLabel=hindialtLabel,Tamil=tamilLabel,Tamil_description=tamil,Tamil_altLabel=tamilaltLabel,Spanish=esLabel,Spanish_description=es,Spanish_altLabel=esaltLabel,French=frLabel,French_description=fr,French_altLabel=fraltLabel,Germam=deLabel,German_description=de,German_altLabel=dealtLabel,Chinese=zhLabel,Chinese_altLabel=zhaltLabel,Chinese_description=zh,Urdu=urLabel,Urdu_altLabel=uraltLabel,=ur --transformName wikidataID=EXTRACT(wikidataURL,./(.)) --synonyms=itemAltLabel
+amidict -vv --dictionary plantcompound --directory ins --input sparql create --informat wikisparqlxml --sparqlmap wikidataURL=item,wikipediaPage=wikipedia,name=itemLabel,term=itemLabel,Description=itemDescription,_p117_chemical_structure=t,_p274_chemical_formula=chemical_formula --transformName wikidataID=EXTRACT(wikidataURL,.*/(.*)) --synonyms=itemAltLabel
 ```
 
 
@@ -49,7 +49,7 @@ amidict -vv --dictionary plant_compound --directory plant_compound --input sparq
 ### Dictionary link
 [Find the dictionary plant_compound.xml here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/plant_compound.xml)
 
-* state of dictionary:
+* State of dictionary:
   - number of terms- 898
   - number of terms with synonyms- 165
   - percentage of entries with wikidataIDs- 100%
@@ -58,11 +58,14 @@ amidict -vv --dictionary plant_compound --directory plant_compound --input sparq
   - percentage of entries with images- 46.3%
   - work still to be done on dictionary- synonyms dictionary is resent in work folder, it is needed to be combined with the main dictionary
   - user-facing documentation on the dictionary
-* searching with dictionary:
+* Searching with dictionary:
   - test corpus (corpora used)- essential oil and plant compound
+  - links to output of searches  https://github.com/petermr/CEVOpen/tree/master/minicorpora/essoilcomp
   - examples of search commands- shown below
   - brief tutorial on how to search with your dictionary-
-
+* Use of dictionary
+  - demonstration that other colleagues can and have used your dictionary
+https://github.com/petermr/CEVOpen/wiki/Testing-dictionaries-against-corpus
 ## Objective:
 - Development of compound dictionary to serve as a tool for searching and annotating  scientific articles
 - Testing of getpapers; a web scrapper for open-source scientific literature and using it for the creation of a corpus of plant compound and essential oils scientific papers
