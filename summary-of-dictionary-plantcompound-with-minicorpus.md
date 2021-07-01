@@ -56,7 +56,7 @@ amidict -vv --dictionary plantcompound --directory ins --input sparql create --i
   - percentage of entries with Wikipages- 100%
   - summary of page count in non-EN languages- NA
   - percentage of entries with images- 46.3%
-  - work still to be done on dictionary- synonyms dictionary is resent in work folder, it is needed to be combined with the main dictionary
+  - work still to be done on dictionary- synonyms dictionary is present in work folder, it is needed to be combined with the main dictionary
   - user-facing documentation on the dictionary
 * Searching with dictionary:
   - test corpus (corpora used)- essential oil and plant compound
