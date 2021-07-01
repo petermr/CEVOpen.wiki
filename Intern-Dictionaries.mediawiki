@@ -5,7 +5,7 @@
 |-
 | Ambreen Hamadani || country || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage|| C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/>C|| . || Convert xml character entity to glif, Synonym  https://github.com/petermr/dictionary/tree/main/openVirus20210120/country
 |-
-| Ambreen Hamadani || geolocation || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NA<br/>C<br/>NA<br/>NC<br/>NC|| . || Missing postal codes, 
+| Emanuel Faria || geolocation || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NA<br/>C<br/>NA<br/>NC<br/>NC|| . || Missing postal codes, Need Wikidata ID
 https://github.com/petermr/CEVOpen/tree/master/dictionary/geoLocation 
 |-
 | Giulia, Vasant Kumar || Plant Gene || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC|| . || Updating by literature 
