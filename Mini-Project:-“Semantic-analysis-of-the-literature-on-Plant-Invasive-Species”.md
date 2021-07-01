@@ -156,6 +156,33 @@ Invasive species have a negative environmental impact and social impacts, includ
 2. To install the node, `run nvm install latest` in the command-line
 3. To install the getpapers, run  `npm install --global getpapers`
 - Give command `getpapers` in command line to check for installation, cmd should look like-
+
+```
+
+C:\Users\HP PC>getpapers
+
+  Usage: getpapers [options]
+
+  Options:
+
+    -h, --help                output usage information
+    -V, --version             output the version number
+    -q, --query <query>       search query (required)
+    -o, --outdir <path>       output directory (required - will be created if not found)
+    --api <name>              API to search [eupmc, crossref, ieee, arxiv] (default: eupmc)
+    -x, --xml                 download fulltext XMLs if available
+    -p, --pdf                 download fulltext PDFs if available
+    -s, --supp                download supplementary files if available
+    -t, --minedterms          download text-mined terms if available
+    -l, --loglevel <level>    amount of information to log (silent, verbose, info*, data, warn, error, or debug)
+    -a, --all                 search all papers, not just open access
+    -n, --noexecute           report how many results match the query, but don't actually download anything
+    -f, --logfile <filename>  save log to specified file in output directory as well as printing to terminal
+    -k, --limit <int>         limit the number of hits and downloads
+    --filter <filter object>  filter by key value pair, passed straight to the crossref api only
+    -r, --restart             restart file downloads after failure
+
+```
 ![image](https://user-images.githubusercontent.com/77184334/123540949-40905d80-d75f-11eb-9beb-f29ea41932ec.png)
 
 Figure 3: Showing cmd window for getpaper installation.
@@ -173,6 +200,57 @@ Figure 3: Showing cmd window for getpaper installation.
 2. Cloned the repository using git clone command to the local computer: `git clone https://github.com/petermr/pygetpapers`
 3. Run the command: `pip install git+git://github.com/petermr/pygetpapers`
 - Give command `pygetpapers` in the command line to check for installation, the cmd window should look like-
+
+```
+
+C:\Users\HP PC>pygetpapers
+usage: pygetpapers [-h] [-v] [-q QUERY] [-o OUTPUT] [-x] [-p] [-s] [--references REFERENCES] [-n]
+                   [--citations CITATIONS] [-l LOGLEVEL] [-f LOGFILE] [-k LIMIT] [-r RESTART] [-u UPDATE]
+                   [--onlyquery] [-c] [--makehtml] [--synonym]
+
+Welcome to Pygetpapers version 0.0.3.3. -h or --help for help
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -v, --version         output the version number
+  -q QUERY, --query QUERY
+                        query string transmitted to repository API. Eg. "Artificial Intelligence" or "Plant Parts". To
+                        escape special characters within the quotes, use backslash. Incase of nested quotes, ensure
+                        that the initial quotes are double and the qutoes inside are single. For eg: `'(LICENSE:"cc
+                        by" OR LICENSE:"cc-by") AND METHODS:"transcriptome assembly"' ` is wrong. We should instead
+                        use `"(LICENSE:'cc by' OR LICENSE:'cc-by') AND METHODS:'transcriptome assembly'"`
+  -o OUTPUT, --output OUTPUT
+                        output directory (Default: Folder inside current working directory named )
+  -x, --xml             download fulltext XMLs if available
+  -p, --pdf             download fulltext PDFs if available
+  -s, --supp            download supplementary files if available
+  --references REFERENCES
+                        Download references if available. Requires source for references
+                        (AGR,CBA,CTX,ETH,HIR,MED,PAT,PMC,PPR).
+  -n, --noexecute       report how many results match the query, but don't actually download anything
+  --citations CITATIONS
+                        Download citations if available. Requires source for citations
+                        (AGR,CBA,CTX,ETH,HIR,MED,PAT,PMC,PPR).
+  -l LOGLEVEL, --loglevel LOGLEVEL
+                        Provide logging level. Example --log warning <<info,warning,debug,error,critical>>,
+                        default='info'
+  -f LOGFILE, --logfile LOGFILE
+                        save log to specified file in output directory as well as printing to terminal
+  -k LIMIT, --limit LIMIT
+                        maximum number of hits (default: 100)
+  -r RESTART, --restart RESTART
+                        Reads the json and makes the xml files. Takes the path to the json as the input
+  -u UPDATE, --update UPDATE
+                        Updates the corpus by downloading new papers. Takes the path of metadata json file of the
+                        orignal corpus as the input. Requires -k or --limit (If not provided, default will be used)
+                        and -q or --query (must be provided) to be given. Takes the path to the json as the input.
+  --onlyquery           Saves json file containing the result of the query in storage. The json file can be given to
+                        --restart to download the papers later.
+  -c, --makecsv         Stores the per-document metadata as csv.
+  --makehtml            Stores the per-document metadata as html.
+  --synonym             Results contain synonyms as well.
+
+```
 ![image](https://user-images.githubusercontent.com/77184334/123540996-936a1500-d75f-11eb-9590-1e46fac7a4a3.png)
 
 Figure 4: showing cmd window for successful installation of pygetpapers.
