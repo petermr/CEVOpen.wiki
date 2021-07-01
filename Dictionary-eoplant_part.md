@@ -111,7 +111,8 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 - At present dictionary contains 112 entries.
 - Uploaded on Github
 - The dictionary contains  WikidataID, wikidataURL, description, etc.
-- Removed the unecessary terms that were present.
+- Removed the unnecessary terms that were present.
+- Edited manually to remove the terms 
  
 ## Aim : To run ami search for the dictionary plant_part
 - For this dictionary we are searching in the plantpart corpus.
