@@ -28,7 +28,18 @@
 
     https://doi.org/10.1016/j.molp.2017.08.012)
 
+    ![Papers on secondary metabolites](https://drive.google.com/file/d/1VerJXGqwdkIsh9nn8jxBPdOPcROmbgtc/view?usp=sharing)
+    
+
+
+
 3. Here, we are focusing on only **plant** secondary metabolites.
 
-4. There are natural product databases available. However, they contain microbial natural products also and some such databases require subscription and 
-   are not open access (https://webs.iiitd.edu.in/raghava/npact/browse.php , https://www.eurekaselect.com/121572/article).
+4. There are natural product databases available (Mangal et al., 2013; Tung 2014). However, they contain microbial natural products also and some such 
+   databases require subscription and are not open access. 
+   (https://webs.iiitd.edu.in/raghava/npact/browse.php , 
+    https://pubmed.ncbi.nlm.nih.gov/23203877/
+    https://www.eurekaselect.com/121572/article
+    https://pubmed.ncbi.nlm.nih.gov/24724941/).
+
+
