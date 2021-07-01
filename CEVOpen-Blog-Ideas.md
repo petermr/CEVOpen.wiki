@@ -2,7 +2,7 @@
 - Simon
 - PMR
 ## Present Scenario:
-Climate change, pandemics, and so on. How to tackle these challenges as humanity progresses? We all are doing what we can. With the advent of technology and automation, we ought to make the best use of it. But are we really doing it? How can automation and mining text data help in contributing to solve global challenges? 
+Climate change, pandemics, and so on. How to tackle these challenges as humanity progresses? With the advent of technology and automation, we ought to make the best use of it. But are we really doing it? How can automation and mining text data help in contributing to solve global challenges? 
 ## Defining the problem
 You have read a newspaper article about climate change, and you’d like to dig deeper. You open up a paper filled with jargon and terms you don’t understand. How would you make sense of it? 
 
