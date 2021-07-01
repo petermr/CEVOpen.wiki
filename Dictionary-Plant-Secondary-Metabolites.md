@@ -7,13 +7,13 @@
 2. I used wikipedia page (https://en.wikipedia.org/wiki/Secondary_metabolite#Plant_secondary_metabolites) to find out only name of plant secondary 
    metabolites. Most of the Wikidata IDs were searched manually. I also used following SPARQL queries
 
-   SELECT ?instance_of ?instance_ofLabel WHERE {
+   `SELECT ?instance_of ?instance_ofLabel WHERE {`
   
-   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+   `SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }`
 
-   ?instance_of wdt:P31 wd:Q11173.
+   `?instance_of wdt:P31 wd:Q11173.`
 
-   ?instance_of wdt:P31 **wd:Q331818**.}
+   `?instance_of wdt:P31 **wd:Q331818**.}`
 
    (replacing wd:Q331818 with wd:Q70702, wd:Q32528, wd:Q80218, wd:Q3234924 and wd:Q222174)
 
@@ -28,18 +28,19 @@
 
     https://doi.org/10.1016/j.molp.2017.08.012)
 
-    ![Papers on secondary metabolites](https://drive.google.com/file/d/1VerJXGqwdkIsh9nn8jxBPdOPcROmbgtc/view?usp=sharing)
-    
+    ![Papers on secondary metabolites](https://github.com/sasujadhav1/GitExample/blob/master/p1%20(2).png)
+    ![Papers on secondary metabolites](https://github.com/sasujadhav1/GitExample/blob/master/p2%20(2).png)
 
-
-
-3. Here, we are focusing on only **plant** secondary metabolites.
+3. Here, we are focusing on only **PLANT** SECONDARY METABOLITES.
 
 4. There are natural product databases available (Mangal et al., 2013; Tung 2014). However, they contain microbial natural products also and some such 
    databases require subscription and are not open access. 
    (https://webs.iiitd.edu.in/raghava/npact/browse.php , 
+   
     https://pubmed.ncbi.nlm.nih.gov/23203877/
+   
     https://www.eurekaselect.com/121572/article
+   
     https://pubmed.ncbi.nlm.nih.gov/24724941/).
 
 
