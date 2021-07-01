@@ -8,7 +8,7 @@
   - percentage of entries with images: 24.46%
   - other links (taxon, formal sites (GDIS, etc.): NA
   - images: 33/112
-  - work still to be done on dictionary: 
+  - work still to be done on dictionary: add more terms
   - user-facing documentation on the dictionary:
 ## Searching with dictionary:
   - test corpus (corpora used) : https://github.com/petermr/CEVOpen/wiki/Dictionary-eoplant_part
