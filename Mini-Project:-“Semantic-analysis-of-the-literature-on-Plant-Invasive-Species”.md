@@ -412,6 +412,8 @@ Figure 5: Showing a tk window for ami_gui.py run for invasive species against in
 
 It is a free and an open source of knowledge accessible by both humans and machines. It acts as a central storage for data including Wikipedia, Wikitionary, Wikisource, and others. It is document oriented database, focusing on items, property and identifiers (QID).
 
+Link for wiki data main page: https://www.wikidata.org/wiki/Wikidata:Main_Page
+
 ![image](https://user-images.githubusercontent.com/77184334/123541113-636f4180-d760-11eb-95bc-47992aae7198.png)
 
 Figure 6: Showing wikidata search page finding information of Lantana camara (aggressive invasive species).
@@ -419,6 +421,9 @@ Figure 6: Showing wikidata search page finding information of Lantana camara (ag
 ### Wiki data SPARQL query service
 
 -It is a semantic query language to formulate queries using knowledge databases. 
+
+Link for wiki data query service web page: https://query.wikidata.org/
+
 ![image](https://user-images.githubusercontent.com/77184334/123541143-8ef22c00-d760-11eb-89fb-6398f24dd55b.png)
 
 Figure 7: showing wikidata query service page.
