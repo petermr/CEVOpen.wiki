@@ -21,7 +21,7 @@ https://github.com/petermr/CEVOpen/tree/master/dictionary/eoGene
 |-
 | Shweata Hegde || Plant Genus || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NC<br/>NC<br/>NC<br/>C<br/>C|| related wikidataID, GRIN ID || https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/plant_genus/plant_genus_image_map_wikipedia_1.xml 
 |-
-| Talha Hasan || (eo)-compounds || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NC<br/>C<br/>NA<br/>C<br/> C || . || Contacted several times, Updated, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound
+| Talha Hasan || (eo)-compounds || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>C<br/> C || . || Contacted, Updated, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound
 |-
 | Talha Hasan || plant material history || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/>C|| . || Contacted, https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlantMaterialHistory 
 |-
