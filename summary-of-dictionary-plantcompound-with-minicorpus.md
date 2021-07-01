@@ -123,24 +123,25 @@ Ami search which search and analysis the terms in your project repository and gi
 # Getpapers:
 Collected freely available papers from EUROPMC.
 
-
+![getpapers](https://user-images.githubusercontent.com/78149720/124072355-4d15fe00-da5e-11eb-9e5c-4a35972bb344.png)
 
 ``FIGURE 1: OUTPUT OF getpapers``
 
 # AMI section:
 Results of ami section. It sections the papers in the directory.
 
-
+![sections](https://user-images.githubusercontent.com/78149720/124072607-99f9d480-da5e-11eb-9fd5-14e9d6f02e2b.png)
 
 ``FIGURE 2: OUTPUT OF ami section``
 
 # Ami search:
 Results are in the form of table , histogram and in the each folder results.
 
-
+![frequency](https://user-images.githubusercontent.com/78149720/124072688-b85fd000-da5e-11eb-80d6-932514531d59.png)
 
 ``FIGURE 4: OUTPUT OF AMI SEARCH IN TABLE WITH FREQUENCY``
 
+![svg plot](https://user-images.githubusercontent.com/78149720/124072741-ce6d9080-da5e-11eb-963d-4fa0ee57893a.png)
 
 ``FIGURE 5: PLOT OF .SVG FILE``
 
