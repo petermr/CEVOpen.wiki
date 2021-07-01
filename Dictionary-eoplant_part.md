@@ -129,6 +129,9 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 - To do ami search using different dictionary for the corpus plant_part we can use `ami -p plantpart search --dictionary activity.xml`
 ![Common data table2](https://user-images.githubusercontent.com/78352043/123586026-c664e500-d801-11eb-8133-3095397ce2a2.jpg)
 
+## Aim :To run ami section for the dictionary plant_part
+- To do ami search, sun the command ami -p plantpart section
+
 ## Running search_lib for the "Dictionary` plant_part`"
 - Results of`search_lib` can be seen here: https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib 
  
