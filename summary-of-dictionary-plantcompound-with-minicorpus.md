@@ -1,7 +1,7 @@
 ## **OWNER: Talha Hasan**
 
 ## Creating dictionary
-To create this Dictionary using SPARQL query I collect wikidata IDs from the existing dictionary of eocompound.
+To create this Dictionary using SPARQL query I collected wikidata IDs from the existing dictionary of plant_compound.
 -which is A dictionary of 2114 constituent chemical compounds extracted from Essential Oils converted from essoldb1.0.
 
 -Dr. Gitanjali Yadav, Ph.D., Computational Biology Laboratory, NIPGR (National Institute of Plant Genome Research), Lecturer, Dept. of Plant Sciences, University of Cambridge  and Ambarish Kumar are the respective authors for the dictionary.
@@ -9,6 +9,7 @@ To create this Dictionary using SPARQL query I collect wikidata IDs from the exi
 -Clyde Davies, https://www.chem4word.co.uk/, Peter Murray-Rust, Reader Emeritus in Molecular Informatics, Unilever Centre, Dept. Of Chemistry University of Cambridge, were the contributor and the last update was by Ambarish Kumar.
 
 -https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/work/eoCompound.xml (old dictionary link)
+
 ##  How it is created
 1. Go to [https://www.wikidata.org/wiki/Wikidata:Main_Page](https://www.wikidata.org/wiki/Wikidata:Main_Page) and click on 'Query Service' at the left column. This will redirect you to Wikidata Query Service page where you can create your SPARQL query.
 2. Run SPARQL query using following command:
@@ -46,6 +47,7 @@ amidict -vv --dictionary plantcompound --directory ins --input sparql create --i
 - Upload on Github
 - The dictionary contains  WikidataID, wikidataURL, description, etc.
 - Removed the duplicate terms that were present.
+
 ### Dictionary link
 [Find the dictionary plant_compound.xml here](https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound/plant_compound.xml)
 
@@ -58,18 +60,22 @@ amidict -vv --dictionary plantcompound --directory ins --input sparql create --i
   - percentage of entries with images- 46.3%
   - work still to be done on dictionary- synonyms dictionary is present in work folder, it is needed to be combined with the main dictionary
   - user-facing documentation on the dictionary
+
 * Searching with dictionary:
   - test corpus (corpora used)- essential oil and plant compound
   - links to output of searches  https://github.com/petermr/CEVOpen/tree/master/minicorpora/essoilcomp
   - examples of search commands- shown below
   - brief tutorial on how to search with your dictionary-
+
 * Use of dictionary
   - demonstration that other colleagues can and have used your dictionary
 https://github.com/petermr/CEVOpen/wiki/Testing-dictionaries-against-corpus
+
 ## Objective:
 - Development of compound dictionary to serve as a tool for searching and annotating  scientific articles
 - Testing of getpapers; a web scrapper for open-source scientific literature and using it for the creation of a corpus of plant compound and essential oils scientific papers
 - Running a dictionary-based search within the created corpus and drawing relationships between plant compound and essential oils
+
 ## Introduction:
 - Creating minicorpus using `getpapers` and `ami` query. [Installation of getpapers & ami](https://github.com/petermr/openVirus/wiki/Documentation-of-getpapers-&-ami) 
 ## Methods and Methodology:
