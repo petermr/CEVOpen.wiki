@@ -2,7 +2,11 @@
 
 1. Vasant and Giulia started Gene dictionary.
 
-2. I used Arabidopsis TPS amino acid sequence and did hmmer search (https://www.ebi.ac.uk/Tools/hmmer/) and collected Uniprot IDs for 7572 TPS genes from 
+2. I used Arabidopsis TPS amino acid sequence and did hmmer search (https://www.ebi.ac.uk/Tools/hmmer/).
+
+   ![hmmer search](https://github.com/sasujadhav1/GitExample/blob/master/p5%20(2).png)
+
+3. Collected Uniprot IDs for 7572 TPS genes from 
    around 115 plant species. I also searched uniprot for terpene synthase and found new 945 TPS genes. After removing duplicates, I have total 8409 TPS 
    genes from 378 species.
 
@@ -17,6 +21,8 @@
 
 7. Gene name, synonyms, organism name (and ID), protein information, Enzyme Commission number, PFAM domain and Gene ontology (molecular information) 
    was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
+ 
+   ![uniprot](https://github.com/sasujadhav1/GitExample/blob/master/p6%20(3).png)
 
 8. Gene identifiers are important component of literature. Gene identifier IDs such as AT5G23960 for Arabidopsis (TPS21) are being used in literature. 
    (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268506/table/t02_01/) 
