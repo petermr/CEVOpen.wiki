@@ -112,7 +112,12 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 - Uploaded on Github
 - The dictionary contains  WikidataID, wikidataURL, description, etc.
 - Removed the unnecessary terms that were present.
-- Edited manually to remove the terms 
+- Edited manually to remove these terms 
+![old dictionary image](https://user-images.githubusercontent.com/78352043/124068816-d32f4600-da58-11eb-9999-8ac087b2de6f.jpg)
+- Removed the unrelated Wikidata Id
+![Unnecessary terms](https://user-images.githubusercontent.com/78352043/124069007-299c8480-da59-11eb-9c22-6b3845abbc88.jpg)
+
+
  
 ## Aim : To run ami search for the dictionary plant_part
 - For this dictionary we are searching in the plantpart corpus.
