@@ -3,21 +3,23 @@
 |-
 ! Intern !! Dictionary !! Entry attributes !! Attribute Status !! Children entries !! Updating dictionary by SPARQL files
 |-
-| Ambreen Hamadani || country || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage|| C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/>C|| . || Synonym problem &#235;ris&#235 delete wikipe url/page same? https://github.com/petermr/dictionary/tree/main/openVirus20210120/country
+| Ambreen Hamadani || country || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage|| C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/>C|| . || Convert xml character entity to glif, Synonym  https://github.com/petermr/dictionary/tree/main/openVirus20210120/country
 |-
-| Ambreen Hamadani || geolocation || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NA<br/>C<br/>NA<br/>NC<br/>NC|| . || https://github.com/petermr/CEVOpen/tree/master/dictionary/geoLocation 
+| Ambreen Hamadani || geolocation || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NA<br/>C<br/>NA<br/>NC<br/>NC|| . || Missing postal codes, 
+https://github.com/petermr/CEVOpen/tree/master/dictionary/geoLocation 
 |-
-| Giulia, Vasant Kumar || Plant Gene || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC|| . || https://github.com/petermr/CEVOpen/tree/master/dictionary/eoGene 
+| Giulia, Vasant Kumar || Plant Gene || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC|| . || Updating by literature 
+https://github.com/petermr/CEVOpen/tree/master/dictionary/eoGene 
 |-
 | Kanishka Parashar || Invasive species || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>C<br/>C<br/>C|| . || Updated, https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species 
 |-
-| Radhu Ladani || (eo)–plant || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NC<br/>C<br/>C<br/>NC<br/>C|| . || Synonyms duplicated, contacted, removing, 2 images however only 1 is in data and is duplicated, https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant 
+| Radhu Ladani || (eo)–plant || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NC<br/>C<br/>C<br/>NC<br/>C|| . || Shweata and I will merge sparql outputs (synonyms and images), https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlant 
 |-
 | Radhu Ladani || activity || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>NA<br/>C|| . ||  https://github.com/petermr/CEVOpen/tree/master/dictionary/eoActivity/eo_activity  
 |-
 | Shweata Hegde || organization || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NA<br/>C<br/>NA<br/>NA<br/>C || . || https://github.com/petermr/dictionary/tree/main/openVirus20210120/organization  
 |-
-| Shweata Hegde || Plant Genus || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NC<br/>NC<br/>NC<br/>C<br/>C|| related wikidataID, GRIN ID || Wikipedia page  https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/plant_genus/plant_genus_image_map_wikipedia_1.xml 
+| Shweata Hegde || Plant Genus || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NC<br/>NC<br/>NC<br/>C<br/>C|| related wikidataID, GRIN ID || https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/plant_genus/plant_genus_image_map_wikipedia_1.xml 
 |-
 | Talha Hasan || (eo)-compounds || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NC<br/>C<br/>NA<br/>C<br/> C || . || Contacted several times, Updated, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound
 |-
