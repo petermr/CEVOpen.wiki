@@ -69,7 +69,8 @@ amidict -vv --dictionary plantcompound --directory ins --input sparql create --i
 
 * Use of dictionary
   - demonstration that other colleagues can and have used your dictionary
-https://github.com/petermr/CEVOpen/wiki/Testing-dictionaries-against-corpus
+ https://github.com/petermr/CEVOpen/wiki/Testing-dictionaries-against-corpus
+ https://drive.google.com/file/d/1mNTwHEOjYG17DlJp3pyKyVk9z8bGr_fx/view?usp=sharing
 
 ## Objective:
 - Development of compound dictionary to serve as a tool for searching and annotating  scientific articles
