@@ -130,7 +130,8 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 ![Common data table2](https://user-images.githubusercontent.com/78352043/123586026-c664e500-d801-11eb-8133-3095397ce2a2.jpg)
 
 ## Aim :To run ami section for the dictionary plant_part
-- To do ami search, sun the command ami -p plantpart section
+- To do ami search, run the command `ami -p plantpart section` on commandline
+![section](https://user-images.githubusercontent.com/78352043/124090382-69239a80-da72-11eb-8307-b1ab91c1e92c.jpg)
 
 ## Running search_lib for the "Dictionary` plant_part`"
 - Results of`search_lib` can be seen here: https://github.com/petermr/openDiagram/wiki/Test-Report-for-Search_lib 
