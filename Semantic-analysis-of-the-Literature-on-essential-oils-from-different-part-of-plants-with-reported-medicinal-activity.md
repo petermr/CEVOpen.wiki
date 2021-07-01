@@ -242,7 +242,7 @@ Note : Pygetpapers can also be used to construct a corpus
 
 
 The query is denoted by -q.
-- `-o` refers to the output directory, which in my case is an `plantpart`.
+- `-o` refers to the output directory, which in my case is a `plantpart`.
 - `-x -p `denotes the addition of xml and pdf files in the search.
 - `-k 100` restricts our search to to 100 files.
 - A corpus of 100 papers was created once the command was successfully completed.
