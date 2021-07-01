@@ -245,7 +245,7 @@ The query is denoted by -q.
 - `-o` refers to the output directory, which in my case is a `plantpart`.
 - `-x -p `denotes the addition of xml and pdf files in the search.
 - `-k 100` restricts our search to to 100 files.
-- A corpus of 100 papers was created once the command was successfully completed.
+- A corpus of 100 papers was created once the command was successfully completed running.
 
 
 ![minicorpus images](https://user-images.githubusercontent.com/78352043/124072379-52734880-da5e-11eb-9380-606ea40818c0.jpg)
