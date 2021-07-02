@@ -4,7 +4,7 @@
 
 2. Please, find Gene dictionary here (https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/eoGene/eo_Gene.xml)
 
-3. This eo_Gene dictionary contain 8949 TPS genes from 385 species.
+3. This eo_Gene dictionary contain 8949 TPS genes from 387 species.
     
    **TOTAL GENES: 8949**
 
