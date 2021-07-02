@@ -1,10 +1,18 @@
 **Plant Secondary Metabolites DICTIONARY:**
 
-1. Presently, **2957** **plant** secondary metabolites are in dictionary. I have to remove few duplicates. Please, find dictionary.
+1. Presently, **2839** **plant** secondary metabolites are in dictionary. I have removed duplicates. 
+
+   **TOTAL Secondary metabolites	-2839**
+
+   **WIKIDATA ID	                -1417**
+
+   **NO WIKIDATA ID               	-1422**
+
+   Please, find dictionary.
 
    [Plant secondary metabolites version 1](https://drive.google.com/file/d/12rT4vyaY57S00DOLMZ9jNNtjKJx8xeUa/view?usp=sharing)
 
-2. I used wikipedia page (https://en.wikipedia.org/wiki/Secondary_metabolite#Plant_secondary_metabolites) to find out only name of plant secondary 
+2. I used wikipedia page (https://en.wikipedia.org/wiki/Secondary_metabolite#Plant_secondary_metabolites) to find out only names of plant secondary 
    metabolites. Most of the Wikidata IDs were searched manually. I also used following SPARQL queries
 
    `SELECT ?instance_of ?instance_ofLabel WHERE {`
@@ -18,8 +26,8 @@
    (replacing wd:Q331818 with wd:Q70702, wd:Q32528, wd:Q80218, wd:Q3234924 and wd:Q222174)
 
 
-2. To get names of plant secondary metabolites, I searched papers (supplementary data) of genome wide association studies of Arabidopsis and Rice as well 
-   as Tomato (Introgression Lines) (Alseekh et al., 2015; Matsuda et al., 2014; Wu et al., 2018).  
+3. To get names of plant secondary metabolites, I also searched papers (supplementary data) of genome wide association studies of Arabidopsis and Rice as 
+   well as Tomato (Introgression Lines) (Alseekh et al., 2015; Matsuda et al., 2014; Wu et al., 2018).  
    (https://academic.oup.com/plcell/article/27/3/485/6118131, 
 
     https://www.pnas.org/content/110/50/20320, 
@@ -31,9 +39,9 @@
     ![Papers on secondary metabolites](https://github.com/sasujadhav1/GitExample/blob/master/p1%20(2).png)
     ![Papers on secondary metabolites](https://github.com/sasujadhav1/GitExample/blob/master/p2%20(2).png)
 
-3. Here, we are focusing on only **PLANT** SECONDARY METABOLITES.
+4. Here, we are focusing on only **PLANT** SECONDARY METABOLITES.
 
-4. There are natural product databases available (Mangal et al., 2013; Tung 2014). However, they contain microbial natural products also and some such 
+5. There are natural product databases available (Mangal et al., 2013; Tung 2014). However, they contain microbial natural products also and some such 
    databases require subscription and are not open access. 
    (https://webs.iiitd.edu.in/raghava/npact/browse.php , 
    
