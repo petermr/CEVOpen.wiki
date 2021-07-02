@@ -6,11 +6,11 @@
 
 3. This eo_Gene dictionary contain 8949 TPS genes from 385 species.
     
-    TOTAL GENES: 8949
+   **TOTAL GENES: 8949**
 
-    UNIPROT IDs: 8420
+    **UNIPROT IDs: 8420**
 
-    GENE IDENTIFIER IDs: 2146 
+    **GENE IDENTIFIER IDs: 2146**
 
 4. I used Arabidopsis TPS amino acid sequence and did hmmer search (https://www.ebi.ac.uk/Tools/hmmer/).
 
