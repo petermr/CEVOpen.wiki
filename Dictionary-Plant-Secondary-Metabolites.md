@@ -1,6 +1,6 @@
 **Plant Secondary Metabolites DICTIONARY:**
 
-1. Presently, **2839** **plant** secondary metabolites are in dictionary. I have removed duplicates. 
+1. I collected **2839** **plant** secondary metabolites and removed duplicates. 
 
    **TOTAL Secondary metabolites	-2839**
 
@@ -13,7 +13,7 @@
    [Plant secondary metabolites version 1](https://drive.google.com/file/d/12rT4vyaY57S00DOLMZ9jNNtjKJx8xeUa/view?usp=sharing)
 
 2. I used wikipedia page (https://en.wikipedia.org/wiki/Secondary_metabolite#Plant_secondary_metabolites) to find out only names of plant secondary 
-   metabolites. Most of the Wikidata IDs were searched manually. I also used following SPARQL queries
+   metabolites. I also used following SPARQL queries
 
    `SELECT ?instance_of ?instance_ofLabel WHERE {`
   
@@ -25,6 +25,7 @@
 
    (replacing wd:Q331818 with wd:Q70702, wd:Q32528, wd:Q80218, wd:Q3234924 and wd:Q222174)
 
+   Most of the Wikidata IDs were searched manually.
 
 3. To get names of plant secondary metabolites, I also searched papers (supplementary data) of genome wide association studies of Arabidopsis and Rice as 
    well as Tomato (Introgression Lines) (Alseekh et al., 2015; Matsuda et al., 2014; Wu et al., 2018).  
@@ -41,8 +42,8 @@
 
 4. Here, we are focusing on only **PLANT** SECONDARY METABOLITES.
 
-5. There are natural product databases available (Mangal et al., 2013; Tung 2014). However, they contain microbial natural products also and some such 
-   databases require subscription and are not open access. 
+5. There are natural product databases available (Mangal et al., 2013; Tung 2014). I used database developed by Mangal et al., 2014. Some of the 
+   databases contain microbial natural products also and some require subscription and are not open access. 
    (https://webs.iiitd.edu.in/raghava/npact/browse.php , 
    
     https://pubmed.ncbi.nlm.nih.gov/23203877/
