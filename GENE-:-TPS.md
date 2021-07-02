@@ -2,40 +2,45 @@
 
 1. Vasant and Giulia started Gene dictionary.
 
-2. I used Arabidopsis TPS amino acid sequence and did hmmer search (https://www.ebi.ac.uk/Tools/hmmer/).
+2. Please, find Gene dictionary here (https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/eoGene/eo_Gene.xml)
+
+3. This eo_Gene dictionary contain 8949 TPS genes from 385 species.
+    
+    TOTAL GENES: 8949
+
+    UNIPROT IDs: 8420
+
+    GENE IDENTIFIER IDs: 2146 
+
+4. I used Arabidopsis TPS amino acid sequence and did hmmer search (https://www.ebi.ac.uk/Tools/hmmer/).
 
    ![hmmer search](https://github.com/sasujadhav1/GitExample/blob/master/p5%20(2).png)
 
-3. Collected Uniprot IDs for 7572 TPS genes from 
+5. Collected Uniprot IDs for 7572 TPS genes from 
    around 115 plant species. I also searched uniprot for terpene synthase and found new 945 TPS genes. After removing duplicates, I have total 8409 TPS 
    genes from 378 species.
 
-3. Please, find Gene dictionary here (https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/eoGene/eo_Gene.xml)
-
-4. I have also mapped those Uniprot ids to EMBL/GenBank/DDBJ CDS IDs. 
+6. I have also mapped those Uniprot ids to EMBL/GenBank/DDBJ CDS IDs. 
    [GENE TPS Uniprot IDs for 8409 genes](https://drive.google.com/file/d/1pUwJsLAv-0sL46wgS7SjOyFBGi89Uljm/view?usp=sharing)
 
-5. [GENE TPS-7463Mapped CDS IDs](https://drive.google.com/file/d/1re_HTYRdeYVdpFtQllCAzjhISESilFAp/view?usp=sharing)
+7. [GENE TPS-7463Mapped CDS IDs](https://drive.google.com/file/d/1re_HTYRdeYVdpFtQllCAzjhISESilFAp/view?usp=sharing)
 
-6. [TPS 6881 mapped GENE NAMES](https://drive.google.com/file/d/1ekdN-kZxdQ0J2rC-aHZcj_Z6a6nCpDL9/view?usp=sharing)
+8. [TPS 6881 mapped GENE NAMES](https://drive.google.com/file/d/1ekdN-kZxdQ0J2rC-aHZcj_Z6a6nCpDL9/view?usp=sharing)
 
-7. Gene name, synonyms, organism name (and ID), protein information, Enzyme Commission number, PFAM domain and Gene ontology (molecular information) 
+9. Gene name, synonyms, organism name (and ID), protein information, Enzyme Commission number, PFAM domain and Gene ontology (molecular information) 
    was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
  
    ![uniprot](https://github.com/sasujadhav1/GitExample/blob/master/p6%20(3).png)
 
-8. Gene identifiers are important component of literature. Gene identifier IDs such as AT5G23960 for Arabidopsis (TPS21) are being used in literature. 
+10. Gene identifiers are important component of literature. Gene identifier IDs such as AT5G23960 for Arabidopsis (TPS21) are being used in literature. 
    (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268506/table/t02_01/) 
 
-9. So, I mapped Primary and secondary identifiers from Phytomine. 
+11. So, I mapped Primary and secondary identifiers from Phytomine. 
    (https://phytozome.jgi.doe.gov/phytomine/template.do?name=Proteins%20with%20Two%20PFAM%20Domains&scope=all).
    I retrieved Gene identifier IDs for 1607 Genes (around 18 species including for Arabidopsis).
 
-10. Found 7 new plant species from 
+12. Found 7 new plant species from 
    (https://digitalcommons.wustl.edu/cgi/viewcontent.cgi?filename=5&article=9240&context=open_access_pubs&type=additional)
 
-11. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for 539 new TPS genes. However, Uniprot IDs are not available for 
+13. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for 539 new TPS genes. However, Uniprot IDs are not available for 
     these 528 TPS genes. 
-
-12. So, now dictionary contain 8949 TPS genes from 385 species.
- 
