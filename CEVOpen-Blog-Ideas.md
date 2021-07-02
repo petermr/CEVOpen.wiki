@@ -32,6 +32,10 @@ If all of this seems a little abstract, we’ve got a case study for you to bett
 An example for putting the technology to use in a targeted fashion. 
 
 
+## Intention:
+we intend to introduce scientists (not necessarily data scientists) to open text mining tools and its role in tackling global challenges.
+
+
 …
 
 
