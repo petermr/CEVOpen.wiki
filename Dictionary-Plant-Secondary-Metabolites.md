@@ -6,7 +6,7 @@
 
    **WIKIDATA ID	                -1417**
 
-   **NO WIKIDATA ID               	-1422**
+   **NO WIKIDATA ID               	-1422** (I will be getting)
 
    Please, find dictionary.
 
