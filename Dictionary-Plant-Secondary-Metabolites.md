@@ -10,7 +10,7 @@
 
    Please, find dictionary.
 
-   [Plant secondary metabolites version 1](https://drive.google.com/file/d/12rT4vyaY57S00DOLMZ9jNNtjKJx8xeUa/view?usp=sharing)
+   [Plant secondary metabolites version 1](https://drive.google.com/file/d/1ZhEdNJWs7a2Q7jfzSyMpU3Tdk3A0rpOI/view?usp=sharing)
 
 2. I used wikipedia page (https://en.wikipedia.org/wiki/Secondary_metabolite#Plant_secondary_metabolites) to find out only names of plant secondary 
    metabolites. I also used following SPARQL queries
