@@ -14,7 +14,7 @@ _Explain the manual process of going through a paper
 You can then correlate to how we can automate some of these steps._ 
 
 ## Potential solution
-There are several ways of tackling such problems. There are various tools that aim at doing exactly that. Scholia, openknowledgemap, and so on. We would like to concentrate on the tools we are developing. 
+There are several ways of tackling such problems. Various tools aim at doing exactly that. Scholia, open-knowledge map, and so on. We would like to concentrate on the tools we are developing. 
 
 Text-Mining and Wikidata integration - one of the solutions
 At CEVOpen, we are building tools that automate some parts of the workflow. The main focus of `pyami` is integration with Wikidata. Wikidata, for those who aren’t aware, is a sister project of Wikipedia. You could think of it like a … . Our tools, at the very least, can go through scientific papers and annotate them with the terms we provide. We call the collection of terms -> ami dictionaries. These dictionaries are customizable, and you can create your own ones. Some include country, organization, plant genus, and so on. You can find the full list of available dictionaries here. 
@@ -31,12 +31,13 @@ If all of this seems a little abstract, we’ve got a case study for you to bett
 ## Case Study: Ethics Statement, Invasive Species or Activity.
 An example for putting the technology to use in a targeted fashion. 
 
-
-## Intention:
-we intend to introduce scientists (not necessarily data scientists) to open text mining tools and its role in tackling global challenges.
-
-
 …
 
 
 Ami is still developing, and would very much appreciate any inputs from the early adopters and user community. As we have seen with the pandemic, openly sharing knowledge is key to solve global challenges like climate change, and so on. 
+
+
+***
+
+## Intention:
+we intend to introduce scientists (not necessarily data scientists) to open text mining tools and their role in tackling global challenges.
