@@ -10,7 +10,7 @@ The project aims to make information accessible to the community incoherent mann
 ### 1.1 CEVOpen
 The project aims to develop a semantic atlas of invasive plant and their properties like geographical location/country.
 
-The link to the project page: https://github.com/petermr/CEVOpen#readme
+The link to the project page: https://github.com/petermr/CEVOpen#readme (1)
 
 It includes:
 
@@ -629,14 +629,14 @@ CEVOpen's goal is to work as an open- source for discovering, aggregating, and s
 Analysis of invasive plant species was based on open access literature, with a particular emphasis on their geographical location or countries. This was possible because a dictionary search was created to analyse scientific literature and to solve this problem, a corpus of invasive plant species was developed, and information was retrieved with the assistance of getpapers. The project’s main findings are based on open-source literature on plant invasion in various countries.
 
 # Chapter 8: REFERENCES
-- Murray-Rust, https://github.com/petermr/openVirus
-- Murray-Rust, https://github.com/petermr/CEVOpen
-- Murray-Rust, https://github.com/petermr/openDiagram
-- https://time.com/4375137/invasive-species-united states/#:~:text=Researchers%20also%20found%20that%20the,invasive%20species%20already%20found%20there.
-- https://phys.org/news/2016-08-global-countries-invasive-species-response.html
-- https://www.therichest.com/rich-list/6-of-the-worlds-most-invasive-plant-species/
-- https://www.frontiersin.org/articles/10.3389/fpls.2020.524969/full 
-- Martin, P.A., Shackelford, G.E., Bullock, J.M. et al. Management of UK priority invasive alien plants: a systematic review protocol. Environ Evid 9, 1 (2020). https://doi.org/10.1186/s13750-020-0186-y
+  1. Murray-Rust, https://github.com/petermr/openVirus
+  1. Murray-Rust, https://github.com/petermr/CEVOpen
+  3. Murray-Rust, https://github.com/petermr/openDiagram
+  4. https://time.com/4375137/invasive-species-united states/#:~:text=Researchers%20also%20found%20that%20the,invasive%20species%20already%20found%20there.
+  5. https://phys.org/news/2016-08-global-countries-invasive-species-response.html
+  6. https://www.therichest.com/rich-list/6-of-the-worlds-most-invasive-plant-species/
+  7. https://www.frontiersin.org/articles/10.3389/fpls.2020.524969/full  
+  8. Martin, P.A., Shackelford, G.E., Bullock, J.M. et al. Management of UK priority invasive alien plants: a systematic review protocol. Environ Evid 9, 1 (2020). https://doi.org/10.1186/s13750-020-0186-y
 
 
 
