@@ -75,7 +75,7 @@ Apart from being harmful to the native habitat, the invasive plants are being in
 
 #### One of the famous quotes by **‘Sean Henna’**
 
-**“Once an invasive species arrives it’s about impossible to get rid of it.”**
+**“Once an invasive species arrives it’s about impossible to get rid of it.”** (2)
 
 Invasive plant species have a drastic impact on the native population, species, community and ecosystem. According to biologists, the complete eradication of invasive species is difficult because of their varying seasons but a control strategy can be feasible for the impact caused by invasive species.
 
@@ -90,11 +90,11 @@ c)	Reduction of their population size by biochemical methods- biocides.
 #### World’s most affected countries:
 
 Researchers across the world teamed up to built-up information about the worldwide spread of invasive species and their threats, providing a global-scale outlook at how the introduction and spread of invasive species could shift in coming decades as a result of increasing globalization and climate change.
-- According, to** “The Times” data,** researchers found that the United States and China act as the top sources of invasive species because of the high level of trade across the world. It has been reported that countries like- Peru, Thailand, Afghanistan, Angola etc are at the a high risk of invasive species invasion and they have a low capacity to respond to the invasion because of lack of resources.
+- According, to** “The Times” data,** researchers found that the United States and China act as the top sources of invasive species because of the high level of trade across the world (3). It has been reported that countries like- Peru, Thailand, Afghanistan, Angola etc are at the a high risk of invasive species invasion and they have a low capacity to respond to the invasion because of lack of resources.
 
 #### World’s most aggressive invasive Plant species:
 
-- Some of the most aggressive Invasive Plant species are _Lantana camara_ native species of Central and South America, _Prosopis juliflora_, native to Mexico, Central northern South America. Followed by Kudzu, this invasive plant has become a very serious problem in countries like United States Fiji, Australia, New Zealand, Italy, and Canada. Other Plant species namely Caulerpa Seaweed, Cheatgrass, Giant Hogweeds also among the most aggressive Invasive Plant species found around the world.  Cheatgrass is mostly found in the United States and Giant Hogweed possibly the newest most aggressive plant Invasive species on earth, it has become a huge concern that is rapidly spreading across Canada.
+- Some of the most aggressive Invasive Plant species are _Lantana camara_ native species of Central and South America, _Prosopis juliflora_, native to Mexico, Central northern South America. Followed by Kudzu, this invasive plant has become a very serious problem in countries like United States Fiji, Australia, New Zealand, Italy, and Canada. Other Plant species namely Caulerpa Seaweed, Cheatgrass, Giant Hogweeds also among the most aggressive Invasive Plant species found around the world.  Cheatgrass is mostly found in the United States and Giant Hogweed possibly the newest most aggressive plant Invasive species on earth, it has become a huge concern that is rapidly spreading across Canada.(4)
 
 #### Information sources to study about Invasive species:
 
@@ -115,9 +115,9 @@ Figure 2: Showing the GISD database webpage.
 
 # Chapter 2: LITERATURE REVIEW
 
-Invasive, alien or non-native species are the plant species which show a major threat to local or global biodiversity, including negative socio-economic and human health impacts. The positive socio-economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas. Therefore, various policies and legislation rules are in place to regulate the spread of invasive alien species in the forest ecosystem. Hybridization, species competition and the spread of diseases are the major threats caused by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is human activities, a large number of human activities has been found responsible for the spread of invasive plant species, for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material. Along with human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition, _Impatiens parviflora_ in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intraspecies competition for limited resources.
+Invasive, alien or non-native species are the plant species which show a major threat to local or global biodiversity, including negative socio-economic and human health impacts. The positive socio-economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas (5). Therefore, various policies and legislation rules are in place to regulate the spread of invasive alien species in the forest ecosystem. Hybridization, species competition and the spread of diseases are the major threats caused by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is human activities, a large number of human activities has been found responsible for the spread of invasive plant species, for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material (6). Along with human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition, _Impatiens parviflora_ in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intraspecies competition for limited resources.
 
-Invasive species have a negative environmental impact and social impacts, including biodiversity loss, thereby understanding the impact of invasive plant species has important application for invasive species management in general. By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
+Invasive species have a negative environmental impact and social impacts, including biodiversity loss, thereby understanding the impact of invasive plant species has important application for invasive species management in general (7). By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
 
 # Chapter 3: TOOLS AND DATABASES
 1. Collection of data from scholarly publications and analyse from installed software and change it in an easily readable form and post on the wiki page.
@@ -398,7 +398,7 @@ General syntax: ``amidict -vv –dictionary <name of dictionary> --directory <Pa
 - CEVOpen: git clone https://github.com/petermr/CEVOpen
 
 
-- openDiagram: git clone https://github.com/petermr/openDiagram
+- openDiagram: git clone https://github.com/petermr/openDiagram (8)
 
 ### Running: ami_gui.py after cloning the repositories.
 
@@ -620,8 +620,9 @@ According to the bar graph above, **United States** acts as a major hub for plan
 Link for the spreadsheet data used to make bar chart for plant invasive species and countries invaded https://github.com/petermr/CEVOpen/blob/master/dictionary/Invasive_species/plantinvasivespecies_country_data.csv
 
 ## DISCUSSION
+Results were obtained through fully automated metadata extraction from a corpus of plant invasive species in the supported formats of xml and pdf using the getpapers toolkit, which divides the articles into various sections such as front, body, back, floats, and groups, each of which contains unique insights. The open scientific literature on plant invasive species and country was analyzed using the ami search engine, which reveals associations between different invasive plant species and countries they invade.
 
-The results interpret that the most of invasive species like- _Lantana camara_, _Prosopis juliflora_, _Alliaria petiole_ etc are the most studied and comes under the world topmost aggressive plant invasive species. Regions like- United States, Europe are more prominent to the invasive plant invasion, reason for which could be the high rate of tourism across the countries, still, further studies are required to get to any conclusion. There are many Federal and State agencies involved in regulating the invasive species, but still there are no accepted standards for regulating all types of invasive species in all geographic areas.  We have included the following information resources from the open access literature for the information purpose, thereby should not be considered to be complete, as the dictionary and the resources are subject to change with time or addition of new information. The present study can extend to retrieve information about the chemical compounds present in or extracted by the invasive plant species which will help to study their spread.
+According to the data interpreted by using "invasive" corpus, the most of invasive species like- _Lantana camara_, _Prosopis juliflora_, _Alliaria petiole_ etc are the most studied and comes under the world topmost aggressive plant invasive species. Regions like- United States, Europe are more prominent to the invasive plant invasion, reason for which could be the high rate of tourism across the countries, still, further studies are required to get to any conclusion. There are many Federal and State agencies involved in regulating the invasive species, but still there are no accepted standards for regulating all types of invasive species in all geographic areas.  We have included the following information resources from the open access literature for the information purpose, thereby should not be considered to be complete, as the dictionary and the resources are subject to change with time or addition of new information. The present study can extend to retrieve information about the chemical compounds present in or extracted by the invasive plant species which will help to study their spread.
 
 # Chapter 7: CONCLUSION
 CEVOpen's goal is to work as an open- source for discovering, aggregating, and semantically enriching scholarly documents that contain significant amounts of information about plant invasive species; like- their geographical locations, countries they are found in. The objective of the project is to create an automated system which is capable of reading scientific literature and extracting its structure and meaning, with a particular emphasis in plant invasive species. 
@@ -629,16 +630,15 @@ CEVOpen's goal is to work as an open- source for discovering, aggregating, and s
 Analysis of invasive plant species was based on open access literature, with a particular emphasis on their geographical location or countries. This was possible because a dictionary search was created to analyse scientific literature and to solve this problem, a corpus of invasive plant species was developed, and information was retrieved with the assistance of getpapers. The project’s main findings are based on open-source literature on plant invasion in various countries.
 
 # Chapter 8: REFERENCES
-  1. Murray-Rust, https://github.com/petermr/openVirus
-  1. Murray-Rust, https://github.com/petermr/CEVOpen
-  3. Murray-Rust, https://github.com/petermr/openDiagram
-  4. https://time.com/4375137/invasive-species-united states/#:~:text=Researchers%20also%20found%20that%20the,invasive%20species%20already%20found%20there.
-  5. https://phys.org/news/2016-08-global-countries-invasive-species-response.html
-  6. https://www.therichest.com/rich-list/6-of-the-worlds-most-invasive-plant-species/
-  7. https://www.frontiersin.org/articles/10.3389/fpls.2020.524969/full  
-  8. Martin, P.A., Shackelford, G.E., Bullock, J.M. et al. Management of UK priority invasive alien plants: a systematic review protocol. Environ Evid 9, 1 (2020). https://doi.org/10.1186/s13750-020-0186-y
-
-
+ 1. Murray-Rust, https://github.com/petermr/CEVOpen
+ 2. https://www.quotetab.com/quote/by-sean-hanna/once-an-invasive-species-arrives-its-about-impossible-to-get-rid-of-it
+ 3. https://time.com/4375137/invasive-species-united states/#:~:text=Researchers%20also%20found%20that%20the,invasive%20species%20already%20found%20there.
+ 4. https://www.therichest.com/rich-list/6-of-the-worlds-most-invasive-plant-species/
+ 5. https://www.frontiersin.org/articles/10.3389/fpls.2020.524969/full 
+ 6. https://phys.org/news/2016-08-global-countries-invasive-species-response.html
+ 7. Martin, P.A., Shackelford, G.E., Bullock, J.M. et al. Management of UK priority invasive alien plants: a systematic review protocol. Environ Evid 9, 1 (2020). https://doi.org/10.1186/s13750-020-0186-y
+ 8. Murray-Rust, https://github.com/petermr/openDiagram
+ 9. Murray-Rust, https://github.com/petermr/openVirus
 
 
  
