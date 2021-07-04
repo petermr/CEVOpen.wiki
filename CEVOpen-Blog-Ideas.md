@@ -1,6 +1,15 @@
-# Thoughts on the blog and key messages:
-- Simon
-- PMR
+## Sections
+- Context: Global challenges
+- Problem: Closed publishers, unstructured data. Publishers decide what you see
+- A Potential solution - Power to the reader -> `ami`
+- Case study - Proof of concept - Invasive species, medicinal activities, or climate change
+- Call-to-action for the readers - Take a look at our open tools and test it out!
+## Blog's intention: 
+we intend to introduce scientists (not necessarily data scientists) to open text mining tools and their role in tackling global challenges.
+
+## Thoughts on the blog and key messages:
+- Simon:
+- PMR:
 ## Present Scenario:
 Climate change, pandemics, and so on. How to tackle these challenges as humanity progresses? With the advent of technology and automation, we ought to make the best use of it. But are we really doing it? How can automation and mining text data help in contributing to solve global challenges? 
 ## Defining the problem
@@ -39,5 +48,3 @@ Ami is still developing, and would very much appreciate any inputs from the earl
 
 ***
 
-## Intention:
-we intend to introduce scientists (not necessarily data scientists) to open text mining tools and their role in tackling global challenges.
