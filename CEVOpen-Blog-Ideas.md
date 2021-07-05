@@ -1,3 +1,6 @@
+More on the Google Doc, [here](https://docs.google.com/document/d/1KBDTMU0GDnvGlPXy7JyBH5mvzmbkEdmIfNpvbLu2t0E/edit#)
+
+
 ## Sections
 - Context: Global challenges
 - Problem: Closed publishers, unstructured data. Publishers decide what you see
