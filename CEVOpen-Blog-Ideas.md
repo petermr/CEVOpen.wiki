@@ -11,7 +11,17 @@ More on the Google Doc, [here](https://docs.google.com/document/d/1KBDTMU0GDnvGl
 we intend to introduce scientists (not necessarily data scientists) to open text mining tools and their role in tackling global challenges.
 
 ## Thoughts on the blog and key messages:
-- Simon:
+- Simon Worthington: Input 6 July 2021 SW. 
+  - See the blog as a stepping stone to the goal of getting 'domain experts' to use the tool set; be able to run Citizen Science projects.
+   - For the expert in a field I think we need to answer the question of 'what's in it for them? How will they benefit.
+  - Frame the blog as the 'quick start signpost' (which is what is already being one). Suggestions to include: position as Cititen Science project; emphasise the translation part; Citizen Library is a nice concept; why is it better, or different to a search engine - the case needs to be made or anyswers given that will pique the readers interest (I liked the verifyable search - in that there is a data trail), but must be other better examples.
+  - Here is the journey I can see my contribution being to the project and that the blogpost plays a 'launch' part in (the media campaign). 
+   1. Blogpost
+   1. Pitch to November 'Global Knowledge Justice' workshop Santiago de Chile. Position CEVOpen and translation project https://docs.google.com/document/d/1hrCnxxD4c2Ocjlr4RBVKCZv_klTPFEt6wGKNOjj0ABA/edit
+   1. Prior to workshop build foundations of a quick start guide by listing example projects and writing up case study
+   1. Prior workshop make a quick start guide
+   1. Post workshop make a full guide
+   1. Plan, simulate, trial a Citizen Science project on rapid decarbonisation for a locality, get Open 'Energy community/modelers onboard. Start small and see if we can find a way to have CEVOpen show benefits, rinse repeat. Make guide.
 - PMR:
 ## Present Scenario:
 Climate change, pandemics, and so on. How to tackle these challenges as humanity progresses? With the advent of technology and automation, we ought to make the best use of it. But are we really doing it? How can automation and mining text data help in contributing to solve global challenges? 
