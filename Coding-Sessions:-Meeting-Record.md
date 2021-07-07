@@ -82,3 +82,43 @@
     - The whole pygetpapers and `pyami` system gives **power to the readers**. 
     - Even if people were to reinvent the wheels of the functionalities `pyami` has, the data structure (C-project structure) is something that will forever last. It is because it is based on strong ideas based on Linux. (Data Structure + Algorithm) = Program
 - PMR also mentioned the invitee to speak at the INYAS mid-year meeting. His primary focus for the talk would be open science - tools for liberating science in the context of the global south -  and the role of young scientists. The details will evolve over the week with active contributions from the team. 
+## Date: 2021-07-07
+## Participants: PMR, Shweata, Ayush, Chaitanya 
+## Key Points: 
+- We discussed the use of lxml to tackle the problem of parsing child tags and mixed content in XML. To tackle immediate problems face by Shweata, we decided to create a list of tags in python to omit from the flattened to text file so as to remove noise. Challenges include : 1. Loss of information of parsing tags such as the italic tag, sub (subscript tag), sup(superscript tag) etc. 
+- Sentence splitter and symbolic filenames using underscores. Details in the words of PMR: 
+#### TEXT PROCESSING TOOLS
+- Some of us now need to carry out transformations on file content and it will be useful to share our experience of what works and indication of how to use it. These thoughts should go on a Tools wiki page...
+- I am going to create semantic filenames - where the filename gives some of the history. This is risky but I think it will work.
+- Each file has a final extension of the type :
+1. .txt
+2. .pdf
+3. .xml
+4. .png
+5. .jpg
+6. .html
+(more will come)
+- Then each action creates a history tag in the filename.  For example a PDF (fulltext.pdf) converted to text and split into sections might be:
+  methods.pd.tx.sc.txt
+  This signifies that:
+  the file started as PDF (pd)
+  it was converted to text (tx)
+  it was split into (text) sections (sc)
+  the section gave a hint that it should be labelled methods
+  So when someone comes to read this file they have a rough idea what they are looking at.
+#### Ethics statement project and [NER](https://en.wikipedia.org/wiki/Named-entity_recognition) :- 
+- Shweata discussed the potential use of [textacy](https://textacy.readthedocs.io/en/latest/) for topic modelling and sentence similarity in the [ethics statement project](https://github.com/petermr/dictionary/tree/main/ethics_statement_project) . Shweata further discussed the use of [fuzzywuzzy](https://pypi.org/project/fuzzywuzzy/) for string matching. 
+- Chaitanya talked about using [Hugging Face](https://github.com/huggingface) to improve the results of named entity recognition, a brief discussion about the usage of state of the art technologies such as [transformers](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) and [BERT](https://en.wikipedia.org/wiki/BERT_(language_model)) . This a common engineering problem, an engineer often has to decide between different methods to solve the same problem. One method might be better than the other method, but if it disrupts the project structure/workflow, it is often a challenge for engineering teams and leads to technical debt if not implemented correctly. Factors such as timeframe, ease of use, understanding of the technology should be taken into consideration before switching to a new model/ technology to achieve slightly better results. The product should do the job / solve the problem without the need for over engineering. 
+#### Restructuring of `pyami` and creating a separate Github repository for `pyami` . 
+- We want to create a separate repository for `pyami`, this would also escalate the process of cleaning and documentation of OpenDiagram repository. 
+#### Web Scraping of biorxiv 
+- https://www.biorxiv.org/tdm
+- You have to pay AWS for this. I think our strategy should be:,
+1. to retrieve the hit list through the public API.
+2. to have a parser for this list which extracts links
+3. to be able to download these links, probably in PDF
+4. to analyze the PDF (@Peter Murray-Rust is doing this)
+- This toolkit will be fairly generic. We need a hitlist parser-downloader. I wrote one for biorxiv in Java. We'll discuss this. It should be a lot 
+ easier to do it in Python.
+Since publishers all use this mechanism (though with different syntaxes) this will be a generic hitlist-scraper.
+It's also worth looking at quickscrape and seeing whether that architecture is good for (say) `pyquickscrape`. 
