@@ -46,3 +46,21 @@
 
 10. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for 539 new TPS genes. However, Uniprot IDs are not available for 
     these 528 TPS genes. 
+
+11. Presently, collecting new TPS genes from Phytomine (leftover species), 
+
+    http://radish.kazusa.or.jp/cgi-bin/keyword.cgi.
+
+    www.rosaceae.org 
+
+    solgenomics.net 
+
+    www.citrusgenomedb.org 
+
+    www.pulsedb.org 
+
+    cucurbitgenomics.org 
+
+    banana-genome-hub.southgreen.fr 
+
+    morus.swu.edu.cn 
