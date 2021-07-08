@@ -624,11 +624,13 @@ Results were obtained through fully automated metadata extraction from a corpus 
 
 According to the data interpreted by using "invasive" corpus, the most of invasive species like- _Lantana camara_, _Prosopis juliflora_, _Alliaria petiole_ etc are the most studied and comes under the world topmost aggressive plant invasive species. Regions like- United States, Europe are more prominent to the invasive plant invasion, reason for which could be the high rate of tourism across the countries, still, further studies are required to get to any conclusion. There are many Federal and State agencies involved in regulating the invasive species, but still there are no accepted standards for regulating all types of invasive species in all geographic areas.  We have included the following information resources from the open access literature for the information purpose, thereby should not be considered to be complete, as the dictionary and the resources are subject to change with time or addition of new information. The present study can extend to retrieve information about the chemical compounds present in or extracted by the invasive plant species which will help to study their spread.
 
-Future Prospects: The present data collected by using “invasive” corpus will be used for **geolocation tagging** by using **GeoPandas** and will be presented over on the world map depicting the region and the specific invasive plant species invasion in that specific region. The work will be continued by Bhavini Malhotra along with the help of other co-interns. I think the map view presentation will give readers a different view and increase their interest in the study.
+**Future Prospects:** The present data collected by using “invasive” corpus will be used for **geolocation tagging** by using **GeoPandas** and will be presented over on the world map depicting the region and the specific invasive plant species invasion in that specific region. The work will be continued by Bhavini Malhotra along with the help of other co-interns. I think the map view presentation will give readers a different view and increase their interest in the study.
 
 Here is an example of map view presentation created by me using Microsoft excel feature 
 
 ![Screenshot (105)](https://user-images.githubusercontent.com/77184334/124883175-b2ce3100-dfee-11eb-8290-ecb60127157e.png) 
+
+FIgure 9: An example of map view presentation.
 
 The map shows the invasion of _Alliaria petiole_ in countries like- United States, Canada, New Zealand, South Africa, Czech Republic withe the numeral digits mentioned 4, 1, 2, 1, 1, respectively and 0 for the countries where its invasion has not been studied yet.
 This is just an initial prototype presentation which will be modified later by co-interns using GeoPandas coding softwares, here is the link for GeoPandas mapping https://geopandas.org/docs/user_guide/mapping.html
