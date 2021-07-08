@@ -629,13 +629,13 @@ According to the data interpreted by using "invasive" corpus, the most of invasi
 
 The present data collected by using “invasive” corpus consisting of 100 papers, will be used for **geolocation tagging** by using **GeoPandas** and will be presented over on the world map depicting the region and the specific invasive plant species invasion in that specific region. The work will be continued by Bhavini Malhotra along with the help of other co-interns. I think the map view presentation will give readers a different view and increase their interest in the study.
 
-Here are few examples of map view presentation created by me using Microsoft excel feature:
+Here are few examples of map view presentation created by me using Microsoft excel feature showing the invasion with numerical numbers and shades of a specific color. The higher number and darker shade depicts the high invasion of that specific plant in the countries mentioned.
 
 ![image](https://user-images.githubusercontent.com/77184334/124904128-49f0b400-e002-11eb-9468-85336e2f2b8e.png)
 
 Figure 15: An example of map view presentation for _Alliaria petiole_
 
-The map shows the invasion of _Alliaria petiole_ in countries like- United States, Canada, New Zealand, South Africa, Czech Republic withe the numeral digits mentioned 4, 1, 2, 1, 1, respectively and 0 for the countries where its invasion was not reported in the downloaded literature.
+The map shows the invasion of _Alliaria petiole_ in countries like- United States, Canada, New Zealand, South Africa, Czech Republic.
 
 ![image](https://user-images.githubusercontent.com/77184334/124904281-76a4cb80-e002-11eb-9ee5-316a05944905.png)
 
