@@ -635,7 +635,7 @@ Here are few examples of map view presentation created by me using Microsoft exc
 
 Figure 15: An example of map view presentation for _Alliaria petiole_
 
-The map shows the invasion of _Alliaria petiole_ in countries like- United States, Canada, New Zealand, South Africa, Czech Republic withe the numeral digits mentioned 4, 1, 2, 1, 1, respectively and 0 for the countries where its invasion has not been studied yet.
+The map shows the invasion of _Alliaria petiole_ in countries like- United States, Canada, New Zealand, South Africa, Czech Republic withe the numeral digits mentioned 4, 1, 2, 1, 1, respectively and 0 for the countries where its invasion was not reported in the downloaded literature.
 
 ![image](https://user-images.githubusercontent.com/77184334/124904281-76a4cb80-e002-11eb-9ee5-316a05944905.png)
 
