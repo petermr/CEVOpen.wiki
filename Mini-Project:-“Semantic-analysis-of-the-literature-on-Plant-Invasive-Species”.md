@@ -615,35 +615,34 @@ The above-mentioned bar chart depicts that the ‘abstract’ and ‘title’ se
 
 Figure 14: The bar chart represents the comparative visualisation of plant invasive species with the countries. 
 
-According to the bar graph above, **United States** acts as a major hub for plant invasive species representing almost 24 plant species invasions, followed by **Europe** and **China**. From the above bar diagram, **Puerto Rico** has the least of invasive plant species in the country.
+According to the bar graph above, **United States**, **Europe** and **China** are the countries which are majorly mentioned in the downloaded papers. 
 
-Link for the spreadsheet data used to make bar chart for plant invasive species and countries invaded https://github.com/petermr/CEVOpen/blob/master/dictionary/Invasive_species/plantinvasivespecies_country_data.csv
+Link for the spreadsheet data used to make bar chart for plant invasive species and countries mentioned: https://github.com/petermr/CEVOpen/blob/master/dictionary/Invasive_species/plantinvasivespecies_country_data.csv
 
 ## DISCUSSION
-Results were obtained through fully automated metadata extraction from a corpus of plant invasive species in the supported formats of xml and pdf using the getpapers toolkit, which divides the articles into various sections such as front, body, back, floats, and groups, each of which contains unique insights. The open scientific literature on plant invasive species and country was analyzed using the ami search engine, which reveals associations between different invasive plant species and countries they invade.
 
-According to the data interpreted by using "invasive" corpus, the most of invasive species like- _Lantana camara_, _Prosopis juliflora_, _Alliaria petiole_ etc are the most studied and comes under the world topmost aggressive plant invasive species. Regions like- United States, Europe are more prominent to the invasive plant invasion, reason for which could be the high rate of tourism across the countries, still, further studies are required to get to any conclusion. There are many Federal and State agencies involved in regulating the invasive species, but still there are no accepted standards for regulating all types of invasive species in all geographic areas.  We have included the following information resources from the open access literature for the information purpose, thereby should not be considered to be complete, as the dictionary and the resources are subject to change with time or addition of new information. The present study can extend to retrieve information about the chemical compounds present in or extracted by the invasive plant species which will help to study their spread.
+Results were obtained through fully automated metadata extraction from a corpus of plant invasive species in the supported formats of xml and pdf using the getpapers toolkit, which divides the articles into various sections such as front, body, back, floats, and groups, each of which contains unique insights. The open scientific literature on plant invasive species and country was analyzed using the ami search engine, which reveals associations between different invasive plant species and mentioned countries.
+
+According to the data interpreted by using "invasive" corpus, the most of invasive species like- _Lantana camara_, _Prosopis juliflora_, _Alliaria petiole_ etc are the most studied and comes under the world topmost aggressive plant invasive species. Regions like- United States, Europe are majorly mentioned regions in downloaded literature, reason for which might be the high rate of tourism across the countries resulting for species invasion, still, further studies are required to get to any conclusion. There are many Federal and State agencies involved in regulating the invasive species, but still there are no accepted standards for regulating all types of invasive species in all geographic areas.  We have included the following information resources from the open access literature for the information purpose, thereby should not be considered to be complete, as the dictionary and the resources are subject to change with time or addition of new information. The present study can extend to retrieve information about the chemical compounds present in or extracted by the invasive plant species which will help to study their spread.
 
 
 ## FUTURE PROSPECTS
 
-The present data collected by using “invasive” corpus consisting of 100 papers, will be used for **geolocation tagging** by using **GeoPandas** and will be presented over on the world map depicting the region and the specific invasive plant species invasion in that specific region. The work will be continued by Bhavini Malhotra along with the help of other co-interns. I think the map view presentation will give readers a different view and increase their interest in the study.
+The present data collected by using “invasive” corpus consisting of 100 papers, will be used for **geolocation tagging** by using **GeoPandas** and will be presented over on the world map depicting the region. The work will be continued by Bhavini Malhotra along with the help of other co-interns. I think the map view presentation will give readers a different view and increase their interest in the study.
 
-Here are few examples of map view presentation created by me using Microsoft excel feature showing the invasion with numerical numbers and shades of a specific colour. The higher number and darker shade depict the high invasion of that specific plant in the countries mentioned.
+Here are few examples of map view presentation created by me using Microsoft excel feature showing the countries mentioned in the downloaded literature with numerical numbers and shades of a specific colour. The higher number and darker shade depict the number of times a specific country been mentioned in the downloaded literature for a particular invasive plant species. 
 
 ![image](https://user-images.githubusercontent.com/77184334/124904128-49f0b400-e002-11eb-9468-85336e2f2b8e.png)
 
-Figure 15: An example of map view presentation for _Alliaria petiole_
-
-The map shows the invasion of _Alliaria petiole_ in countries like- United States, Canada, New Zealand, South Africa, Czech Republic.
+Figure 15: An example of map view presentation for _Alliaria petiole_ and countries mentioned- United States, Canada, New Zealand, South Africa, Czech Republic.
 
 ![image](https://user-images.githubusercontent.com/77184334/124904281-76a4cb80-e002-11eb-9ee5-316a05944905.png)
 
-Figure 16: An example of map view presentation for _Prosopis juliflora_ in countries like- United States, China, Australia, India, Germany, South Africa, Sri Lanka, Turkey.
+Figure 16: An example of map view presentation for _Prosopis juliflora_ and countries mentioned- United States, China, Australia, India, Germany, South Africa, Sri Lanka, Turkey.
 
 ![image](https://user-images.githubusercontent.com/77184334/124904519-b966a380-e002-11eb-8276-1abd02f6c5d4.png)
 
-Figure 17: An example of map view presentation for _Impatiens glandulifera_ in countries like- United States, China, Australia, India, New Zealand, South Africa, France.
+Figure 17: An example of map view presentation for _Impatiens glandulifera_ and countries mentioned- United States, China, Australia, India, New Zealand, South Africa, France.
 
 ![image](https://user-images.githubusercontent.com/77184334/124904754-f29f1380-e002-11eb-9e0c-9b121a454e0f.png)
 
@@ -651,7 +650,7 @@ Figure 18: An example of map view presentation for _Lantana camara_ in countries
 
 ![image](https://user-images.githubusercontent.com/77184334/124904755-f29f1380-e002-11eb-9d51-dd79c4d3d88d.png)
 
-Figure 19: An example of map view presentation for _Lythrum salicaria_ United States, Australia, New Zealand, South Africa, Argentina.
+Figure 19: An example of map view presentation for _Lythrum salicaria_ and countries mentioned- United States, Australia, New Zealand, South Africa, Argentina.
 
  
 
@@ -660,7 +659,7 @@ This is just an initial prototype presentation which will be modified later by c
 # Chapter 7: CONCLUSION
 CEVOpen's goal is to work as an open- source for discovering, aggregating, and semantically enriching scholarly documents that contain significant amounts of information about plant invasive species; like- their geographical locations, countries they are found in. The objective of the project is to create an automated system which is capable of reading scientific literature and extracting its structure and meaning, with a particular emphasis in plant invasive species. 
 
-Analysis of invasive plant species was based on open access literature, with a particular emphasis on their geographical location or countries. This was possible because a dictionary search was created to analyse scientific literature and to solve this problem, a corpus of invasive plant species was developed, and information was retrieved with the assistance of getpapers. The project’s main findings are based on open-source literature on plant invasion in various countries. 
+Analysis of invasive plant species was based on open access literature, with a particular emphasis on their geographical location or countries. This was possible because a dictionary search was created to analyse scientific literature and to solve this problem, a corpus of invasive plant species was developed, and information was retrieved with the assistance of getpapers. The project’s main findings are based on open-source literature on plant invasive species and mentioned countries.
 
 
 # Chapter 8: REFERENCES
