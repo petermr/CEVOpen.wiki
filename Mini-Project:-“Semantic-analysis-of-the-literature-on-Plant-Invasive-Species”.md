@@ -627,15 +627,34 @@ According to the data interpreted by using "invasive" corpus, the most of invasi
 
 ## FUTURE PROSPECTS
 
-The present data collected by using “invasive” corpus will be used for **geolocation tagging** by using **GeoPandas** and will be presented over on the world map depicting the region and the specific invasive plant species invasion in that specific region. The work will be continued by Bhavini Malhotra along with the help of other co-interns. I think the map view presentation will give readers a different view and increase their interest in the study.
+The present data collected by using “invasive” corpus consisting of 100 papers, will be used for **geolocation tagging** by using **GeoPandas** and will be presented over on the world map depicting the region and the specific invasive plant species invasion in that specific region. The work will be continued by Bhavini Malhotra along with the help of other co-interns. I think the map view presentation will give readers a different view and increase their interest in the study.
 
 Here is an example of map view presentation created by me using Microsoft excel feature 
 
-![Screenshot (105)](https://user-images.githubusercontent.com/77184334/124883175-b2ce3100-dfee-11eb-8290-ecb60127157e.png) 
+![image](https://user-images.githubusercontent.com/77184334/124904128-49f0b400-e002-11eb-9468-85336e2f2b8e.png)
 
-Figure 15: An example of map view presentation.
+Figure 15: An example of map view presentation for _Alliaria petiole_
 
 The map shows the invasion of _Alliaria petiole_ in countries like- United States, Canada, New Zealand, South Africa, Czech Republic withe the numeral digits mentioned 4, 1, 2, 1, 1, respectively and 0 for the countries where its invasion has not been studied yet.
+
+![image](https://user-images.githubusercontent.com/77184334/124904281-76a4cb80-e002-11eb-9ee5-316a05944905.png)
+
+Figure 16: An example of map view presentation for _Prosopis juliflora_ in countries like- United States, China, Australia, India, Germany, South Africa, Sri Lanka, Turkey.
+
+![image](https://user-images.githubusercontent.com/77184334/124904519-b966a380-e002-11eb-8276-1abd02f6c5d4.png)
+
+Figure 17: An example of map view presentation for _Impatiens glandulifera_ in countries like- United States, China, Australia, India, New Zealand, South Africa, France.
+
+![image](https://user-images.githubusercontent.com/77184334/124904754-f29f1380-e002-11eb-9e0c-9b121a454e0f.png)
+
+Figure 18: An example of map view presentation for _Lantana camara_ in countries like- United States, China, Australia,, New Zealand.
+
+![image](https://user-images.githubusercontent.com/77184334/124904755-f29f1380-e002-11eb-9d51-dd79c4d3d88d.png)
+
+Figure 19: An example of map view presentation for _Lythrum salicaria_ United States, Australia, New Zealand, South Africa, Argentina.
+
+ 
+
 This is just an initial prototype presentation which will be modified later by co-interns using GeoPandas coding softwares, here is the link for GeoPandas mapping https://geopandas.org/docs/user_guide/mapping.html
 
 # Chapter 7: CONCLUSION
