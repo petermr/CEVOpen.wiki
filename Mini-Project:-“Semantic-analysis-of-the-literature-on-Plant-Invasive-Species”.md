@@ -629,8 +629,7 @@ According to the data interpreted by using "invasive" corpus, the most of invasi
 Here is an example of map view presentation created by me using Microsoft excel feature 
 
 ![Screenshot (105)](https://user-images.githubusercontent.com/77184334/124883175-b2ce3100-dfee-11eb-8290-ecb60127157e.png) 
-
-FIgure 9: An example of map view presentation.
+Figure 15: An example of map view presentation.
 
 The map shows the invasion of _Alliaria petiole_ in countries like- United States, Canada, New Zealand, South Africa, Czech Republic withe the numeral digits mentioned 4, 1, 2, 1, 1, respectively and 0 for the countries where its invasion has not been studied yet.
 This is just an initial prototype presentation which will be modified later by co-interns using GeoPandas coding softwares, here is the link for GeoPandas mapping https://geopandas.org/docs/user_guide/mapping.html
