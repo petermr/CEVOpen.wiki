@@ -57,17 +57,17 @@
 
     www.rosaceae.org 
 
-    solgenomics.net 
+    www.solgenomics.net 
 
     www.citrusgenomedb.org 
 
     www.pulsedb.org 
 
-    cucurbitgenomics.org 
+    www.cucurbitgenomics.org 
 
-    banana-genome-hub.southgreen.fr 
+    www.banana-genome-hub.southgreen.fr 
 
-    morus.swu.edu.cn 
+    www.morus.swu.edu.cn 
 
 12. By using above mentioned genome brawsers, I retrieved 3031 genes from 172 species. Dictionary now contain 11981 TPS genes. I have to remove few non 
     TPS (from terzyme).
