@@ -1,12 +1,16 @@
 ## Kanishka Parashar
 # ABSTRACT
 **“Semantic analysis of literature on Plant Invasive Species” the research work was conducted to extract knowledge from machine read material. It includes copying the large quantities of material, extracting the data and then recombining it to identify patterns. It works on available open access literature related to plant invasive species by downloading paper from Euorpe Pub Med Central with the following objective:
+
 •	To establish a dictionary which will be used to search for annotated scientific literature.
+
 •	To create a corpus of an invasive plant by using the getpapers toolkit.
+
 •	To get possible information about geographical location of invasive plants.
 
+
 # Chapter 1: INTRODUCTION
-The project will develop and implement open-source tools such as **Wikipedia**, **Wikidata**, **Python**, **Java** and **data mining** in combination with conceptual tools for discovering, combining, cleaning and semantically categorizing scholarly documents that contain a significant number of plant invasive species.
+The project develops and implements open-source tools such as **Wikipedia**, **Wikidata**, **Python**, **Java** and **data mining** in combination with conceptual tools for discovering, combining, cleaning and semantically categorizing scholarly documents that contain a significant number of plant invasive species.
 The project aims to make information accessible to the community incoherent manner. Here, we used GitHub as an Open Notebook tool to store the information of each activity. The project has grown significantly and branched out into different areas of research. The various parts of the project are as follows: 
 ### 1.1 CEVOpen
 The project aims to develop a semantic atlas of invasive plant and their properties like geographical location/country.
@@ -34,31 +38,15 @@ It includes:
 Figure 1: Showing Introduction of the CEVOpen project.
 
 ### 1.2 INVASIVE SPECIES
-- The word "invasive" originated from the french word "invasif" meaning "tending to invade" or "aggressive".
 
-- These are the species that are not naturally found in a native environment, they are introduced by the people in an environment willingly or accidentally. 
-
-- The new species has a negative impact on its new environment. It invades the habitat/ region, causing ecological, environmental, and economic damage.
-
-- Species may include organisms like- plants, animals, algae, fungi, microbes etc.
-
-
-- They are also called ‘Alien species.’
+The word "invasive" originated from the French word "invasif" meaning "tending to invade" or "aggressive". Invasive species the species that are not naturally found in a native environment, they are introduced by the people in an environment willingly or accidentally. The new introduced species has a negative impact on its new environment. It invades the habitat/ region, causing ecological, environmental, and economic damage. Invasive species may include organisms like- plants, animals, algae, fungi, microbes etc. They are also called ‘Alien species.
 
 - Some characteristics shown by invasive species:
 
-
-•	Rapid reproduction 
-
-•	Fast growth
- 
-•	High dispersal rate
- 
-•	Phenotypic plasticity: the ability to grow in the newly introduced environment.
-
-•	Ecological competence: a too high tolerance for a wide range of environmental conditions.
-
-•	Ability to feed on a range of foods.
+* Fast growth - They have shorter life cycles, invest heavily in reproduction, produce more seeds, display better dispersal, and even germinate faster
+* Phenotypic plasticity: the ability to grow in the newly introduced environment.
+* Ecological competence: a too high tolerance for a wide range of environmental conditions.
+* Ability to feed on a range of foods.
 
 
 #### Importance of Invasive Species: 
@@ -116,37 +104,30 @@ Figure 2: Showing the GISD database webpage.
 
 # Chapter 2: LITERATURE REVIEW
 
-Invasive, alien or non-native species are the plant species which show a major threat to local or global biodiversity, including negative socio-economic and human health impacts. The positive socio-economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas (5). Therefore, various policies and legislation rules are in place to regulate the spread of invasive alien species in the forest ecosystem. Hybridization, species competition and the spread of diseases are the major threats caused by invasive species in the forest ecosystem. A key component responsible for the spread of invasive alien species is human activities, a large number of human activities has been found responsible for the spread of invasive plant species, for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material (6). Along with human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition, _Impatiens parviflora_ in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intraspecies competition for limited resources.
+Invasive, alien, or non-native species are the plant species which show a major threat to local or global biodiversity, including negative socio-economic and human health impacts. Invasive species hinders the ecology of natural ecosystems by displacing native plant and animal species that depends upon them by reducing the biodiversity (5). The positive socio-economic effect mediated the rapid spread of invasive alien species in the forest in rural or urban areas (6). Therefore, various policies and legislation rules are in place to regulate the spread of invasive alien species in the forest ecosystem. Hybridization, species competition and the spread of diseases are the major threats caused by invasive species in the forest ecosystem. The key factor that causes the spread of invasive alien species is human activities, that is, large population. A large number of human activities has been found responsible for the spread of invasive plant species, for example, the construction of a road within the forest might be responsible for the dispersal of plant alien species seed through soil or construction material (7). Along with human activities, natural climatic activities like- wind, rain etc provide invasive plant species to spread and invade. The spread of invasive alien species disturbs the native species individual performance and reduce species diversity that leads to irreversible change in species composition, Impatiens parviflora in Europe has a huge impact on native species growth and proliferation. Also due to nutrient availability intensifies the inter/intraspecies competition for limited resources. Invasive plant species are one of the main threats to biodiversity. In forest ecosystems, the threats caused by invasive plant species include transmission of diseases, hybridization, and species competition. Langmaier M and Lapin K Systematically studied the impact of Invasive Plant species on afforestation of European Temperate Forests. Study identified 53 vascular plant species having a negative influence on forest regeneration in Central European forests. Study found that 21 plant species are reported to be impacted by invasive species. The results of the review synthesis showed the impact mechanisms affect the regeneration success of native plant species. They are competition for resources, chemical, physical and structural impact on regeneration and indirect impact through interaction with other species (8). Invasive species destroy biodiversity in many ways. When an invasive species enters the ecosystem, it may lack natural enemies or control. It can reproduce and spread quickly, taking over an area. Native wildlife may not have evolved defences against this species, or they may not be able to compete with a species that has no predators (9).
 
-Invasive species have a negative environmental impact and social impacts, including biodiversity loss, thereby understanding the impact of invasive plant species has important application for invasive species management in general (7). By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
+In an assessment of invasive plant impacts on resident species, communities and ecosystems conducted by a group of scientists. The review shows that invasive plant species are far more likely to cause significant impacts on native plant and animal richness on islands rather than mainland. Study showed that there is no universal measure of impact and the pattern observed depends on the ecological measure examined. Although impact is highly context dependent, some species traits, especially life form, stature, and pollination syndrome, may provide a means to predict impact, regardless of the specific habitat and geographic area where the invasion occurs, it can be used as a predictive indicator of impact. (10)
 
-# Chapter 3: TOOLS AND DATABASES
-1. Collection of data from scholarly publications and analyse from installed software and change it in an easily readable form and post on the wiki page.
+Invasive species have a negative environmental impact and social impacts, including biodiversity loss, thereby understanding the impact of invasive plant species has important application for invasive species management in general (11). By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
 
-2. Essential software and system run
+Control of Invasive species- Invasive plant species can negatively impact the establishment and growth of native plants and several ecosystem properties, such as soil cover, nutrient cycling, fire regimes and hydrology. Controlling invasive plants is therefore a necessary, yet usually expensive, step towards the restoration of an ecosystem.  Decisions about which control method to use depend on the invasive plant species' growth forms, the economic situation of the country where the sites are located and the available resources for control of those species. Developed countries tend to use more chemical control, while less developed countries are more likely to use non-chemical methods.
+There are three main methods used for control of invasive species - biological, mechanical, and chemical.
 
+•	Biological control is the intentional manipulation of natural enemies by humans for the purpose of controlling pests.
+•	Mechanical control includes mowing, hoeing, cultivation, and hand pulling.
+•	Chemical control is the use of herbicides.  (12)
 
-  a)	pygetpapers
+Invasive species are a big threat to biodiversity and impacting the environment around the world, thereby it is important to research in this area to find new better preventive techniques to slow down their spread across the globe. 
 
-  b)	pyami
+In this study we assess the potential of large-scale data mining system applied to Europe PubMed Central (PMC) full texts. We present extensive evaluation of textual data available for plant invasive species further we combine text mining information with countries from other experimental dictionaries. All large scale data sets as well as manually curated data are made publicly available at GitHub to stimulate the application of text mining data in future plant sciences studies.
 
-  c)	ami_search
+# Chapter 3: MATERIALS AND METHODS
 
-  d)	search_lib.py
+## Tools and Databases
 
-  e)	python and jupyter notebook
+GISD- The Global Invasive Species Database is a free online platform managed by the Invasive Species Specialist Group (ISSG) of the IUCN species Survival Commission for searchable source of information about Invasive species and its negative impacts on biodiversity. GISD aims to increase public knowledge and awareness about invasive species, and to facilitate effective management and preventive activates by disseminating expert knowledge and experience to global audience. GISD focuses on invasive species that harm biodiversity and natural areas, it also provides information about all taxonomic groups from micro-organisms to animals and plants.
 
-  f)	gui
-
-  g)	ami_gui
-
-  h)	py ami_gui
-
-  i)	pycharm
-
-  j)	vs code
-
-# Chapter 4: MATERIALS AND METHODS
+## Essential software and system run.
 
 ### getpapers
 
@@ -443,7 +424,8 @@ This is the process workflow for searching open repositories using linked data d
 
 Figure 8: Showing workflow of the tools used for the work (By Radhu Ladani)
 
-# Chapter 5: METHODOLOGY
+# Chapter 4: WORK STRATEGY
+
 ### 5.1 ** Creation of Dictionary “plant_invasive” **
 - Dictionary is a collection of terms accompanied by supporting information such as descriptions, wikidataIDs, the purpose of the project dictionaries is to:
 
