@@ -72,22 +72,35 @@
 12. By using above mentioned genome brawsers, I retrieved 3031 genes from 172 species. Dictionary now contain 11981 TPS genes. I have to remove few non 
     TPS (from terzyme).
 
-13. Creating minicorpus 
+13. TPS Gene distribution in different species
+
+    ![all taxons](https://github.com/sasujadhav1/Files/blob/main/all%20taxons.png)
+
+    ![monocots](https://github.com/sasujadhav1/Files/blob/main/monocot.png)
+
+    ![Dicots](https://github.com/sasujadhav1/Files/blob/main/dicot%201.png)
+
+    ![Dicots](https://github.com/sasujadhav1/Files/blob/main/dicot%202.png)
+
+    ![Gymnosperms and others](https://github.com/sasujadhav1/Files/blob/main/gymno.png)
+
+
+14. Creating minicorpus 
 
     `getpapers -q "(terpene synthase)" -o corporaTPS -x -p -k 500 -f corporaTPS/log.txt`   downloaded 500 papers
 
     `getpapers -q "(terpene synthase) AND (characterisation) AND (characterization)" -o corpusTPS -x -p -k 500 -f corporaTPS/log.txt`    downloaded 
      around 35 papers
 
-14. Testing eo_Gene dictionary
+15. Testing eo_Gene dictionary
     
     `ami -p "corporaTPS" section`
     
     `ami -p "corporaTPS" search --dictionary eo_Gene.xml`
 
-15. This created full data table [TPS full data table](https://raw.githubusercontent.com/sasujadhav1/Files/main/full.dataTables.html)
+16. This created full data table [TPS full data table](https://raw.githubusercontent.com/sasujadhav1/Files/main/full.dataTables.html)
 
-16. I converted this full data table into excel and filtered for TPS. Out of 500, I then retrieved 112 papers mentioning TPS.
+17. I converted this full data table into excel and filtered for TPS. Out of 500, I then retrieved 112 papers mentioning TPS.
 
    
 
