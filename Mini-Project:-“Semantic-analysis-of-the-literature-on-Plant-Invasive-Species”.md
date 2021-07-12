@@ -1,6 +1,7 @@
 ## Kanishka Parashar
 # ABSTRACT
-**“Semantic analysis of literature on Plant Invasive Species” the research work was conducted to extract knowledge from machine read material. It includes copying the large quantities of material, extracting the data and then recombining it to identify patterns. It works on available open access literature related to plant invasive species by downloading paper from Euorpe Pub Med Central with the following objective:
+
+**“Semantic analysis of literature on Plant Invasive Species” **the research work was conducted to extract knowledge from machine read material. It includes copying the large quantities of material, extracting the data and then recombining it to identify patterns. It works on available open access literature related to plant invasive species by downloading paper from Euorpe Pub Med Central with the following objective:
 
 •	To establish a dictionary which will be used to search for annotated scientific literature.
 
@@ -41,7 +42,7 @@ Figure 1: Showing Introduction of the CEVOpen project.
 
 The word "invasive" originated from the French word "invasif" meaning "tending to invade" or "aggressive". Invasive species the species that are not naturally found in a native environment, they are introduced by the people in an environment willingly or accidentally. The new introduced species has a negative impact on its new environment. It invades the habitat/ region, causing ecological, environmental, and economic damage. Invasive species may include organisms like- plants, animals, algae, fungi, microbes etc. They are also called ‘Alien species.
 
-- Some characteristics shown by invasive species:
+Some characteristics shown by invasive species:
 
 * Fast growth - They have shorter life cycles, invest heavily in reproduction, produce more seeds, display better dispersal, and even germinate faster
 * Phenotypic plasticity: the ability to grow in the newly introduced environment.
@@ -111,11 +112,12 @@ In an assessment of invasive plant impacts on resident species, communities and 
 Invasive species have a negative environmental impact and social impacts, including biodiversity loss, thereby understanding the impact of invasive plant species has important application for invasive species management in general (11). By studying the environmental impact of interventions for managing invasive species- by targeting an invasive species and studying the habitat or environment it invades followed by designing some strategies that study the prevention or control to prevent the spread of plant invasive species.
 
 Control of Invasive species- Invasive plant species can negatively impact the establishment and growth of native plants and several ecosystem properties, such as soil cover, nutrient cycling, fire regimes and hydrology. Controlling invasive plants is therefore a necessary, yet usually expensive, step towards the restoration of an ecosystem.  Decisions about which control method to use depend on the invasive plant species' growth forms, the economic situation of the country where the sites are located and the available resources for control of those species. Developed countries tend to use more chemical control, while less developed countries are more likely to use non-chemical methods.
+
 There are three main methods used for control of invasive species - biological, mechanical, and chemical.
 
-•	Biological control is the intentional manipulation of natural enemies by humans for the purpose of controlling pests.
-•	Mechanical control includes mowing, hoeing, cultivation, and hand pulling.
-•	Chemical control is the use of herbicides.  (12)
+* Biological control is the intentional manipulation of natural enemies by humans for the purpose of controlling pests.
+* Mechanical control includes mowing, hoeing, cultivation, and hand pulling.
+* Chemical control is the use of herbicides.  (12)
 
 Invasive species are a big threat to biodiversity and impacting the environment around the world, thereby it is important to research in this area to find new better preventive techniques to slow down their spread across the globe. 
 
