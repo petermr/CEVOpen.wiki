@@ -1,9 +1,10 @@
 ## Kanishka Parashar
 # ABSTRACT
-**“Semantic analysis of literature on Plant Invasive Species”** the research work was conducted at the interface of National Institute of Plant Genome Research (NIPGR), New Delhi, India and University of Cambridge, UK, with the following objective:
-- To establish a dictionary which will be used to search for annotated scientific literature. 
-- To create a corpus of an invasive plant by using the getpapers toolkit.
-- To get possible information about geographical location of invasive plants.
+**“Semantic analysis of literature on Plant Invasive Species” the research work was conducted to extract knowledge from machine read material. It includes copying the large quantities of material, extracting the data and then recombining it to identify patterns. It works on available open access literature related to plant invasive species by downloading paper from Euorpe Pub Med Central with the following objective:
+•	To establish a dictionary which will be used to search for annotated scientific literature.
+•	To create a corpus of an invasive plant by using the getpapers toolkit.
+•	To get possible information about geographical location of invasive plants.
+
 # Chapter 1: INTRODUCTION
 The project will develop and implement open-source tools such as **Wikipedia**, **Wikidata**, **Python**, **Java** and **data mining** in combination with conceptual tools for discovering, combining, cleaning and semantically categorizing scholarly documents that contain a significant number of plant invasive species.
 The project aims to make information accessible to the community incoherent manner. Here, we used GitHub as an Open Notebook tool to store the information of each activity. The project has grown significantly and branched out into different areas of research. The various parts of the project are as follows: 
