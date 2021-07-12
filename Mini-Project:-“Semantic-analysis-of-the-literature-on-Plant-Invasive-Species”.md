@@ -1,7 +1,7 @@
 ## Kanishka Parashar
 # ABSTRACT
 
-**“Semantic analysis of literature on Plant Invasive Species” **the research work was conducted to extract knowledge from machine read material. It includes copying the large quantities of material, extracting the data and then recombining it to identify patterns. It works on available open access literature related to plant invasive species by downloading paper from Euorpe Pub Med Central with the following objective:
+**“Semantic analysis of literature on Plant Invasive Species”**the research work was conducted to extract knowledge from machine read material. It includes copying the large quantities of material, extracting the data and then recombining it to identify patterns. It works on available open access literature related to plant invasive species by downloading paper from Euorpe Pub Med Central with the following objective:
 
 •	To establish a dictionary which will be used to search for annotated scientific literature.
 
@@ -617,23 +617,23 @@ The present data collected by using “invasive” corpus consisting of 100 pape
 
 Here are few examples of map view presentation created by me using Microsoft excel feature showing the countries mentioned in the downloaded literature with numerical numbers and shades of a specific colour. The higher number and darker shade depict the number of times a specific country been mentioned in the downloaded literature for a particular invasive plant species. 
 
-![image](https://user-images.githubusercontent.com/77184334/124904128-49f0b400-e002-11eb-9468-85336e2f2b8e.png)
+![image](https://user-images.githubusercontent.com/77184334/125230319-31c8af80-e2f6-11eb-987e-b13a5e0c1011.png)
 
 Figure 15: An example of map view presentation for _Alliaria petiole_ and countries mentioned- United States, Canada, New Zealand, South Africa, Czech Republic.
 
-![image](https://user-images.githubusercontent.com/77184334/124904281-76a4cb80-e002-11eb-9ee5-316a05944905.png)
+![image](https://user-images.githubusercontent.com/77184334/125230382-4a38ca00-e2f6-11eb-9df8-a8a0987b0eb7.png)
 
 Figure 16: An example of map view presentation for _Prosopis juliflora_ and countries mentioned- United States, China, Australia, India, Germany, South Africa, Sri Lanka, Turkey.
 
-![image](https://user-images.githubusercontent.com/77184334/124904519-b966a380-e002-11eb-8276-1abd02f6c5d4.png)
+![image](https://user-images.githubusercontent.com/77184334/125230466-718f9700-e2f6-11eb-9ce6-f65b1e3e28a2.png)
 
 Figure 17: An example of map view presentation for _Impatiens glandulifera_ and countries mentioned- United States, China, Australia, India, New Zealand, South Africa, France.
 
-![image](https://user-images.githubusercontent.com/77184334/124904754-f29f1380-e002-11eb-9e0c-9b121a454e0f.png)
+![image](https://user-images.githubusercontent.com/77184334/125230513-82d8a380-e2f6-11eb-9727-a90097351ff9.png)
 
 Figure 18: An example of map view presentation for _Lantana camara_ in countries like- United States, China, Australia,, New Zealand.
 
-![image](https://user-images.githubusercontent.com/77184334/124904755-f29f1380-e002-11eb-9d51-dd79c4d3d88d.png)
+![image](https://user-images.githubusercontent.com/77184334/125230561-a4398f80-e2f6-11eb-8774-e59f10000986.png)
 
 Figure 19: An example of map view presentation for _Lythrum salicaria_ and countries mentioned- United States, Australia, New Zealand, South Africa, Argentina.
 
@@ -648,15 +648,34 @@ Analysis of invasive plant species was based on open access literature, with a p
 
 
 # Chapter 8: REFERENCES
- 1. Murray-Rust, https://github.com/petermr/CEVOpen
- 2. https://www.quotetab.com/quote/by-sean-hanna/once-an-invasive-species-arrives-its-about-impossible-to-get-rid-of-it
- 3. https://time.com/4375137/invasive-species-united states/#:~:text=Researchers%20also%20found%20that%20the,invasive%20species%20already%20found%20there.
- 4. https://www.therichest.com/rich-list/6-of-the-worlds-most-invasive-plant-species/
- 5. https://www.frontiersin.org/articles/10.3389/fpls.2020.524969/full 
- 6. https://phys.org/news/2016-08-global-countries-invasive-species-response.html
- 7. Martin, P.A., Shackelford, G.E., Bullock, J.M. et al. Management of UK priority invasive alien plants: a systematic review protocol. Environ Evid 9, 1 (2020). https://doi.org/10.1186/s13750-020-0186-y
- 8. Murray-Rust, https://github.com/petermr/openDiagram
- 9. Murray-Rust, https://github.com/petermr/openVirus
+
+1. CEVOpen repository, Dr. Peter Murray- Rust, https://github.com/petermr/CEVOpen 
+
+2. Quote about invasive species by Sean Hanna, https://www.quotetab.com/quote/by-sean-hanna/once-an-invasive-species-arrives-its-about-impossible-to-get-rid-of-it
+ 
+3. Time report about invasive species spread, https://time.com/4375137/invasive-species-united
+
+4. Rosadiuk, E. “6 Of the World's Most Invasive Plant Species.” The Richest, 9 Aug. 2014, www.therichest.com/rich-list/6-of-the-worlds-most-invasive-plant-species/. 
+
+5. Zevit, Pamela & Bio, R. (2021). Battling the Alien Invasion! An overview of invasive plant species impacts in the Georgia Basin 
+
+6. Langmaier M and Lapin K (2020) A Systematic Review of the Impact of Invasive Alien Plants on Forest Regeneration in European Temperate Forests. Front. Plant Sci. 11:524969. doi: 10.3389/fpls.2020.524969 
+
+7. Natalie Van Hoose, Global forecast assesses countries’ invasive species risk, response capacity https://phys.org/news/2016-08-global-countries-invasive-species-response.html 
+
+8. Langmaier M and Lapin K (2020) A Systematic Review of the Impact of Invasive Alien Plants on Forest Regeneration in European Temperate Forests. Front. Plant Sci. 11:524969. doi: 10.3389/fpls.2020.524969
+ 
+9. https://www.nwf.org/Educational-Resources/Wildlife-Guide/Threats-to-Wildlife/Invasive-Species. 
+
+10. Pyšek P, Jarošík V, Hulme PE, Pergl J, Hejda M, Schaffner U, Vilà M. A global assessment of invasive plant impacts on resident species, communities and ecosystems: the interaction of impact measures, invading species' traits and environment. Glob Chang Biol. 2012 May;18(5):1725–37. doi: 10.1111/j.1365-2486.2011.02636.x. PMCID: PMC3597245 
+
+11. Martin, P.A., Shackelford, G.E., Bullock, J.M. et al. Management of UK priority invasive alien plants: a systematic review protocol. Environ Evid 9, 1 (2020). https://doi.org/10.1186/s13750-020-0186-y 
+
+12. Control mechanism, National Invasive Species Information Centre https://www.invasivespeciesinfo.gov/subject/control-mechanisms 
+
+13. openDiagram repository, Dr. Peter Murray- Rust, https://github.com/petermr/openDiagram 
+
+14. openVirus repository, Dr. Peter Murray- Rust, https://github.com/petermr/openVirus
 
 
  
