@@ -1,7 +1,7 @@
 ## Kanishka Parashar
 # ABSTRACT
 
-**“Semantic analysis of literature on Plant Invasive Species”**the research work was conducted to extract knowledge from machine read material. It includes copying the large quantities of material, extracting the data and then recombining it to identify patterns. It works on available open access literature related to plant invasive species by downloading paper from Euorpe Pub Med Central with the following objective:
+**“Semantic analysis of literature on Plant Invasive Species”** the research work was conducted to extract knowledge from machine read material. It includes copying the large quantities of material, extracting the data and then recombining it to identify patterns. It works on available open access literature related to plant invasive species by downloading paper from Euorpe Pub Med Central with the following objective:
 
 •	To establish a dictionary which will be used to search for annotated scientific literature.
 
