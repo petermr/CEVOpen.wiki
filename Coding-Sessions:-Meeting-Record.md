@@ -122,7 +122,7 @@
  easier to do it in Python.
 Since publishers all use this mechanism (though with different syntaxes) this will be a generic hitlist-scraper.
 It's also worth looking at quickscrape and seeing whether that architecture is good for (say) `pyquickscrape`. 
-## Date: 2021-07-04
+## Date: 2021-07-14
 ## Participants: PMR, Shweata, Ayush, Chaitanya, Bhavini
 ## Key Points:
 1. Started off with the code review of `pygetpapers`. Discussed the importance of conformant code, use of function and classes for repeating the building blocks of code. 
