@@ -122,3 +122,31 @@
  easier to do it in Python.
 Since publishers all use this mechanism (though with different syntaxes) this will be a generic hitlist-scraper.
 It's also worth looking at quickscrape and seeing whether that architecture is good for (say) `pyquickscrape`. 
+## Date: 2021-07-04
+## Participants: PMR, Shweata, Ayush, Chaitanya, Bhavini
+## Key Points:
+1. Started off with the code review of `pygetpapers`. Discussed the importance of conformant code, use of function and classes for repeating the building blocks of code. 
+2. As we move to a very crucial phase in the project, we are refactoring a lot of code and rearranging repositories(cleaning and proper documentation). The team discussed python package project structure by seeking inspiration from this [article](https://dev.to/codemouse92/dead-simple-python-project-structure-and-imports-38c6). 
+3. Creating `pyami` : In the words of PMR
+- I'm starting to create a new project (https://github.com/petermr/pyami) which will: use best Python practices. I may need help on this (e.g. from @Ayush Garg). Please critique me - if you don't understand what I'm doing or think it's wrong, say so.
+- remove the cruft from openDiagram. This will just be pyami at present - a workflow tool, with relatively few addons (e.g. image processing)
+- build minimal data resources, primarily for testing and tutorial. (No 100+ corpora).
+- use unit-tests and integration tests. At present I'm thinking of pytest
+- use a virtual environment (venv)
+- try to use a python package hierarchy and avoid import problems.
+- use docstrings, pylint and pyment. readthedocs.
+- package pyami for pip install
+- create requirements.txt (and try to limit the dependencies, maybe with helper packages).
+- use continuous integration (CI) - automated testing - on github.
+- use version numbers
+- use branching in git 
+- Pull Requests
+- `setup.py` . 
+- `MANIFEST.in . 
+- .gitignore . 
+- CONTRIBUTING.md, CODE_of_CONDUCT, ISSUE_TEMPLATE .
+- Issue annotation (priorities, status).
+- code coverage. 
+4. Created a new repository called [docanalysis](https://github.com/petermr/docanalysis). Shweata, Ayush and Chaitanya should document sentence level semantic classification of sections in this repository. 
+5. 2 week timeline to get all the software running including geotagging @Bhavini, ethics statements project , sections classification for the INYAS presentation.
+6. Importance of `config.ini` files was discussed. Logging in all software's for ease of debugging. 
