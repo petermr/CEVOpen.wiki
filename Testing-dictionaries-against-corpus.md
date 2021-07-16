@@ -35,6 +35,13 @@
    
    ![oil186 full data table](https://github.com/sasujadhav1/Files/blob/main/oil186.png)   
 
+   * Difficulties in search:
+     1. Italic not counted.
+     2. Paper wise differential formatting.
+     3. Differential counting of isomeric and non isomeric compounds.
+     4. Counts from "Reference" section.
+     5. 
+
    
      
 
