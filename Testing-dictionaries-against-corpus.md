@@ -31,9 +31,12 @@
 
 6. Tested eo_Gene.xml dictionary against "corpora1". It didn't worked. xml formatting problem.
 
-7. Testing and documenting plant_compound dictionary against "oil186" corpus. 
+7. Testing and documenting plant_compound dictionary against "oil186" corpus. Editing and updating
    
    ![oil186 full data table](https://github.com/sasujadhav1/Files/blob/main/oil186.png)   
+
+   
+     
 
    
    
