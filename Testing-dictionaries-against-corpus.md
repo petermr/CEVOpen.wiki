@@ -42,7 +42,9 @@
      2. Paper wise differential formatting.
      3. Differential counting of isomeric and non isomeric compounds.
      4. Counts from "Reference" section.
-     5. updating this page
+     5. Counting chemically modified form of compound (For eg. Counting 1-decanol as well as 1-decanol acetate).
+     6. Capital letter not detected (eg. acetone detected but not Acetone).
+     7. 
 
    
      
