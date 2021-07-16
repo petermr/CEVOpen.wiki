@@ -25,11 +25,11 @@
 4. invasive_plant, country, plant_material_history, plant_genus and plant_compound dictionaries are working well. After 
    analyzing, I found values are coming from "Reference" section also. So, I will be analyzing results from ami_gui.   
 
-5. Tested city.xml dictionary against "corpora1". It didn't worked. 
+5. Tested city.xml dictionary against "corpora1". It didn't worked. xml formatting problem.
 
    ![city](https://github.com/sasujadhav1/Files/blob/main/city.png)
 
-6. Tested eo_Gene.xml dictionary against "corpora1". It didn't worked. 
+6. Tested eo_Gene.xml dictionary against "corpora1". It didn't worked. xml formatting problem.
 
 7. Testing and documenting plant_compound dictionary against "oil186" corpus. 
    
