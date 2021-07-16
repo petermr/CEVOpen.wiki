@@ -26,6 +26,15 @@
    analyzing, I found values are coming from "Reference" section also. So, I will be analyzing results from ami_gui.   
 
 5. Tested city.xml dictionary against "corpora1". It didn't worked. 
+
+   ![city](https://github.com/sasujadhav1/Files/blob/main/city.png)
+
+6. Testing and documenting plant_compound dictionary against "oil186" corpus. 
+   
+   ![oil186 full data table](https://github.com/sasujadhav1/Files/blob/main/oil186.png)   
+
+   Difficulties in search:
+   1. 
     
    
  
