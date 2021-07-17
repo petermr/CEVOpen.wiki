@@ -1,4 +1,4 @@
-### Supervised and Unsupervised Text Classification.
+# Supervised and Unsupervised Text Classification.
 ## 1. We created sections using  [`ami3`](https://github.com/petermr/ami3/wiki/ami-section) which look like the following example:
 
 https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5454990/sections/2_back/0_ack.xml 
