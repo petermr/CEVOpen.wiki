@@ -10,7 +10,7 @@ https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5
 </ack>
 ```
 
-## 2. Further we flattened the `XML` into text format for readability. 
+## 2. Further we flattened the `xml` into `txt` format for readability. 
 https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5454990/sections/2_back/0_ack.txt
 ## 3. We have 2 major problem statements:  
 - Not all sections are labelled with universally accepted vocabulary. 
