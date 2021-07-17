@@ -28,7 +28,7 @@ https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5
  - cosine similarity https://en.wikipedia.org/wiki/Cosine_similarity
  - spacy  https://spacy.io/models#conventions
  - Jupyter Notebook for ease of collaboration, documentation and packaging.  
-## Proposed methods :
+## Proposed method :
 1. Use unsupervised K-means clustering to derive features names. This gives us a good feel for the data (aka data exploration) we are working with. We use these features to create an `ami` dictionary.
 2. Implement key phrase extraction so as to make our list of feature names more comprehensive (clustering only extracts the most relevant features), this helps in accommodating different writing styles/expressions authors have from all over the world. We should use [pke library](https://github.com/boudinfl/pke) for key phrase extraction purposes. Manually add all the key phrases which seem important to the given label. For e.g "authors thank" is a common theme across acknowledgment sections. 
 3. Perform supervised search across fulltext documentsso as to find and extract similar sentences (boiler plate similarity of sentences) which are hidden under wrongly labelled/unlabeled sections. Analyze the extracted sentence corpus to strike off false positives and noise. 
