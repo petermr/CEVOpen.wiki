@@ -34,6 +34,7 @@
 
    **Terpen synthase domain containing protein, Unannotated genome, Species specific terpen:	4425**
 
+   ![TPS Classification](https://github.com/sasujadhav1/Files/blob/main/Picture1.png)
 
 **#Creation of eo_Gene dictionary**
 
