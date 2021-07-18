@@ -23,14 +23,16 @@
    **Diterpene sythase:	   681**
 
    **Prenyl transferase:   179**
+   
+   **Triterpenoid synthase: 94**
 
    **Uncharacterized:	3237**
 
-   **Total above:	7432**
+   **Total above:	7526**
 
    **Total TPS Genes:	11951**
 
-   **Terpen synthase domain containing protein, Unannotated genome, Species specific terpen:	4519**
+   **Terpen synthase domain containing protein, Unannotated genome, Species specific terpen:	4425**
 
 
 **#Creation of eo_Gene dictionary**
