@@ -6,13 +6,32 @@
 
    [eo_Gene in excel](https://drive.google.com/file/d/1UZiEIaEOHJeM_pLGQIeSdfb26HwP-zzZ/view?usp=sharing)
 
-3. This eo_Gene dictionary contain 11981 TPS genes from 551 species.
+3. This eo_Gene dictionary contain 11951 TPS genes from 483 species.
     
-   **TOTAL GENES: 11981**
+   **TOTAL GENES: 11951**
 
     **UNIPROT IDs: 8420**
 
     **GENE IDENTIFIER IDs: 5178**
+
+4. **TPS GENE CLASSIFICATION**
+   
+   **Monoterpene sythase:   1062**
+
+   **Sesquiterpene sythase: 2273**
+
+   **Diterpene sythase:	   681**
+
+   **Prenyl transferase:   179**
+
+   **Uncharacterized:	3237**
+
+   **Total above:	7432**
+
+   **Total TPS Genes:	11951**
+
+   **Terpen synthase domain containing protein, Unannotated genome, Species specific terpen:	4519**
+
 
 **#Creation of eo_Gene dictionary**
 
