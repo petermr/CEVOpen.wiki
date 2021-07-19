@@ -8,7 +8,7 @@
 
    **NO WIKIDATA ID               	-1422** (I will be getting)
 
-   Please, find dictionary.
+   Please, find dictionary. Presently, dictionary contain terms with 1419 WIKIDATA IDs 
 
    [Plant secondary metabolites dictionary](https://github.com/petermr/CEVOpen/blob/master/dictionary/secondary.xml)
 
