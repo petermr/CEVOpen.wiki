@@ -31,6 +31,8 @@
 
    I have tried creating dictionary with several attempts. (using list (txt) and sparql). However, it give error as follow
 
+   ![mode](https://github.com/sasujadhav1/Files/blob/main/dict%20(3).png)
+
    ![Dictionary create](https://github.com/sasujadhav1/Files/blob/main/diction.png)
 
 6. Tested eo_Gene.xml dictionary against "corpora1". It didn't worked. xml formatting problem.
