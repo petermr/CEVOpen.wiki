@@ -55,7 +55,15 @@
    
     https://pubmed.ncbi.nlm.nih.gov/24724941/).
 
-6. I have tested this dictionary on minicorpus of 10 papers. It gave full data tables as 
+6. I have tested this dictionary on minicorpus of 10 papers. I used following commands.
+
+    `getpapers -q "plant secondary metabolites" -o secompoundMAP -x -p -k 10 -f corpora1/log.txt`
+
+    `ami -p "secompoundMAP" section`
+
+     `ami -p "secompoundMAP" search --dictionary secondary.xml`
+
+   It gave full data tables as 
 
    ![plant secondary metabolites](https://github.com/sasujadhav1/Files/blob/main/s%20(2).png)
 
