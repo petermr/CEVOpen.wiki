@@ -10,10 +10,12 @@
 
    Please, find dictionary.
 
+   [Plant secondary metabolites dictionary](https://github.com/petermr/CEVOpen/blob/master/dictionary/secondary.xml)
+
    [Plant secondary metabolites version 1](https://drive.google.com/file/d/1ZhEdNJWs7a2Q7jfzSyMpU3Tdk3A0rpOI/view?usp=sharing)
 
-2. I used wikipedia page (https://en.wikipedia.org/wiki/Secondary_metabolite#Plant_secondary_metabolites) to find out only names of plant secondary 
-   metabolites. I also used following SPARQL queries
+2. I used wikipedia page (https://en.wikipedia.org/wiki/Secondary_metabolite#Plant_secondary_metabolites) to find out only 
+   names of plant secondary metabolites. I also used following SPARQL queries
 
    `SELECT ?instance_of ?instance_ofLabel WHERE {`
   
@@ -42,14 +44,19 @@
 
 4. Here, we are focusing on only **PLANT** SECONDARY METABOLITES.
 
-5. There are natural product databases available (Mangal et al., 2013; Tung 2014). I used database developed by Mangal et al., 2014. Some of the 
-   databases contain microbial natural products also and some require subscription and are not open access. 
-   (https://webs.iiitd.edu.in/raghava/npact/browse.php , 
+5. There are natural product databases available (Mangal et al., 2013; Tung 2014). I used database developed by Mangal et al., 
+   2014. Some of the databases contain microbial natural products also and some require subscription and are not open access. 
+   
+    (https://webs.iiitd.edu.in/raghava/npact/browse.php , 
    
     https://pubmed.ncbi.nlm.nih.gov/23203877/
    
     https://www.eurekaselect.com/121572/article
    
     https://pubmed.ncbi.nlm.nih.gov/24724941/).
+
+6. I have tested this dictionary on minicorpus of 10 papers. It gave full data tables as 
+
+   ![plant secondary metabolites](https://github.com/sasujadhav1/Files/blob/main/s%20(2).png)
 
 
