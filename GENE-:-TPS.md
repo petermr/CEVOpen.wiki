@@ -85,6 +85,8 @@
     www.citrusgenomedb.org 
 
     www.pulsedb.org 
+    
+    https://viggs.dna.affrc.go.jp/ 
 
     www.cucurbitgenomics.org 
 
