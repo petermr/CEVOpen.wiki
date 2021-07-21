@@ -43,8 +43,8 @@
    ![hmmer search](https://github.com/sasujadhav1/GitExample/blob/master/p5%20(2).png)
 
 2. Collected Uniprot IDs for 7572 TPS genes from 
-   around 115 plant species. I also searched uniprot for terpene synthase and found new 945 TPS genes. After removing duplicates, I have total 8409 TPS 
-   genes from 378 species.
+   around 115 plant species. I also searched uniprot for terpene synthase and found new 945 TPS genes. After removing 
+   duplicates, I have total 8409 TPS genes from 378 species.
 
 3. I have also mapped those Uniprot ids to EMBL/GenBank/DDBJ CDS IDs. 
    [GENE TPS Uniprot IDs for 8409 genes](https://drive.google.com/file/d/1pUwJsLAv-0sL46wgS7SjOyFBGi89Uljm/view?usp=sharing)
@@ -53,12 +53,13 @@
 
 5. [TPS 6881 mapped GENE NAMES](https://drive.google.com/file/d/1ekdN-kZxdQ0J2rC-aHZcj_Z6a6nCpDL9/view?usp=sharing)
 
-6. Gene name, synonyms, organism name (and ID), protein information, Enzyme Commission number, PFAM domain and Gene ontology (molecular information) 
-   was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
+6. Gene name, synonyms, organism name (and ID), protein information, Enzyme Commission number, PFAM domain and Gene ontology 
+   (molecular information) was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
  
    ![uniprot](https://github.com/sasujadhav1/GitExample/blob/master/p6%20(3).png)
 
-7. Gene identifiers are important component of literature. Gene identifier IDs such as AT5G23960 for Arabidopsis (TPS21) are being used in literature. 
+7. Gene identifiers are important component of literature. Gene identifier IDs such as AT5G23960 for Arabidopsis (TPS21) are 
+   being used in literature. 
    (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268506/table/t02_01/) 
 
 8. So, I mapped Primary and secondary identifiers from Phytomine. 
@@ -91,8 +92,8 @@
 
     www.morus.swu.edu.cn 
 
-12. By using above mentioned genome brawsers, I retrieved 3031 genes from 172 species. Dictionary now contain 11981 TPS genes. I have to remove few non 
-    TPS (from terzyme).
+12. By using above mentioned genome brawsers, I retrieved 3031 genes from 172 species. Dictionary now contain 11981 TPS genes. 
+    I have to remove few non TPS (from terzyme).
 
 13. TPS Gene distribution in different species
 
@@ -105,6 +106,8 @@
     ![Dicots](https://github.com/sasujadhav1/Files/blob/main/dicot%202.png)
 
     ![Gymnosperms and others](https://github.com/sasujadhav1/Files/blob/main/gymno.png)
+
+    ![gene density monocot](https://github.com/sasujadhav1/Files/blob/main/Picture11.png)
 
 
 14. Creating minicorpus 
