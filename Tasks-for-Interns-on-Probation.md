@@ -1,8 +1,8 @@
 TABLE OF CONTENTS
 - [1. All you as an incoming Intern on probation need to know:](#1-all-you-as-an-incoming-intern-on-probation-need-to-know)
   - [1.1. What we expect](#11-what-we-expect)
-    - [1.1.1. What you can expect](#111-what-you-can-expect)
-  - [1.2. What you should record while performing tasks](#12-what-you-should-record-while-performing-tasks)
+  - [1.2. What you can expect](#12-what-you-can-expect)
+  - [1.3. What you should record while performing tasks](#13-what-you-should-record-while-performing-tasks)
 - [2. Assigned Tasks for the probation period](#2-assigned-tasks-for-the-probation-period)
   - [2.1. `pygetpapers`](#21-pygetpapers)
   - [2.2. `pyami`](#22-pyami)
@@ -23,13 +23,13 @@ Like you document your testing and installation in the probation period, you wil
 - Clear writing and communication skills
 - Prior experience with running software
 - Interactions on a daily basis through stand-ups
-### 1.1.1. What you can expect
+## 1.2. What you can expect
 Collaborative workspace
 - An opportunity to learn transferable skills
 - An introduction to the open-source community
 ...
 
-## 1.2. What you should record while performing tasks
+## 1.3. What you should record while performing tasks
 Recording what you perform is crucial to the project. Proper documentation helps reproduce the same task, debug errors and so on.
  
 Here is a Wiki section on [how to report errors](https://github.com/petermr/CEVOpen/wiki#23-reporting-errors). Though it talks about error reporting, a lot of those principles are true for documentation as well. 
