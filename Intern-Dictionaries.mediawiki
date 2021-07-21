@@ -8,7 +8,7 @@
 | Emanuel Faria || city || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NA<br/>C<br/>NA<br/>NC<br/>NC|| . || Making new,
 https://github.com/petermr/CEVOpen/tree/master/dictionary/geoLocation 
 |-
-| Giulia, Sagar || eo_Gene || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC|| . || Updating by literature 
+| Giulia, Sagar Jadhav|| eo_Gene || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC<br/>NC|| . || Updating by literature 
 https://github.com/petermr/CEVOpen/tree/master/dictionary/eoGene 
 |-
 | Kanishka Parashar || invasive_plant || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>C<br/>C<br/>C|| . || Updated, https://github.com/petermr/CEVOpen/tree/master/dictionary/Invasive_species 
@@ -21,12 +21,12 @@ https://github.com/petermr/CEVOpen/tree/master/dictionary/eoGene
 |-
 | Shweata Hegde || plant_genus || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NC<br/>NC<br/>NC<br/>C<br/>C|| related wikidataID, GRIN ID || https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/plant_genus/plant_genus_image_map_wikipedia_1.xml 
 |-
-| Talha Hasan || plant_compound || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>C<br/> C || . || Contacted, Updated, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound
+| Sagar Jadhav || plant_compound || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>C<br/> C || . || Contacted, Updated, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoCompound
 |-
 | Talha Hasan || eoPlantMaterialHistory || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>NC<br/>C|| . || Contacted, https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlantMaterialHistory 
 |-
 | Vasant Kumar || eoplant_part || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>C<br/>C<br/>NA<br/>C<br/>C|| . || Updated, https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart/eoplant_part_image_1.xml
 |-
-| Sagar|| plant_secondary_metabolite || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NC<br/>NC<br/>NA<br/>NC<br/>C|| . || 
+| Sagar Jadhav|| plant_secondary_metabolite || WikidataID<br/>WikidataURL<br/>Synonym<br/>Description<br/>Taxon<br/>Image<br/>WikipediaPage || C<br/>C<br/>NC<br/>NC<br/>NA<br/>NC<br/>C|| . || 
 https://github.com/petermr/CEVOpen/blob/master/dictionary/secondary.xml
 |}
