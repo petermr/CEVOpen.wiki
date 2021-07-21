@@ -13,9 +13,9 @@ CEVOpen is an online platform for remote internships during the Pandemic, conduc
 
 We would like you to go through our main GitHub repository to familiarize yourself with the workflow, software, project, and so on. The [Wiki Home page](https://github.com/petermr/CEVOpen/wiki) is a good place to start. We are an open-source community. Please make sure to read the [Code of Conduct](https://www.contributor-covenant.org/version/2/0/code_of_conduct/) and adhere to it. It basically says, "be respectable and helpful towards everyone".
 
-For the first week or two, you will be assigned certain tasks which you should try completing independently. You should also document your steps as you go. This isn’t an exam  
+For the first week or two, you will be assigned certain tasks which you should try completing independently. You should also document your steps as you go. This isn’t an exam.
 
-Like you document your testing and installation in the probation period, you will work in public (i.e., on Slack and GitHub) if you are officially inducted into the program.
+Just like how you document your testing and installation in the probation period, you will work in public (i.e., on Slack and GitHub) if you are officially inducted into the program.
 
 ## 1.1. What we expect
 - Information on other known commitments (college, exams, and so on)
