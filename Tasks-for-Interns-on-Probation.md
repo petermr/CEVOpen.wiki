@@ -53,3 +53,5 @@ Below are the details of your tasks. It mainly involves downloading, testing and
 ## 2.2. `pyami`
 
 # 3. Intern’s documentation
+On an Etherpad
+TODO: Build an etherpad template. 
