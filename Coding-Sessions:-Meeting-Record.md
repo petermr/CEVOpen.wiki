@@ -150,3 +150,11 @@ It's also worth looking at quickscrape and seeing whether that architecture is g
 4. Created a new repository called [docanalysis](https://github.com/petermr/docanalysis). Shweata, Ayush and Chaitanya should document sentence level semantic classification of sections in this repository. 
 5. 2 week timeline to get all the software running including geotagging @Bhavini, ethics statements project , sections classification for the INYAS presentation.
 6. Importance of `config.ini` files was discussed. Logging in all software's for ease of debugging. 
+## Date: 2021-07-21
+## Participants: PMR, Shweata, Ayush, Chaitanya, Sagar
+## Key Points:
+1. Shweata presented her progress with the phytochemical atlas and [interactive map (https://github.com/petermr/dictionary/blob/main/interactive_map/geotext_geopy_map_oil186.ipynb). A long and useful discussion about creating a dictionary of human settlements from wikidata (potential size of dictionary is 500,000 terms). The need to optimize the code and extract more sentences using tools other than [geotext](https://pypi.org/project/geotext/). 
+2. Chaitanya discussed the use of [naive-bayes classification using scikit learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html). How to tackle with faulty JATS labelling of scientific articles by publishers using xpath. Fine-tuning of feature names in acknowledgment statements. 
+3. Review of `pygetpapers` usage and documentation with Ayush. 
+4. `pyami` `config.ini` files and symbols. 
+5. Sagar discussed the problem of quotation marks in secondary metabolite dictionary. 
