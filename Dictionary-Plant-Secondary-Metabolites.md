@@ -1,16 +1,16 @@
 **Plant Secondary Metabolites DICTIONARY:**
 
-1. I collected **2839** **plant** secondary metabolites and removed duplicates. 
+1. I collected **3330** **plant** secondary metabolites and removed duplicates. 
 
-   **TOTAL Secondary metabolites	-2839**
+   **TOTAL Secondary metabolites	-3330**
 
    **WIKIDATA ID	                -1417**
 
-   **NO WIKIDATA ID               	-1422** (I will be getting)
+   **NO WIKIDATA ID               	-1913** (I will be getting)
 
    Please, find dictionary. Presently, dictionary contain terms with 1419 WIKIDATA IDs 
 
-   [Plant secondary metabolites dictionary](https://github.com/petermr/CEVOpen/blob/master/dictionary/secondary.xml)
+   [Plant secondary metabolites dictionary](https://github.com/petermr/CEVOpen/blob/master/dictionary/plantsecondary.xml)
 
    [Plant secondary metabolites version 1](https://drive.google.com/file/d/1ZhEdNJWs7a2Q7jfzSyMpU3Tdk3A0rpOI/view?usp=sharing)
 
