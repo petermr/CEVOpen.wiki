@@ -114,7 +114,7 @@
 
 14. Creating eo_Gene dictionary and minicorpus 
 
-    I created txt file containg list of all species name and terms such as TPS, TPS1, TPS@ and so on.
+    **I created txt file containg list of all species name and terms such as TPS, TPS1, TPS2 and so on.**
 
     `amidict -v --dictionary eo_Gene--directory gene --input genee.txt create --informat list --outformats xml` 
 
