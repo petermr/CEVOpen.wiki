@@ -114,7 +114,9 @@
 
 14. Creating eo_Gene dictionary and minicorpus 
 
-    **I created txt file containg list of all species name and terms such as TPS, TPS1, TPS2 and so on.**
+    A) **I created txt file containing list of all gene names.**
+
+    B) **I created txt file containing list of all species names and terms such as TPS, TPS1, TPS2 and so on.**
 
     `amidict -v --dictionary eo_Gene--directory gene --input genee.txt create --informat list --outformats xml` 
 
@@ -129,7 +131,13 @@
     
     `ami -p "corporaTPS" search --dictionary eo_Gene.xml`
 
-18. ![Gene](https://github.com/sasujadhav1/Files/blob/main/e.png)
+18. ![Gene](https://github.com/sasujadhav1/Files/blob/main/re.png)
+
+
+    ![Gene](https://github.com/sasujadhav1/Files/blob/main/e.png)
+
+
+19. Some papers mention TPS in Vitis vinifera as VvTPS and VviTPS. Some use TPS1 or TPS01.
 
    
 
