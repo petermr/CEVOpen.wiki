@@ -2,9 +2,7 @@
 
 1. Vasant and Giulia started Gene dictionary.
 
-2. Please, find Gene dictionary here (https://raw.githubusercontent.com/petermr/CEVOpen/master/dictionary/eoGene/eo_Gene.xml)
-
-   [eo_Gene in excel](https://drive.google.com/file/d/1UZiEIaEOHJeM_pLGQIeSdfb26HwP-zzZ/view?usp=sharing)
+2. [eo_Gene in excel](https://drive.google.com/file/d/1UZiEIaEOHJeM_pLGQIeSdfb26HwP-zzZ/view?usp=sharing)
 
 3. This eo_Gene dictionary contain 11951 TPS genes from 483 species.
     
@@ -69,8 +67,8 @@
 9. Found 7 new plant species from 
    (https://digitalcommons.wustl.edu/cgi/viewcontent.cgi?filename=5&article=9240&context=open_access_pubs&type=additional)
 
-10. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for 539 new TPS genes. However, Uniprot IDs are not available for 
-    these 528 TPS genes. 
+10. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for 539 new TPS genes. However, Uniprot IDs are not 
+    available for these 528 TPS genes. 
 
 11. Presently, collecting new TPS genes from Phytomine (leftover species), 
 
@@ -112,13 +110,17 @@
     ![gene density monocot](https://github.com/sasujadhav1/Files/blob/main/Picture11.png)
 
 
-14. Creating eo_Gene dictionary and minicorpus 
+14. **Creating eo_Gene dictionary and minicorpus**
 
     A) **I created txt file containing list of all gene names.**
 
     B) **I created txt file containing list of all species names and terms such as TPS, TPS1, TPS2 and so on.**
 
     `amidict -v --dictionary eo_Gene--directory gene --input genee.txt create --informat list --outformats xml` 
+
+    pls find dictionary here 
+
+    [https://github.com/sasujadhav1/Files/blob/main/eo_Gene.xml](eoGene)
 
     `getpapers -q "(terpene synthase)" -o corporaTPS -x -p -k 500 -f corporaTPS/log.txt`   downloaded 500 papers
 
@@ -137,7 +139,8 @@
     ![Gene](https://github.com/sasujadhav1/Files/blob/main/e.png)
 
 
-19. Some papers mention TPS in Vitis vinifera as VvTPS and VviTPS. Some use TPS1 or TPS01.
-
+19. Difficulties: 
+    a) Some papers mention TPS in Vitis vinifera as VvTPS and VviTPS. Some use TPS1 or TPS01.
+    b) Gene names are in tables, figures or supplimentary files.
    
 
