@@ -112,23 +112,22 @@
     ![gene density monocot](https://github.com/sasujadhav1/Files/blob/main/Picture11.png)
 
 
-14. Creating minicorpus 
+14. Creating eo_Gene dictionary and minicorpus 
+
+    I created txt file containg list of all species name and terms such as TPS, TPS1, TPS@ and so on.
+
+    `amidict -v --dictionary eo_Gene--directory gene --input genee.txt create --informat list --outformats xml` 
 
     `getpapers -q "(terpene synthase)" -o corporaTPS -x -p -k 500 -f corporaTPS/log.txt`   downloaded 500 papers
 
-    `getpapers -q "(terpene synthase) AND (characterisation) AND (characterization)" -o corpusTPS -x -p -k 500 -f corporaTPS/log.txt`    downloaded 
-     around 35 papers
+    `getpapers -q "(terpene synthase) AND (characterisation) AND (characterization)" -o corpusTPS -x -p -k 500 -f corporaTPS/log.txt`    
+     downloaded around 35 papers
 
 15. Testing eo_Gene dictionary
     
     `ami -p "corporaTPS" section`
     
     `ami -p "corporaTPS" search --dictionary eo_Gene.xml`
-
-16. This created full data table [TPS full data table](https://raw.githubusercontent.com/sasujadhav1/Files/main/full.dataTables.html)
-
-17. I converted this full data table into excel and filtered for TPS. Out of 500, I then retrieved 112 papers mentioning TPS.
-
 
 18. ![Gene](https://github.com/sasujadhav1/Files/blob/main/e.png)
 
