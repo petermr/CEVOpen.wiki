@@ -129,5 +129,8 @@
 
 17. I converted this full data table into excel and filtered for TPS. Out of 500, I then retrieved 112 papers mentioning TPS.
 
+
+18. ![Gene](https://github.com/sasujadhav1/Files/blob/main/e.png)
+
    
 
