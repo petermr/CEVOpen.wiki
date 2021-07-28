@@ -140,7 +140,9 @@
 
 
 19. Difficulties: 
+
     a) Some papers mention TPS in Vitis vinifera as VvTPS and VviTPS. Some use TPS1 or TPS01.
+
     b) Gene names are in tables, figures or supplimentary files.
    
 
