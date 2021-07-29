@@ -53,25 +53,25 @@
 
 3. [GENE TPS UniprotKB AC/IDs for 8409 genes](https://drive.google.com/file/d/1pUwJsLAv-0sL46wgS7SjOyFBGi89Uljm/view?usp=sharing)
 
-6. Gene names, synonyms, organism names (and IDs), protein information, Enzyme Commission number, PFAM domain and Gene ontology 
+4. Gene names, synonyms, organism names (and IDs), protein information, Enzyme Commission number, PFAM domain and Gene ontology 
    (molecular information) was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
  
    ![uniprot](https://github.com/sasujadhav1/GitExample/blob/master/p6%20(3).png)
 
-7. Gene identifiers are an important component of literature. Gene identifier IDs such as AT5G23960 for Arabidopsis (TPS21) are 
+5. Gene identifiers are an important component of literature. Gene identifier IDs such as AT5G23960 for Arabidopsis (TPS21) are 
    being used in literature. 
    (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268506/table/t02_01/) 
 
-8. So, I mapped Primary and secondary identifiers from Phytomine. 
+6. So, I mapped Primary and secondary identifiers from Phytomine. 
    (https://phytozome.jgi.doe.gov/phytomine/template.do?name=Proteins%20with%20Two%20PFAM%20Domains&scope=all).
    I retrieved Gene identifier IDs for 1607 Genes (around 18 species including Arabidopsis).
 
-9. Found 7 new plant species from 
+7. Found 7 new plant species from 
    (https://digitalcommons.wustl.edu/cgi/viewcontent.cgi?filename=5&article=9240&context=open_access_pubs&type=additional)
 
-10. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for 539 new TPS genes.
+8. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for 539 new TPS genes.
 
-11. Collected new TPS genes from 
+9. Collected 3003 new TPS genes from 
 
     Phytomine https://phytozome.jgi.doe.gov/phytomine/begin.do 
 
@@ -95,9 +95,9 @@
 
     www.morus.swu.edu.cn 
 
-12. By using above mentioned genome brawsers, I retrieved 3003 genes. Finally, dictionary now contain 11951 TPS genes (8409+539+3003). 
+10. Finally, dictionary now contain 11951 TPS genes (8409+539+3003). 
 
-13. TPS Gene distribution in different species
+11. TPS Gene distribution in different species
 
     ![all taxons](https://github.com/sasujadhav1/Files/blob/main/all%20taxons.png)
 
@@ -112,7 +112,7 @@
     ![gene density monocot](https://github.com/sasujadhav1/Files/blob/main/Picture11.png)
 
 
-14. **Creating eo_Gene dictionary and minicorpus**
+12. **Creating eo_Gene dictionary and minicorpus**
 
     A) **I created txt file containing list of all gene names.**
 
@@ -131,13 +131,13 @@
     `getpapers -q "(terpene synthase) AND (characterisation) AND (characterization)" -o corpusTPS -x -p -k 500 -f corporaTPS/log.txt`    
      downloaded around 35 papers
 
-15. Testing eo_Gene dictionary
+13. Testing eo_Gene dictionary
     
     `ami -p "corporaTPS" section`
     
     `ami -p "corporaTPS" search --dictionary eo_Gene.xml`
 
-18. **eo_Gene1**
+14. **eo_Gene1**
 
     ![Gene](https://github.com/sasujadhav1/Files/blob/main/re.png)
 
@@ -146,7 +146,7 @@
     ![Gene](https://github.com/sasujadhav1/Files/blob/main/e.png)
 
 
-19. Difficulties: 
+15. Difficulties: 
 
     a) Some papers mention TPS in Vitis vinifera as VvTPS and VviTPS. Some use TPS1 or TPS01.
 
