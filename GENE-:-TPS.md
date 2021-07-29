@@ -122,7 +122,7 @@
 
     [Gene1](https://github.com/sasujadhav1/Files/blob/main/eo_Gene1.xml)
 
-    [https://github.com/sasujadhav1/Files/blob/main/eo_Gene.xml](eoGene)
+    [eogene](https://github.com/sasujadhav1/Files/blob/main/eo_Gene.xml)
 
     `getpapers -q "(terpene synthase)" -o corporaTPS -x -p -k 500 -f corporaTPS/log.txt`   downloaded 500 papers
 
@@ -148,6 +148,6 @@
 
     a) Some papers mention TPS in Vitis vinifera as VvTPS and VviTPS. Some use TPS1 or TPS01.
 
-    b) Gene names are in tables, figures or supplimentary files.
+    b) Gene names are in tables, figures or supplementary files.
    
 
