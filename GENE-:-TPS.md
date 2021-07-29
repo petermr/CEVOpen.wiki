@@ -73,7 +73,7 @@
 
 11. Collected new TPS genes from 
 
-    Phytomine (leftover species), 
+    Phytomine https://phytozome.jgi.doe.gov/phytomine/begin.do 
 
     http://www.nipgr.ac.in/terzyme.html
 
