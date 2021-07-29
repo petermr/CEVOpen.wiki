@@ -9,4 +9,5 @@ Key Points:
 * Replacing unicode characters in text file
 * Ayush: INYAS presentation, Collect previous presentations.
 * Chaitanya: Meeting with Ambreen and use her approach, Will manage college and internship.     
-* Sagar: Detailed recording required, Discussion with Gita Maa’m on eoGene and plant secondary metabolite dictionaries.
+* Sagar: Detailed recording on wikipage required, Handling one dictionary at a time, Discussion with Gita Maa’m on eoGene and plant secondary 
+         metabolite dictionaries.
