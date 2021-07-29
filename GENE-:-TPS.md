@@ -40,9 +40,11 @@
 
 1. I got 7572 UNIPROTKB AC/ID from following links. 
 
-   [UNIPROTKB AC/IDs:Terpene synthase](https://www.genome.jp/dbget-bin/www_bget?pfam:Terpene_synth). 
+   [UNIPROTKB AC/IDs:Terpene synthase](https://www.genome.jp/dbget-bin/www_bget?pfam:Terpene_synth) 
 
    [UNIPROTKB AC/IDs:Terpene synthase C](https://www.genome.jp/dbget-bin/www_bget?pfam:PF03936)
+
+   Please find above both combined. 
 
    [UNIPROTKB AC/ID retrieval for TPS](https://drive.google.com/file/d/1lK4p5Q4ybCo2WfFigxWOmd9ZLWr8c6mM/view?usp=sharing)
 
