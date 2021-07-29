@@ -15,7 +15,7 @@
    [Plant secondary metabolites version 1](https://drive.google.com/file/d/1ZhEdNJWs7a2Q7jfzSyMpU3Tdk3A0rpOI/view?usp=sharing)
 
 2. I used wikipedia page (https://en.wikipedia.org/wiki/Secondary_metabolite#Plant_secondary_metabolites) to find out only 
-   names of plant secondary metabolites. I also used following SPARQL queries
+   names of plant secondary metabolite classes. I also used following SPARQL queries
 
    `SELECT ?instance_of ?instance_ofLabel WHERE {`
   
@@ -28,7 +28,7 @@
    [ replacing wd:Q331818 (gibberellins) with wd:Q70702 (alkaloid ), wd:Q32528 (monoterpene), wd:Q80218 (sesquiterpene), wd:Q3234924 
    (isoflavonoid) and wd:Q222174 (flavonoid) ]
 
-   Most of the Wikidata IDs were searched manually.
+   Most of the Wikidata IDs were searched manually by searching papers.
 
 3. To get names of plant secondary metabolites, I also searched papers (supplementary data) of genome wide association studies of 
    Arabidopsis and Rice as well as Tomato (Introgression Lines) (Alseekh et al., 2015; Matsuda et al., 2014; Wu et al., 2018).  
