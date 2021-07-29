@@ -25,12 +25,13 @@
 
    `?instance_of wdt:P31 **wd:Q331818**.}`
 
-   (replacing wd:Q331818 with wd:Q70702, wd:Q32528, wd:Q80218, wd:Q3234924 and wd:Q222174)
+   [ replacing wd:Q331818 (gibberellins) with wd:Q70702 (alkaloid ), wd:Q32528 (monoterpene), wd:Q80218 (sesquiterpene), wd:Q3234924 
+   (isoflavonoid) and wd:Q222174 (flavonoid) ]
 
    Most of the Wikidata IDs were searched manually.
 
-3. To get names of plant secondary metabolites, I also searched papers (supplementary data) of genome wide association studies of Arabidopsis and Rice as 
-   well as Tomato (Introgression Lines) (Alseekh et al., 2015; Matsuda et al., 2014; Wu et al., 2018).  
+3. To get names of plant secondary metabolites, I also searched papers (supplementary data) of genome wide association studies of 
+   Arabidopsis and Rice as well as Tomato (Introgression Lines) (Alseekh et al., 2015; Matsuda et al., 2014; Wu et al., 2018).  
    (https://academic.oup.com/plcell/article/27/3/485/6118131, 
 
     https://www.pnas.org/content/110/50/20320, 
