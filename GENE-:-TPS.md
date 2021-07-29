@@ -120,6 +120,8 @@
 
     pls find dictionary here 
 
+    [Gene1](https://github.com/sasujadhav1/Files/blob/main/eo_Gene1.xml)
+
     [https://github.com/sasujadhav1/Files/blob/main/eo_Gene.xml](eoGene)
 
     `getpapers -q "(terpene synthase)" -o corporaTPS -x -p -k 500 -f corporaTPS/log.txt`   downloaded 500 papers
@@ -133,8 +135,11 @@
     
     `ami -p "corporaTPS" search --dictionary eo_Gene.xml`
 
-18. ![Gene](https://github.com/sasujadhav1/Files/blob/main/re.png)
+18. **eo_Gene1**
 
+    ![Gene](https://github.com/sasujadhav1/Files/blob/main/re.png)
+
+    **eo_Gene**
 
     ![Gene](https://github.com/sasujadhav1/Files/blob/main/e.png)
 
