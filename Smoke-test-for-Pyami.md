@@ -16,3 +16,5 @@
 * I think we need to refer http://net-informations.com/python/err/nonetype.htm     and edit symbol.py  
 
 * Second error:  when I run `pyami --help` it opens PyMol (open source molecular visualization system)
+
+![Pymol](https://github.com/sasujadhav1/Files/blob/main/ee.png)
