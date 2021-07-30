@@ -6,9 +6,9 @@
 
    **WIKIDATA ID	                -1417**
 
-   **NO WIKIDATA ID               	-1913** (I will be getting)
+   **NO WIKIDATA ID               	-1913**
 
-   Please, find dictionary. Presently, dictionary contain terms with 1419 WIKIDATA IDs 
+   Please, find dictionary. Presently, dictionary contain terms with 1417 WIKIDATA IDs 
 
    [Plant secondary metabolites dictionary](https://github.com/petermr/CEVOpen/blob/master/dictionary/plantsecondary.xml)
 
