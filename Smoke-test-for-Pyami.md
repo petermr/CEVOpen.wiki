@@ -18,7 +18,7 @@
 
 * Ran again  `python examples.py pd`   
   
-* Now error is (Please, find txt logfile here) [logfile](https://drive.google.com/file/d/1gIc_OaOjdjfdfBrjZkUQk4JT_gFUvr2q/view?usp=sharing) 
+* Now error is (Please, find txt logfile here) [logfile](https://github.com/sasujadhav1/Files/blob/main/OUTPUT.txt) 
 
 * I think we need to refer http://net-informations.com/python/err/nonetype.htm     and edit symbol.py  
 
