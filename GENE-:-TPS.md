@@ -12,29 +12,6 @@
 
     **GENE IDENTIFIER IDs: 5178**
 
-4. **TPS GENE CLASSIFICATION**
-   
-   **Monoterpene sythase:   1062**
-
-   **Sesquiterpene sythase: 2273**
-
-   **Diterpene sythase:	   681**
-
-   **Prenyl transferase:   179**
-   
-   **Triterpenoid synthase: 94**
-
-   **Uncharacterized:	3237**
-
-   **Total above:	7526**
-
-   **Total TPS Genes:	11951**
-
-   **Terpen synthase domain containing protein, Unannotated genome, Species specific terpen:	4425**
-
-   ![TPS Classification](https://github.com/sasujadhav1/Files/blob/main/Picture1.png)
-
-
 
 **#Creation of eo_Gene dictionary**
 
@@ -97,7 +74,30 @@
 
 10. Finally, dictionary now contain 11951 TPS genes (8409+539+3003). 
 
-11. TPS Gene distribution in different species
+11. **TPS GENE CLASSIFICATION**
+   
+   **Monoterpene sythase:   1062**
+
+   **Sesquiterpene sythase: 2273**
+
+   **Diterpene sythase:	   681**
+
+   **Prenyl transferase:   179**
+   
+   **Triterpenoid synthase: 94**
+
+   **Uncharacterized:	3237**
+
+   **Total above:	7526**
+
+   **Total TPS Genes:	11951**
+
+   **Terpen synthase domain containing protein, Unannotated genome, Species specific terpen:	4425**
+
+   ![TPS Classification](https://github.com/sasujadhav1/Files/blob/main/Picture1.png)
+
+
+12. TPS Gene distribution in different species
 
     ![all taxons](https://github.com/sasujadhav1/Files/blob/main/all%20taxons.png)
 
