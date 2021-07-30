@@ -53,7 +53,7 @@
   
 | No. | Database |Reference|
 | --- | --- |---|
-| 1. | http://crdd.osdd.net/raghava/npact/ |Mangal et al., 2013|
+| 1. | https://webs.iiitd.edu.in/raghava/npact/browse.php |Mangal et al., 2013|
 | 2. | http://alkamid.ugent.be/ |Boonen et al., 2012|
 | 3. | http://www.3dmet.dna.affrc.go.jp/ | Maeda et al., 2013|
 | 4. | http://kanaya.naist.jp/KNApSAcK_Family/ | Takahashi et al., 2011|
