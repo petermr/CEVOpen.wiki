@@ -8,7 +8,8 @@
 
 
 * `python examples.py pd`    **error**
-   stat: path should be string, bytes, os.PathLike or integer, not NoneType
+   
+   "stat: path should be string, bytes, os.PathLike or integer, not NoneType"
 
 * **Solved above error by editing generic.py line 19  os.stat(path)   with os.stat(str(path))**
   
