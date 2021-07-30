@@ -1,6 +1,6 @@
-* I am running smoke test on Windows 10.
+* I am running smoke test for pyami on Windows 10.
 
-* I git cloned pyami, edited environment variable and then ran following commands and got following results.
+* I git cloned pyami, set environment variable and then ran following commands and got following results.
 
 * `python examples.py gl`   **no error**
 
