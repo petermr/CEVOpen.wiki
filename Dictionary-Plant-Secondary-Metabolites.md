@@ -55,16 +55,16 @@
 | --- | --- |---|---|
 | 1. | https://webs.iiitd.edu.in/raghava/npact/browse.php |Mangal et al., 2013|working|
 | 2. | http://alkamid.ugent.be/ |Boonen et al., 2012|working |
-| 3. | http://www.3dmet.dna.affrc.go.jp/ | Maeda et al., 2013|Not working|
+| 3. | http://bif.uohyd.ac.in/nemedplant/ | Meetei et al., 2012|working|
 | 4. | http://kanaya.naist.jp/KNApSAcK_Family/ | Takahashi et al., 2011|working|
 | 5. | http://bioinformatics.charite.de/supernatural | Dunkel et al., 2006|working|
-| 6. | http://www.ars-grin.gov/duke/ | Duke and Bogenschutz|Not working|
+| 6. | http://tcm.cmu.edu.tw/ | Chen et al., 2011|working|
 | 7. | http://cwtung.kmu.edu.tw/tipdb| Lin et al., 2013|working|
 | 8. | http://nubbe.iq.unesp.br/nubbeDB.html | Valli et al., 2013|Not working|
-| 9. | http://www.megabionet.org/tcmid/ | Xue et al., 2013|Not working|
-| 10. | http://bif.uohyd.ac.in/nemedplant/ | Meetei et al., 2012|working|
-| 11. | http://lifecenter.sgst.cn/hit/ | Ye et al., 2011|Not working|
-| 12. | http://tcm.cmu.edu.tw/ | Chen et al., 2011|working|
+| 9. | http://www.3dmet.dna.affrc.go.jp/ | Maeda et al., 2013|Not working|
+| 10. | http://www.ars-grin.gov/duke/ | Duke and Bogenschutz|Not working|
+| 11. | http://www.megabionet.org/tcmid/ | Xue et al., 2013|Not working|
+| 12. | http://lifecenter.sgst.cn/hit/ | Ye et al., 2011|Not working|
 | 13. | http://www.hccbif.info/| Daisy et al., 2011|Not working|
 | 14. |http://biolinfo.org/cmkb/| Gaikwad et al., 2008|Not working|
 | 15. |http://tcm.cz3.nus.edu.sg/group/tcm-id/tcmid.asp| Ji et al., 2006|Not working|
