@@ -51,23 +51,23 @@
 
    I got database table from Tung 2014 [paper](https://pubmed.ncbi.nlm.nih.gov/24724941/)
   
-| No. | Database |Reference|
-| --- | --- |---|
-| 1. | https://webs.iiitd.edu.in/raghava/npact/browse.php |Mangal et al., 2013|
-| 2. | http://alkamid.ugent.be/ |Boonen et al., 2012|
-| 3. | http://www.3dmet.dna.affrc.go.jp/ | Maeda et al., 2013|
-| 4. | http://kanaya.naist.jp/KNApSAcK_Family/ | Takahashi et al., 2011|
-| 5. | http://bioinformatics.charite.de/supernatural | Dunkel et al., 2006|
-| 6. | http://www.ars-grin.gov/duke/ | Duke and Bogenschutz|
-| 7. | http://cwtung.kmu.edu.tw/tipdb| Lin et al., 2013|
-| 8. | http://nubbe.iq.unesp.br/nubbeDB.html | Valli et al., 2013|
-| 9. | http://www.megabionet.org/tcmid/ | Xue et al., 2013|
-| 10. | http://bif.uohyd.ac.in/nemedplant/ | Meetei et al., 2012|
-| 11. | http://lifecenter.sgst.cn/hit/ | Ye et al., 2011|
-| 12. | http://tcm.cmu.edu.tw/ | Chen et al., 2011|
-| 13. | http://www.hccbif.info/| Daisy et al., 2011|
-| 14. |http://biolinfo.org/cmkb/| Gaikwad et al., 2008|
-| 15. |http://tcm.cz3.nus.edu.sg/group/tcm-id/tcmid.asp| Ji et al., 2006|
+| No. | Database |Reference| |
+| --- | --- |---|---|
+| 1. | https://webs.iiitd.edu.in/raghava/npact/browse.php |Mangal et al., 2013|working|
+| 2. | http://alkamid.ugent.be/ |Boonen et al., 2012|working |
+| 3. | http://www.3dmet.dna.affrc.go.jp/ | Maeda et al., 2013|Not working|
+| 4. | http://kanaya.naist.jp/KNApSAcK_Family/ | Takahashi et al., 2011|working|
+| 5. | http://bioinformatics.charite.de/supernatural | Dunkel et al., 2006|working|
+| 6. | http://www.ars-grin.gov/duke/ | Duke and Bogenschutz|Not working|
+| 7. | http://cwtung.kmu.edu.tw/tipdb| Lin et al., 2013|working|
+| 8. | http://nubbe.iq.unesp.br/nubbeDB.html | Valli et al., 2013|Not working|
+| 9. | http://www.megabionet.org/tcmid/ | Xue et al., 2013|Not working|
+| 10. | http://bif.uohyd.ac.in/nemedplant/ | Meetei et al., 2012|working|
+| 11. | http://lifecenter.sgst.cn/hit/ | Ye et al., 2011|Not working|
+| 12. | http://tcm.cmu.edu.tw/ | Chen et al., 2011|working|
+| 13. | http://www.hccbif.info/| Daisy et al., 2011|Not working|
+| 14. |http://biolinfo.org/cmkb/| Gaikwad et al., 2008|Not working|
+| 15. |http://tcm.cz3.nus.edu.sg/group/tcm-id/tcmid.asp| Ji et al., 2006|Not working|
 
 
 6. I have tested this dictionary on minicorpus of 10 papers. I used following commands.
