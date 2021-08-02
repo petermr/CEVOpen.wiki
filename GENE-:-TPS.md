@@ -102,7 +102,7 @@
 
 12. TPS Gene distribution in different species
 
-    ![all taxons](https://github.com/sasujadhav1/Files/blob/main/all%20taxons.png)
+    ![all taxons](https://github.com/sasujadhav1/Files/blob/main/Untitled.png)
 
     ![monocots](https://github.com/sasujadhav1/Files/blob/main/monocot.png)
 
