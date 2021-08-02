@@ -153,4 +153,18 @@
     a) **Some papers mention TPS in Vitis vinifera as VvTPS and VviTPS. Some use TPS1 or TPS01.**
 
     b) **Gene names are in tables, figures or supplementary files.**
+
+**
+
+**Creating TPS Goldstandard:**
+
+1. I queried https://europepmc.org/ for different searches and got results as:
+  
+   | Query |Number of hits |
+   | --- | --- | 
+   | terpene synthase | 4308 |
+   | terpene synthase plant|3447|
+   | terpene synthase plant volatile|1200|                                                    - 
+   | terpene synthase TPS plant volatile|376|                                        - 
+   | terpene synthase TPS plant volatile compounds |355|
    
