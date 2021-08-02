@@ -15,7 +15,6 @@ Material collected for a presentation to INYAS 2021-08-13 (@PeterMR)
 "Open Science: Values and Practice" [0]
 
 Peter Murray-Rust [1], Shweata N Hegde[2,3], Ayush Garg[4]
-(Shweata and Ayush, please can you fill in affiliations) 
 
 Science increasingly plays a part in tackling many of the world's problems - gathering knowledge, analysing it objectively, creating new artefacts and procedures, and disseminating the results. Many of the UN's Sustainable Development Goals (SDGs) have a need for science, applied for the benefit of the world. Yet current scientific practice is often inequitable and neocolonialist, weighted in favour of rich (Northern) nations with barriers which exclude the others. 
 
