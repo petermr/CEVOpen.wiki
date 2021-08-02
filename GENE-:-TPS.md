@@ -11,7 +11,7 @@
 
 **#Creation of eo_Gene dictionary**
 
-1. I got 7572 UNIPROTKB AC/ID from following links. 
+1. I got **7572** UNIPROTKB AC/ID from following links. 
 
    [UNIPROTKB AC/IDs:Terpene synthase](https://www.genome.jp/dbget-bin/www_bget?pfam:Terpene_synth) 
 
@@ -21,7 +21,7 @@
 
    [UNIPROTKB AC/ID retrieval for TPS](https://drive.google.com/file/d/1lK4p5Q4ybCo2WfFigxWOmd9ZLWr8c6mM/view?usp=sharing)
 
-2. I also searched **uniprot** for "terpene synthase AND reviewed:yes" and found new 945 TPS genes. 
+2. I also searched **uniprot** for "terpene synthase AND reviewed:yes" and found new **945** TPS genes. 
 
    [uniprot terpene synthase](https://github.com/sasujadhav1/Files/blob/main/uniprot-terpene%2Bsynthase%2BAND%2Breviewed_yes%20(1).xlsx)
 
