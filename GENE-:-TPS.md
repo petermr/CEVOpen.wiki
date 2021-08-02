@@ -158,7 +158,7 @@
 
 **Creating TPS Goldstandard:**
 
-1. I queried https://europepmc.org/ for different searches and got results as:
+1. I queried https://europepmc.org/ for following searches and got results as:
   
    | Query |Number of hits |
    | --- | --- | 
