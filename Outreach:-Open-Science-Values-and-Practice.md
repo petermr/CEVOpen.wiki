@@ -10,4 +10,49 @@ Material collected for a presentation to INYAS 2021-08-13 (@PeterMR)
 
 >... The session is tentatively scheduled to be held on an online platform on 13th August, 2021 (in the post-lunch session - after 3 PM IST).  The duration of your talk is intended to be 30 minutes + 10 mins for Q&A. This will be followed by a few other talks and then a 30 mins panel discussion (total session duration 2 hours) .
 
-## PMR reply
+## Submitted abstract
+
+"Open Science: Values and Practice" [0]
+
+Peter Murray-Rust [1], Shweata N Hegde[2,3], Ayush Garg[4]
+(Shweata and Ayush, please can you fill in affiliations) 
+
+Science increasingly plays a part in tackling many of the world's problems - gathering knowledge, analysing it objectively, creating new artefacts and procedures, and disseminating the results. Many of the UN's Sustainable Development Goals (SDGs) have a need for science, applied for the benefit of the world. Yet current scientific practice is often inequitable and neocolonialist, weighted in favour of rich (Northern) nations with barriers which exclude the others. 
+
+But in the digital century science can belong to everyone, regardless of nationality, age, geography, language. Open science can be inclusive and meritocratic. Openness means:
+* available to all
+* deliberately transparent 
+* reusable (with acknowledgment)
+* immediate
+Digital allows much greater sharing of resources - computation, and access to equipment. For hardware and reagents, Open scientists are often able to bring down costs dramatically. 
+
+This presentation will concentrate on creation of, and access to, scientific knowledge. The values are critical:
+* scientists need to want to share knowledge. Ranganathan's laws of the library: "save the time of the reader" and "every reader their book" are technically possible
+* the sharing has to be frictionless. Logins, gatekeepers, create massive friction.
+* paraphrasing Ranganathan: "the knowledge system [library] should be a growing community"
+But too few in modern science think of this. The values have been warped by greed and vanity [5] and the Global North thinks more of career progression and corporate profits. Scientists in the Global South can either publish for free or read for free but not both. Prices (not costs) of 3000 USD-12000 to publish a paper are created with no regard to a global science community. 
+
+We must reset our values to put the world first and fast - if we do not, then global problems will overwhelm us.  Open Science is a key part of our toolset. But "Open" is a broad and often misused label ("openwashing"). True Openness - such as in Open Notebook Science -  brings major benefits:
+* inclusivity. The whole world can be involved in knowledge creation and dissemination
+* Continual improvement. Ideas and data can be shared, developed, tested and grow much faster than in a single person's computer.
+* immediacy. Open Science is conducted in full view of the world.
+* completeness and permanency. Openly created science does not get mislaid, or miscopied, or corrupted.
+* speed.  
+
+We will illustrate many of these principles with our projects with extract raw text and synthesize it into semantic knowledge: * openVirus (viral epidemics) https://github.com/petermr/openVirus 
+* CEVOpen (volatile chemicals and plants)  https://github.com/petermr/CEVOpen
+
+Open Science and Open Source share many values. We have built Open Source software to extract and process science from published papers and have worked to make this frictionless. The system `pygetpapers` and `pyami` can search for and automatically download many hundreds of Open Access articles - "in minutes". These are made semantic and annotated with Wikidata/Wikipedia-based "dictionaries"  available in many different languages. The design gives control to the reader, rather than the provider and allows many types of analysis and display. We hope to give a short demo and we are keen to get feedback.
+
+
+
+[0] Note - this abstract may be updated at https://github.com/petermr/CEVOpen/wiki/Outreach:-Open-Science-Values-and-Practice and may point to new links. If anyone wants to try out the (Python) software (alpha and beta) it can be downloaded 
+[1] Yusuf Hamied Department of Chemistry
+University of Cambridge, UK
+[2] ...
+[3] NIPGR
+[4] ...
+[5] Prof P.Balaram [IISC] to Indian Librarians https://www.youtube.com/watch?v=ndtYh_rp7yw&ab_channel=LISAcademyIndia 
+[6] We thank NIPGR and Dr Gitanjali Yadav for support and sponsoring (virtual) internships
+
+
