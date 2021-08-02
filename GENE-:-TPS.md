@@ -154,14 +154,3 @@
 
     b) **Gene names are in tables, figures or supplementary files.**
    
-16. TPS Goldstandard
-
-| No. | || |
-| --- | --- |---|---|
-| 1. |  |||
-| 1. |  |||
-
-
-
-
-
