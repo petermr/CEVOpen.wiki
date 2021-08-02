@@ -48,13 +48,13 @@ Open Science and Open Source share many values. We have built Open Source softwa
 
 
 
-[0] Note - this abstract may be updated at https://github.com/petermr/CEVOpen/wiki/Outreach:-Open-Science-Values-and-Practice and may point to new links. If anyone wants to try out the (Python) software (alpha and beta) it can be downloaded 
-[1] Yusuf Hamied Department of Chemistry
-University of Cambridge, UK
-[2] Regional Institute of Education, Mysuru
-[3] NIPGR
-[4] Global Indian International School, Singapore
-[5] Prof P.Balaram [IISC] to Indian Librarians https://www.youtube.com/watch?v=ndtYh_rp7yw&ab_channel=LISAcademyIndia 
-[6] We thank NIPGR and Dr Gitanjali Yadav for support and sponsoring (virtual) internships
+[0] Note - this abstract may be updated at https://github.com/petermr/CEVOpen/wiki/Outreach:-Open-Science-Values-and-Practice and may point to new links.     If anyone wants to try out the (Python) software (alpha and beta) it can be downloaded   
+[1] Yusuf Hamied Department of Chemistry  
+University of Cambridge, UK  
+[2] Regional Institute of Education, Mysuru  
+[3] NIPGR  
+[4] Global Indian International School, Singapore  
+[5] Prof P.Balaram [IISC] to Indian Librarians https://www.youtube.com/watch?v=ndtYh_rp7yw&ab_channel=LISAcademyIndia   
+[6] We thank NIPGR and Dr Gitanjali Yadav for support and sponsoring (virtual) internships  
 
 
