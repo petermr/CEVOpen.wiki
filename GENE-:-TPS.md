@@ -8,10 +8,6 @@
     
    **TOTAL GENES: 11951**
 
-    **UNIPROT IDs: 8420**
-
-    **GENE IDENTIFIER IDs: 5178**
-
 
 **#Creation of eo_Gene dictionary**
 
@@ -29,12 +25,10 @@
 
    [uniprot terpene synthase](https://github.com/sasujadhav1/Files/blob/main/uniprot-terpene%2Bsynthase%2BAND%2Breviewed_yes%20(1).xlsx)
 
-   After removing duplicates (point 1 and 2), I have total **8409** TPS genes.
+   After removing duplicates (point 1 and 2) and entries with "deleted" annotation, I have total **8409** TPS genes.
 
-3. [GENE TPS UniprotKB AC/IDs for 8409 genes](https://drive.google.com/file/d/1pUwJsLAv-0sL46wgS7SjOyFBGi89Uljm/view?usp=sharing)
-
-4. Gene names, synonyms, organism names (and IDs), protein information, Enzyme Commission number and Gene ontology 
-   (molecular information) was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
+4. Gene names, synonyms, organism names (and IDs), protein information, Enzyme Commission number and Gene ontology (molecular information) 
+   was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
  
    ![uniprot](https://github.com/sasujadhav1/GitExample/blob/master/p6%20(3).png)
 
