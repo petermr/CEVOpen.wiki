@@ -2,9 +2,9 @@
 
 1. Vasant and Giulia started Gene dictionary.
 
-2. [eo_Gene in excel](https://drive.google.com/file/d/1UZiEIaEOHJeM_pLGQIeSdfb26HwP-zzZ/view?usp=sharing)
+2. [eo_Gene in excel](https://github.com/sasujadhav1/Files/blob/main/eo_Gene%20in%20excel.xlsx)
 
-3. This eo_Gene dictionary contain 11951 TPS genes from 483 species.
+3. This eo_Gene dictionary contain 11951 TPS genes.
     
    **TOTAL GENES: 11951**
 
@@ -25,18 +25,22 @@
 
    [UNIPROTKB AC/ID retrieval for TPS](https://drive.google.com/file/d/1lK4p5Q4ybCo2WfFigxWOmd9ZLWr8c6mM/view?usp=sharing)
 
-2. I also searched **uniprot** for "terpene synthase AND reviewed:yes" and found new 945 TPS genes. After removing duplicates, I have total 
-   8409 TPS genes.
+2. I also searched **uniprot** for "terpene synthase AND reviewed:yes" and found new 945 TPS genes. 
+
+   [uniprot terpene synthase](https://github.com/sasujadhav1/Files/blob/main/uniprot-terpene%2Bsynthase%2BAND%2Breviewed_yes%20(1).xlsx)
+
+   After removing duplicates (point 1 and 2), I have total **8409** TPS genes.
 
 3. [GENE TPS UniprotKB AC/IDs for 8409 genes](https://drive.google.com/file/d/1pUwJsLAv-0sL46wgS7SjOyFBGi89Uljm/view?usp=sharing)
 
-4. Gene names, synonyms, organism names (and IDs), protein information, Enzyme Commission number, PFAM domain and Gene ontology 
+4. Gene names, synonyms, organism names (and IDs), protein information, Enzyme Commission number and Gene ontology 
    (molecular information) was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
  
    ![uniprot](https://github.com/sasujadhav1/GitExample/blob/master/p6%20(3).png)
 
-5. Gene identifiers are an important component of literature. Gene identifier IDs such as AT5G23960 for Arabidopsis (TPS21) are 
-   being used in literature. 
+   [uniprot 8409](https://github.com/sasujadhav1/Files/blob/main/uniprot%208409.xlsx)
+
+5. Gene identifier IDs such as AT5G23960 for Arabidopsis (TPS21) are being used in literature. 
    (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3268506/table/t02_01/) 
 
 6. So, I mapped Primary and secondary identifiers from Phytomine. 
@@ -46,9 +50,13 @@
 7. Found 7 new plant species from 
    (https://digitalcommons.wustl.edu/cgi/viewcontent.cgi?filename=5&article=9240&context=open_access_pubs&type=additional)
 
-8. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for 539 new TPS genes.
+8. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for **510** new TPS genes.
 
-9. Collected 3003 new TPS genes from 
+   [510 TPS](https://github.com/sasujadhav1/Files/blob/main/510%20TPS.xlsx)
+
+9. Collected **3032** new TPS genes from 
+
+   [3032 TPS](https://github.com/sasujadhav1/Files/blob/main/3032%20TPS.xlsx)
 
     Phytomine https://phytozome.jgi.doe.gov/phytomine/begin.do 
 
@@ -72,7 +80,7 @@
 
     www.morus.swu.edu.cn 
 
-10. Finally, dictionary now contain 11951 TPS genes (8409+539+3003). 
+10. Finally, dictionary now contain 11951 TPS genes (8409+510+3032). 
 
 11. **TPS GENE CLASSIFICATION**
    
