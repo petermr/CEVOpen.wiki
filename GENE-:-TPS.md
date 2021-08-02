@@ -40,7 +40,6 @@
 
 6. So, I mapped Primary and secondary identifiers from Phytomine. 
    (https://phytozome.jgi.doe.gov/phytomine/template.do?name=Proteins%20with%20Two%20PFAM%20Domains&scope=all).
-   I retrieved Gene identifier IDs for 1607 Genes (around 18 species including Arabidopsis).
 
 7. Found 7 new plant species from 
    (https://digitalcommons.wustl.edu/cgi/viewcontent.cgi?filename=5&article=9240&context=open_access_pubs&type=additional)
