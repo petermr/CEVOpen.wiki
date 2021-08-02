@@ -40,7 +40,8 @@ We must reset our values to put the world first and fast - if we do not, then gl
 * completeness and permanency. Openly created science does not get mislaid, or miscopied, or corrupted.
 * speed.  
 
-We will illustrate many of these principles with our projects with extract raw text and synthesize it into semantic knowledge: * openVirus (viral epidemics) https://github.com/petermr/openVirus 
+We will illustrate many of these principles with our projects with extract raw text and synthesize it into semantic knowledge: 
+* openVirus (viral epidemics) https://github.com/petermr/openVirus 
 * CEVOpen (volatile chemicals and plants)  https://github.com/petermr/CEVOpen
 
 Open Science and Open Source share many values. We have built Open Source software to extract and process science from published papers and have worked to make this frictionless. The system `pygetpapers` and `pyami` can search for and automatically download many hundreds of Open Access articles - "in minutes". These are made semantic and annotated with Wikidata/Wikipedia-based "dictionaries"  available in many different languages. The design gives control to the reader, rather than the provider and allows many types of analysis and display. We hope to give a short demo and we are keen to get feedback.
