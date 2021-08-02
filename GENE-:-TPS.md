@@ -164,7 +164,9 @@
    | --- | --- | 
    | terpene synthase | 4308 |
    | terpene synthase plant|3447|
-   | terpene synthase plant volatile|1200|                                                    - 
+   | terpene synthase plant volatile|1200|
+   | terpene synthase plant TPS|650|                                                 - 
    | terpene synthase TPS plant volatile|376|                                        - 
-   | terpene synthase TPS plant volatile compounds |355|
+   | terpene synthase TPS plant volatile compounds |355 (Research articles 312)|
+   
    
