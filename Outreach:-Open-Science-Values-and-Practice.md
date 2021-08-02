@@ -24,6 +24,7 @@ But in the digital century science can belong to everyone, regardless of nationa
 * deliberately transparent 
 * reusable (with acknowledgment)
 * immediate
+* discoverability
 Digital allows much greater sharing of resources - computation, and access to equipment. For hardware and reagents, Open scientists are often able to bring down costs dramatically. 
 
 This presentation will concentrate on creation of, and access to, scientific knowledge. The values are critical:
