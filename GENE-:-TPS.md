@@ -2,7 +2,7 @@
 
 1. Vasant and Giulia started Gene dictionary.
 
-2. [eo_Gene in excel](https://github.com/sasujadhav1/Files/blob/main/eo_Gene%20in%20excel.xlsx)
+2. [eo_Gene excel](https://github.com/sasujadhav1/Files/blob/main/eo_Gene%20excel.xlsx)
 
 3. This eo_Gene dictionary contain 11951 TPS genes.
     
