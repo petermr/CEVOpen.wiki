@@ -154,7 +154,7 @@
 
     b) **Gene names are in tables, figures or supplementary files.**
 
-**
+***
 
 **Creating TPS Goldstandard:**
 
