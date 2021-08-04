@@ -116,7 +116,7 @@
 
 12. **Creating eo_Gene dictionary and minicorpus**:
 
-   I used following 2 approaches:
+     I used following 2 approaches:
 
     A) **I created txt file containing list of all gene names.**
 
@@ -137,7 +137,7 @@
     `getpapers -q "(terpene synthase) AND (characterisation) AND (characterization)" -o corpusTPS -x -p -k 500 -f 
      corporaTPS/log.txt` downloaded around 35 papers
 
-13. Testing eo_Gene dictionary
+13. Testing above eo_Gene dictionaries:
     
     `ami -p "corporaTPS" section`
     
@@ -145,11 +145,11 @@
 
 14. **eo_Gene1**
 
-    ![Gene](https://github.com/sasujadhav1/Files/blob/main/re.png)
+    ![Gene1](https://github.com/sasujadhav1/Files/blob/main/re.png)
 
-    **eo_Gene**
+    **eo_gene**
 
-    ![Gene](https://github.com/sasujadhav1/Files/blob/main/e.png)
+    ![gene](https://github.com/sasujadhav1/Files/blob/main/e.png)
 
 
 15. Difficulties: 
