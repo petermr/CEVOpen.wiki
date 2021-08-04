@@ -57,7 +57,23 @@ University of Cambridge, UK
 [6] We thank NIPGR and Dr Gitanjali Yadav for support and sponsoring (virtual) internships  
 
 # Past talks
-* https://www.slideshare.net/petermurrayrust/open-virus-indian-presentation very short talk about 2020 openVirus
-* https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses slightly longer
-* https://www.slideshare.net/petermurrayrust/xml-for-science-its-huge-potential-but-are-pubiishers-preventing-it 
+* https://www.slideshare.net/petermurrayrust/open-virus-indian-presentation ; very short talk about 2020 openVirus
+* https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses ; slightly longer
+* https://www.slideshare.net/petermurrayrust/xml-for-science-its-huge-potential-but-are-pubiishers-preventing-it ; first few slides
+* https://www.slideshare.net/petermurrayrust/early-career-reseachers-in-science-start-early-be-open-be-brave 
+* https://www.slideshare.net/petermurrayrust/early-career-reseachers-and-open-healthcare
+* https://www.slideshare.net/petermurrayrust/rapid-biomedical-search
+* https://www.slideshare.net/petermurrayrust/disrupting-the-publisheracademic-complex
+* https://www.slideshare.net/petermurrayrust/paradise-lost-and-the-right-to-read-is-the-right-to-mine
+* https://www.slideshare.net/petermurrayrust/young-people-in-an-age-of-knowledge-neocolonialism
+* https://www.slideshare.net/petermurrayrust/contentmining-and-copyright-at-copycamp2017
+* https://www.slideshare.net/petermurrayrust/extraction-of-facts-for-molecular-engineering-and-linking-to-wikidata ; global commons
+* https://www.slideshare.net/petermurrayrust/amanuensis-humans-and-machines-annotating-scholarly-literature : Amanuens.is
+* https://www.slideshare.net/petermurrayrust/open-software-and-knowledge-for-mioss open content MIOSS
+* https://www.slideshare.net/petermurrayrust/the-culture-of-researchdata 
+* https://www.slideshare.net/petermurrayrust/digital-scholarship-56229527 Digital scholarship a blighted landscape
+* https://www.slideshare.net/petermurrayrust/principles-and-practice-of-open-science Bologna
+* https://www.slideshare.net/petermurrayrust/plosslides avoidable waste of scholpub
+
+
 
