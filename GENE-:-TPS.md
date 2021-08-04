@@ -169,4 +169,6 @@
    | terpene synthase TPS plant volatile|376|                                        - 
    | terpene synthase TPS plant volatile compounds |355 (Research articles 312)|
    
+2. Pls find [TPS Goldstandard](https://github.com/sasujadhav1/Files/blob/main/TPS%20goldstandard.csv)
+   
    
