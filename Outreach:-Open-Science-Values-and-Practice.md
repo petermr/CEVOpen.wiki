@@ -74,6 +74,8 @@ University of Cambridge, UK
 * https://www.slideshare.net/petermurrayrust/digital-scholarship-56229527 Digital scholarship a blighted landscape
 * https://www.slideshare.net/petermurrayrust/principles-and-practice-of-open-science Bologna
 * https://www.slideshare.net/petermurrayrust/plosslides avoidable waste of scholpub
+* https://www.slideshare.net/petermurrayrust/embrace-the-open-revolution
+* 
 
 
 
