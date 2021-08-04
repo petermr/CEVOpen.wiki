@@ -56,4 +56,8 @@ University of Cambridge, UK
 [5] Prof P.Balaram [IISC] to Indian Librarians https://www.youtube.com/watch?v=ndtYh_rp7yw&ab_channel=LISAcademyIndia   
 [6] We thank NIPGR and Dr Gitanjali Yadav for support and sponsoring (virtual) internships  
 
+# Past talks
+* https://www.slideshare.net/petermurrayrust/open-virus-indian-presentation very short talk about 2020 openVirus
+* https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses slightly longer
+* https://www.slideshare.net/petermurrayrust/xml-for-science-its-huge-potential-but-are-pubiishers-preventing-it 
 
