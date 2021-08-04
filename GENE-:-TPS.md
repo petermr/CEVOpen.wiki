@@ -114,11 +114,15 @@
     ![gene density monocot](https://github.com/sasujadhav1/Files/blob/main/Picture11.png)
 
 
-12. **Creating eo_Gene dictionary and minicorpus**
+12. **Creating eo_Gene dictionary and minicorpus**:
+
+   I used following 2 approaches:
 
     A) **I created txt file containing list of all gene names.**
 
     B) **I created txt file containing list of all species names and terms such as TPS, TPS1, TPS2 and so on.**
+
+    I used following command to create dictionary 
 
     `amidict -v --dictionary eo_Gene--directory gene --input genee.txt create --informat list --outformats xml` 
 
@@ -130,8 +134,8 @@
 
     `getpapers -q "(terpene synthase)" -o corporaTPS -x -p -k 500 -f corporaTPS/log.txt`   downloaded 500 papers
 
-    `getpapers -q "(terpene synthase) AND (characterisation) AND (characterization)" -o corpusTPS -x -p -k 500 -f corporaTPS/log.txt`    
-     downloaded around 35 papers
+    `getpapers -q "(terpene synthase) AND (characterisation) AND (characterization)" -o corpusTPS -x -p -k 500 -f 
+     corporaTPS/log.txt` downloaded around 35 papers
 
 13. Testing eo_Gene dictionary
     
@@ -165,8 +169,8 @@
    | terpene synthase | 4308 |
    | terpene synthase plant|3447|
    | terpene synthase plant volatile|1200|
-   | terpene synthase plant TPS|650|                                                 - 
-   | terpene synthase TPS plant volatile|376|                                        - 
+   | terpene synthase plant TPS|650|                                                
+   | terpene synthase TPS plant volatile|376|                                        
    | terpene synthase TPS plant volatile compounds |355 (Research articles 312)|
    
 2. Pls find [TPS Goldstandard](https://github.com/sasujadhav1/Files/blob/main/TPS%20goldstandard.csv)
