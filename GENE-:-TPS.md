@@ -171,7 +171,7 @@
    | terpene synthase plant volatile|1200|
    | terpene synthase plant TPS|650|                                                
    | terpene synthase TPS plant volatile|376|                                        
-   | terpene synthase TPS plant volatile compounds |355 (Research articles 312)|
+   | **terpene synthase TPS plant volatile compounds** |355 (**Research articles 312**)|
    
 2. For **312 papers**, I looked PMCID, Plant, Compound and TPS nomenclature availability.
 
