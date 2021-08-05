@@ -77,7 +77,9 @@ University of Cambridge, UK
 * https://www.slideshare.net/petermurrayrust/embrace-the-open-revolution
 * 
 
-# Open Science
+# Open Science (PMR)
+Will bring in Shweata and Ayush at roughly 10 mins and 20 mins.
+
 Themes (expand later)
 * driven "from the heart" - *you* want to do this
  - how does the world, the universe, work?
@@ -109,6 +111,7 @@ Themes (expand later)
   * freeing knowledge
   * challenging imbalances
   * value-based science
+
 
 # benefits of doing it right
   * global connectivity
