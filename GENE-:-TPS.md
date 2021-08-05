@@ -2,17 +2,13 @@
 
 **INTRODUCTION**
 
-1. Vasant and Giulia started Gene dictionary.
+Evolution of plant metabolic pathways synthesizing volatile organic compounds (VOCs) has been beneficial because plant VOCs helps in pollination, plant defense (herbivore attack) and abiotic stress also. Among VOCs, terpenes account for larger proportion. These terpenes are mainly synthesized by methylerythritol phosphate (MEP) and mevalonic acid (MVA) pathways. Terpene synthase **(TPS)** enzymes from these 2 pathways play crucial role in modifying 1 terpene to another. Though TPSs from some organisms have been identified and well characterized, their is huge gap between functional annotation and actual enzymatic activity of particular TPS in plant. Here, we attempt to collect and classify all TPS genes that are available from genomics studies. Additionally, analyzing TPS gene density for monocots and dicots supports biochemical traits of those species.     
 
-2. [eo_Gene with classification in excel](https://github.com/sasujadhav1/Files/blob/main/eo_Gene%20excel.xlsx)
-
-3. This eo_Gene dictionary contain 11951 TPS genes.
-    
-   **TOTAL GENES: 11951**
+So, Giulia, Vasant and Sagar started Gene dictionary.
 
 ***
 
-**How I created eo_Gene dictionary**
+**METHOD**
 
 1. I got **7572** UNIPROTKB AC/ID from following links. 
 
@@ -26,12 +22,11 @@
 
 2. I also searched **uniprot** for "terpene synthase AND reviewed:yes" and found new **945** TPS genes. 
 
-   [uniprot terpene synthase](https://github.com/sasujadhav1/Files/blob/main/uniprot-terpene%2Bsynthase%2BAND%2Breviewed_yes%20(1).xlsx)
+   [uniprot terpene synthase](https://github.com/sasujadhav1/Files/blob/main/uniprotterpene%2Bsynthase%2BAND%2Breviewed_yes%20(1).xlsx)
 
-   After removing duplicates (point 1 and 2) and entries with "deleted" annotation, I have total **8409** TPS genes.
+3. After removing duplicates (point 1 and 2) and entries with "deleted" annotation, I have total **8409** TPS genes.
 
-4. Gene names, synonyms, organism names (and IDs), protein information, Enzyme Commission number and Gene ontology (molecular information) 
-   was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
+4. Gene names, synonyms, organism names (and IDs), protein information, Enzyme Commission number and Gene ontology (molecular information) was retrieved from Uniprot (https://www.uniprot.org/uploadlists/).
  
    ![uniprot](https://github.com/sasujadhav1/GitExample/blob/master/p6%20(3).png)
 
@@ -45,12 +40,11 @@
 
 7. Found 7 new plant species from 
    (https://digitalcommons.wustl.edu/cgi/viewcontent.cgi?filename=5&article=9240&context=open_access_pubs&type=additional)
-
-8. From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for **510** new TPS genes.
+   From these 7 species and PFAM domain information, I retrieved Gene Identifier IDs for **510** new TPS genes.
 
    [510 TPS](https://github.com/sasujadhav1/Files/blob/main/510%20TPS.xlsx)
 
-9. Collected **3032** new TPS genes from 
+8. Next, I collected **3032** new TPS genes from 
 
    [3032 TPS](https://github.com/sasujadhav1/Files/blob/main/3032%20TPS.xlsx)
 
@@ -76,38 +70,34 @@
 
     www.morus.swu.edu.cn 
 
-10. Finally, dictionary now contain 11951 TPS genes (8409+510+3032). 
+9.  Finally, dictionary now contain **11951 TPS genes** (8409+510+3032). 
 
-
-***
-***
-
-11. **TPS GENE CLASSIFICATION**
-   
-   **Monoterpene sythase:   1062**
-
-   **Sesquiterpene sythase: 2273**
-
-   **Diterpene sythase:	   681**
-
-   **Prenyl transferase:   179**
-   
-   **Triterpenoid synthase: 94**
-
-   **Uncharacterized:	3237**
-
-   **Total above:	7526**
-
-   **Total TPS Genes:	11951**
-
-   **Terpen synthase domain containing protein, Unannotated genome, Species specific terpen:	4425**
-
-   ![TPS Classification](https://github.com/sasujadhav1/Files/blob/main/Picture1.png)
+    [eo_Gene with classification in excel](https://github.com/sasujadhav1/Files/blob/main/eo_Gene%20excel.xlsx)
 
 ***
 ***
 
-12. TPS Gene distribution in different species
+**RESULTS**
+
+1. **TPS GENE CLASSIFICATION**
+
+| Type of TPS | Number of TPS Genes |
+| --- | ---|
+| **Monoterpene sythase**|**1062** |
+| **Sesquiterpene sythase**|**2273** |
+| **Diterpene sythase**|**681** |
+| **Prenyl transferase**|**179** |
+| **Triterpenoid sythase**|**94** |
+| **Uncharacterized**|**3237** |
+| **Unannotated genome,Terpen synthase domain containing protein**|**4425** |
+| **Total TPS Genes**|**11,951** |
+
+![TPS Classification](https://github.com/sasujadhav1/Files/blob/main/Picture1.png)
+
+***
+***
+
+2. **TPS Gene distribution in different species**
 
     ![all taxons](https://github.com/sasujadhav1/Files/blob/main/Untitled.png)
 
@@ -123,8 +113,7 @@
 
 ***
 
-
-12. **Creating eo_Gene dictionary and minicorpus**:
+3. **Creating eo_Gene dictionary and minicorpus**:
 
      I used following 2 approaches:
 
@@ -147,13 +136,13 @@
     `getpapers -q "(terpene synthase) AND (characterisation) AND (characterization)" -o corpusTPS -x -p -k 500 -f 
      corporaTPS/log.txt` downloaded around 35 papers
 
-13. Testing above eo_Gene dictionaries:
+4. Testing above eo_Gene dictionaries:
     
     `ami -p "corporaTPS" section`
     
     `ami -p "corporaTPS" search --dictionary eo_Gene.xml`
 
-14. **eo_Gene1**
+5. **eo_Gene1**
 
     ![Gene1](https://github.com/sasujadhav1/Files/blob/main/re.png)
 
@@ -162,7 +151,7 @@
     ![gene](https://github.com/sasujadhav1/Files/blob/main/e.png)
 
 
-15. Difficulties: 
+6. Difficulties: 
 
     a) **Some papers mention TPS in Vitis vinifera as VvTPS and VviTPS. Some use TPS1 or TPS01.**
 
@@ -186,12 +175,12 @@
    | terpene synthase TPS plant volatile|376|                                        
    | **terpene synthase TPS plant volatile compounds** |355 (**Research articles 312**)|
 
-2. I continued TPS goldstandard on **Date 3/8/2021, 4/8/2021 and 5/8/2021**
+2. I continued TPS corpus on **Date 3/8/2021, 4/8/2021 and 5/8/2021**
 
    For **312 papers**, I looked PMCID, Plant, Compound and TPS nomenclature availability.
    
 3. **Date 5/8/2021**
    
-   Pls find [TPS Goldstandard 312 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20Goldstandard%20all.csv)
+   Pls find [TPS corpus 312 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20Goldstandard%20all.csv)
    
    
