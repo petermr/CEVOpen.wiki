@@ -78,7 +78,9 @@ University of Cambridge, UK
 * 
 
 # Open Science (PMR)
-Will bring in Shweata and Ayush at roughly 10 mins and 20 mins.
+Will bring in Shweata 15 and Ayush 17 OR 5 mins PMR?? .
+Shweata material could use more graphics, some from CEVOpen
+
 
 Themes (expand later)
 * driven "from the heart" - *you* want to do this
@@ -90,6 +92,12 @@ Themes (expand later)
 * it can help others and the world
 * it rests on moral/ethical values - we "have to do this"
 
+
+# Shweata presentation
+  background:
+  * what is open science
+  * what is CEVOpen
+  
 ## types of activity
  * observation and data collection
     - naturalists
