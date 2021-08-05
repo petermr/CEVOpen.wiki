@@ -85,9 +85,20 @@ University of Cambridge, UK
 * 14-20 PMR details of CEVOpen - include data availability - Sagar's scoping
 * 20-22 Ayush 
 * 22-28 informatics infrastructure for Open Science - include Chaitanya and ethics
-* 28-30 Resources, thanks, ways forward - invite collaboration
+* 28-30 Resources, thanks, ways forward - invite collaboration/volunteers
 
 Shweata material could use more graphics, some from CEVOpen
+
+Volunteers OPEN:
+* TASKS
+* commitment
+* length
+* incremental and modular (independence)
+* extension modules - no dependency
+* bite-sized tasks - 5-500 second tasks - gamified - crowdsourcing
+* domain-rules
+* specialist knowledge
+* hackathon - site/s, goals, documentation, technology.
 
 
 Themes (expand later)
