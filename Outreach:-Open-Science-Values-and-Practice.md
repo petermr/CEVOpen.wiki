@@ -81,16 +81,17 @@ University of Cambridge, UK
 
 ## timetable
 * 0 PMR values and practice
-* 12-14 Shweata Open Science and CEVOpen overview
-* 14-20 PMR details of CEVOpen - include data availability
-* 20-22 Ayush
-* 22-28 informatics infrastructure for Open Science 
-* 28-30 Resources, thanks, ways forward
+* 12-14 Shweata Open Science and CEVOpen overview 
+* 14-20 PMR details of CEVOpen - include data availability - Sagar's scoping
+* 20-22 Ayush 
+* 22-28 informatics infrastructure for Open Science - include Chaitanya and ethics
+* 28-30 Resources, thanks, ways forward - invite collaboration
 
 Shweata material could use more graphics, some from CEVOpen
 
 
 Themes (expand later)
+## why do young people do STEM ?
 * driven "from the heart" - *you* want to do this
  - how does the world, the universe, work?
  - it's new - to boldly go
@@ -98,6 +99,7 @@ Themes (expand later)
  - it expands my potential
 * it's part of something larger
 * it can help others and the world
+* It's a great career
 * it rests on moral/ethical values - we "have to do this"
 
 
@@ -106,7 +108,7 @@ Themes (expand later)
   * what is open science
   * what is CEVOpen
   
-## types of activity
+## types of Open science activity
  * observation and data collection
     - naturalists
     - health surveys
@@ -116,11 +118,14 @@ Themes (expand later)
     - raspberry PI
  
  * re-use of existing data
-    - Galaxy Zoo
+    - Galaxy Zoo - annotated a million galaxies
     - bioscience data, Human genome project; Ensemble browser
     - climate data analysis and visualisation
     - *CEVOpen (our example today)*
+ * theory
  * teaching and learning
+    - openscience lab experiments
+    - undergraduate projects
 
 # equity and justice
   * valuing young people
