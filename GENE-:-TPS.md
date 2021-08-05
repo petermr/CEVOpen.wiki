@@ -159,8 +159,9 @@
     b) **Gene names are in tables, figures or supplementary files.**
 
 ***
+***
 
-**Creating TPS Goldstandard:**
+**Creating TPS Corpus:**
 
 1. I queried https://europepmc.org/ for following searches and got results as:
   
@@ -175,6 +176,6 @@
    
 2. For **312 papers**, I looked PMCID, Plant, Compound and TPS nomenclature availability.
 
-   Pls find [TPS Goldstandard 312 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20Goldstandard%20all.csv)
+   Pls find [TPS Corpus 312 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20Goldstandard%20all.csv)
    
    
