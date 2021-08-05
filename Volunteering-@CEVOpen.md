@@ -1,0 +1,4 @@
+- commitment
+- Duration of stay
+- incremental and modular
+- bite-sized tasks
