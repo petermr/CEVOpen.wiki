@@ -152,5 +152,15 @@ Themes (expand later)
 
  
 
+## Shweata's presentation
+### What we CEVOpen do?
+### My message
+### What 
+### My learnings
+- You don’t have to be perfect! Everything’s work-in-progress!
+- Anybody with any level of background can contribute. You don't need a qualification
+- Learning skills from each other isn’t a bad thing!
+- Doesn’t hurt to experiment since you document everything, and can revisit them anytime!
+- Sharing your work is a lot easier because your identity is always attached to your work when you document - GitHub
 
 
