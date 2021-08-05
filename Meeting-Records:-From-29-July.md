@@ -26,3 +26,14 @@ Key Points:
 * Goldstandard for terpene synthase/TPS query
 
 ***
+
+Date: 5th August 2021
+
+Participants: PMR, Shweata, Ayush, Sagar
+
+Meeting record:
+* Shweata: Checking data availability for TPS corpus papers. 
+* Sagar: Improve “TPS Corpus” with supplimentatry, PMC hyperlinks, Checking location of keywords in free txt, fig, table. Setup rules for 
+  scooping 
+* INYAS presentation:
+  Ayush will prepare presentation.
