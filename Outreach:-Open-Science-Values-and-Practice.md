@@ -60,7 +60,7 @@ University of Cambridge, UK
 * https://www.slideshare.net/petermurrayrust/open-virus-indian-presentation ; very short talk about 2020 openVirus
 * https://www.slideshare.net/petermurrayrust/openvirus-tools-for-discovering-literature-on-viruses ; slightly longer
 * https://www.slideshare.net/petermurrayrust/xml-for-science-its-huge-potential-but-are-pubiishers-preventing-it ; first few slides
-* https://www.slideshare.net/petermurrayrust/early-career-reseachers-in-science-start-early-be-open-be-brave 
+* https://www.slideshare.net/petermurrayrust/early-career-reseachers-in-science-start-early-be-open-be-brave +++
 * https://www.slideshare.net/petermurrayrust/early-career-reseachers-and-open-healthcare
 * https://www.slideshare.net/petermurrayrust/rapid-biomedical-search
 * https://www.slideshare.net/petermurrayrust/disrupting-the-publisheracademic-complex
