@@ -1,5 +1,7 @@
 **GENE DICTIONARY:**
 
+**INTRODUCTION**
+
 1. Vasant and Giulia started Gene dictionary.
 
 2. [eo_Gene with classification in excel](https://github.com/sasujadhav1/Files/blob/main/eo_Gene%20excel.xlsx)
@@ -10,7 +12,7 @@
 
 ***
 
-**#Creation of eo_Gene dictionary**
+**How I created eo_Gene dictionary**
 
 1. I got **7572** UNIPROTKB AC/ID from following links. 
 
@@ -76,6 +78,10 @@
 
 10. Finally, dictionary now contain 11951 TPS genes (8409+510+3032). 
 
+
+***
+***
+
 11. **TPS GENE CLASSIFICATION**
    
    **Monoterpene sythase:   1062**
@@ -98,6 +104,8 @@
 
    ![TPS Classification](https://github.com/sasujadhav1/Files/blob/main/Picture1.png)
 
+***
+***
 
 12. TPS Gene distribution in different species
 
@@ -112,6 +120,8 @@
     ![Gymnosperms and others](https://github.com/sasujadhav1/Files/blob/main/gymno.png)
 
     ![gene density monocot](https://github.com/sasujadhav1/Files/blob/main/Picture11.png)
+
+***
 
 
 12. **Creating eo_Gene dictionary and minicorpus**:
@@ -161,9 +171,11 @@
 ***
 ***
 
-**Creating TPS Corpus:**
+**Creating TPS corpus:**
 
-1. I queried https://europepmc.org/ for following searches and got results as:
+1. **Date 2/8/2021**
+   
+   I queried https://europepmc.org/ for following searches and got results as:
   
    | Query |Number of hits |
    | --- | --- | 
@@ -173,9 +185,13 @@
    | terpene synthase plant TPS|650|                                                
    | terpene synthase TPS plant volatile|376|                                        
    | **terpene synthase TPS plant volatile compounds** |355 (**Research articles 312**)|
-   
-2. For **312 papers**, I looked PMCID, Plant, Compound and TPS nomenclature availability.
 
-   Pls find [TPS Corpus 312 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20Goldstandard%20all.csv)
+2. I continued TPS goldstandard on **Date 3/8/2021, 4/8/2021 and 5/8/2021**
+
+   For **312 papers**, I looked PMCID, Plant, Compound and TPS nomenclature availability.
+   
+3. **Date 5/8/2021**
+   
+   Pls find [TPS Goldstandard 312 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20Goldstandard%20all.csv)
    
    
