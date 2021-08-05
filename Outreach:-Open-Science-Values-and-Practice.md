@@ -65,7 +65,7 @@ University of Cambridge, UK
 * https://www.slideshare.net/petermurrayrust/rapid-biomedical-search
 * https://www.slideshare.net/petermurrayrust/disrupting-the-publisheracademic-complex
 * https://www.slideshare.net/petermurrayrust/paradise-lost-and-the-right-to-read-is-the-right-to-mine
-* https://www.slideshare.net/petermurrayrust/young-people-in-an-age-of-knowledge-neocolonialism
+* https://www.slideshare.net/petermurrayrust/young-people-in-an-age-of-knowledge-neocolonialism ++
 * https://www.slideshare.net/petermurrayrust/contentmining-and-copyright-at-copycamp2017
 * https://www.slideshare.net/petermurrayrust/extraction-of-facts-for-molecular-engineering-and-linking-to-wikidata ; global commons
 * https://www.slideshare.net/petermurrayrust/amanuensis-humans-and-machines-annotating-scholarly-literature : Amanuens.is
