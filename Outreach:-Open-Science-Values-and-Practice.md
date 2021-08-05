@@ -77,5 +77,45 @@ University of Cambridge, UK
 * https://www.slideshare.net/petermurrayrust/embrace-the-open-revolution
 * 
 
+# Open Science
+Themes (expand later)
+* driven "from the heart" - *you* want to do this
+ - how does the world, the universe, work?
+ - it's new - to boldly go
+ - it makes (scientific) sense 
+ - it expands my potential
+* it's part of something larger
+* it can help others and the world
+* it rests on moral/ethical values - we "have to do this"
+
+## types of activity
+ * observation and data collection
+    - naturalists
+    - health surveys
+ * open hardware and materials
+    - microscopes
+    - enzymes and reagents
+    - raspberry PI
+ 
+ * re-use of existing data
+    - Galaxy Zoo
+    - bioscience data, Human genome project; Ensemble browser
+    - climate data analysis and visualisation
+    - *CEVOpen (our example today)*
+ * teaching and learning
+
+# equity and justice
+  * valuing young people
+  * freeing knowledge
+  * challenging imbalances
+  * value-based science
+
+# benefits of doing it right
+  * global connectivity
+  * near zero-cost 
+  * community-based exploration
+
+ 
+
 
 
