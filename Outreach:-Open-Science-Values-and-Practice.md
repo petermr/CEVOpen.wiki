@@ -78,7 +78,15 @@ University of Cambridge, UK
 * 
 
 # Open Science (PMR)
-Will bring in Shweata 15 and Ayush 17 OR 5 mins PMR?? .
+
+## timetable
+* 0 PMR values and practice
+* 12-14 Shweata Open Science and CEVOpen overview
+* 14-20 PMR details of CEVOpen - include data availability
+* 20-22 Ayush
+* 22-28 informatics infrastructure for Open Science 
+* 28-30 Resources, thanks, ways forward
+
 Shweata material could use more graphics, some from CEVOpen
 
 
