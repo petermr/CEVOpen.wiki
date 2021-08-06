@@ -1,4 +1,4 @@
-**Creating TPS Goldstandard:**
+**Creating TPS Corpus:**
 
 1. **Date 2/8/2021**
    
@@ -13,13 +13,13 @@
    | terpene synthase TPS plant volatile|376|                                        
    | **terpene synthase TPS plant volatile compounds** |355 (**Research articles 312**)|
 
-2. I continued TPS goldstandard on **Date 3/8/2021, 4/8/2021 and 5/8/2021**
+2. I continued TPS corpus on **Date 3/8/2021, 4/8/2021 and 5/8/2021**
 
    For **312 papers**, I looked PMCID, Plant, Compound and TPS nomenclature availability.
    
 3. **Date 5/8/2021**
    
-   Pls find [TPS Goldstandard 312 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20Goldstandard%20all.csv)
+   Pls find [TPS corpus 312 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20Goldstandard%20all.csv)
 
 
    
