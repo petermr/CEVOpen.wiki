@@ -1,4 +1,4 @@
-**Creating TPS Corpus:**
+**Scooping through TPS Corpus:**
 
 1. **Date 2/8/2021**
    
