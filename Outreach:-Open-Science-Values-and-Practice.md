@@ -108,10 +108,13 @@ restricting this presentation to ONE example-type - informatics (mention broader
 - snapshot of TPSchem table with annotation
 - community - past pictures
 - intro informatics - automation, big data, machine learning
-* 20-22 Ayush 
-- software development
-- example
-* 22-28 informatics infrastructure for Open Science - include Chaitanya and ethics
+* 20-23 Ayush 
+- why do we do science
+- how do we do good science - documenting , issues
+- who can do science
+- what is pygetpapers and docanalysis
+* 23-28 informatics infrastructure for Open Science - include Chaitanya and ethics
+- Chaitanya - bio + picture -> classification/ML - picture of your results - acknowledgemnts
 - speed, immediacy, open
 - preprints
 - challenges 
