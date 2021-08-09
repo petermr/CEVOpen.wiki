@@ -21,5 +21,10 @@
    
    Pls find [TPS corpus 312 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20Goldstandard%20all.csv)
 
+4. **Date 6/8/2021 I continued improving TPS corpus.
+
+5. **Date 9/8/2021
+  
+   Pls find [improved TPS corpus 91 papers](https://github.com/sasujadhav1/Files/blob/main/tps%20compounds.csv)
 
    
