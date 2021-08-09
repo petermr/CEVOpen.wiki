@@ -37,3 +37,15 @@ Meeting record:
   scooping 
 * INYAS presentation:
   Ayush will prepare presentation.
+
+***
+
+Date: 9th August 2021
+
+Participants: PMR, GY, Shweata, Ayush, Sagar, Chaitanya
+
+Meeting record:
+* Sagar: Downloading all supplementary, documenting with readme. file, 2 pictures for INYAS presentation 
+* Shweata: will prepare presentation
+* Chaitanya: Manually label 1000 sentences for oil1000, Picture for INYAS presentation.
+* Ayush: will prepare presentation
