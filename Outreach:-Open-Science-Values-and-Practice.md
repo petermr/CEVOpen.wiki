@@ -78,16 +78,50 @@ University of Cambridge, UK
 * 
 
 # Open Science (PMR)
+(Indian examples)
+graphic novel, annotation , magnification
+anybody can do this
+low-zero cost
+restricting this presentation to ONE example-type - informatics (mention broader picture)
 
 ## timetable
 * 0 PMR values and practice
-* 12-14 Shweata Open Science and CEVOpen overview 
-* 14-20 PMR details of CEVOpen - include data availability - Sagar's scoping
+- global challenges - health , climate change (IPCC, report).
+- young scientists
+- open - science and knowledge
+- knowledge problems (Global North) neocolonialism
+- Gita/Jenny picture
+- citizen science - examples (Galaxy Zoo, Open Malaria, SBDD-India)
+- intro to CEVOpen - plant, chemistry based science
+* 12-15 Shweata Open Science and CEVOpen overview
+- literature downloading
+- dictionaries - show dictionary, content and scope
+- extracted data
+- community
+- personal journey
+- introduction to CEVOpen - pictorial table of contents - Kanishka's map of invasives
+* 15-20 PMR details of CEVOpen - include data availability - Sagar's scoping
+- motivation (genetic / protein engineering) -> new products, crop engineering (picture) - TIG2RESS(picture)
+- need images from past CEVOpen material (e.g. Ambreen)
+- Sagar's TPS phytochemistry: plant(picture) -> enzyme(picture) + (reactant) -> chemical(picture) 
+- scraping literature - 
+- snapshot of TPSchem table with annotation
+- community - past pictures
+- intro informatics - automation, big data, machine learning
 * 20-22 Ayush 
+- software development
+- example
 * 22-28 informatics infrastructure for Open Science - include Chaitanya and ethics
+- speed, immediacy, open
+- preprints
+- challenges 
+- makespace - hackathons . 
+- getting started (specific <-> general). Funding, community management, outreach ... (Safecast) Fake-news, etc x data journalism
 * 28-30 Resources, thanks, ways forward - invite collaboration/volunteers
 
 Shweata material could use more graphics, some from CEVOpen
+
+================
 
 Volunteers OPEN:
 * TASKS
