@@ -21,10 +21,16 @@
    
    Pls find [TPS corpus 312 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20Goldstandard%20all.csv)
 
-4. **Date 6/8/2021 I continued improving TPS corpus.
+4. **Date 6/8/2021 I continued improving scooping through TPS corpus.
 
 5. **Date 9/8/2021
   
    Pls find [improved TPS corpus 91 papers](https://github.com/sasujadhav1/Files/blob/main/tps%20compounds.csv)
+
+6. **Date 10/8/2021 and 11/8/2021
+
+   continued improving scooping through TPS corpus and INYAS presentation slides.
+
+   From 312 papers, only 188 papers mention TPS and volatile compounds.
 
    
