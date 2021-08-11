@@ -11,7 +11,7 @@
    | terpene synthase plant volatile|1200|
    | terpene synthase plant TPS|650|                                                
    | terpene synthase TPS plant volatile|376|                                        
-   | **terpene synthase TPS plant volatile compounds** |355 (**Research articles 312**)|
+   | **terpene synthase TPS plant volatile compounds** |355 (**Research articles 312**) only **188** mention both TPS & compounds|
 
 2. I continued TPS corpus on **Date 3/8/2021, 4/8/2021 and 5/8/2021**
 
