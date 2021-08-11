@@ -31,6 +31,6 @@
 
    continued improving scooping through TPS corpus and INYAS presentation slides.
 
-   From 312 papers, only 188 papers mention TPS and volatile compounds.
+   Out of 312 papers, **only 188** papers mention both TPS and volatile compounds.
 
    
