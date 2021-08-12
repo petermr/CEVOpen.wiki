@@ -49,3 +49,13 @@ Meeting record:
 * Shweata: will prepare presentation
 * Chaitanya: Manually label 1000 sentences for oil1000, Picture for INYAS presentation.
 * Ayush: will prepare presentation
+
+***
+
+Date: 12th August 2021
+
+Participants: PMR, GY, Shweata, Ayush, Sagar, Chaitanya
+
+Meeting record:
+* Shweata and Ayush will record their own INYAS presentations.
+
