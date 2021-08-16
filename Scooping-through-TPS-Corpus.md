@@ -25,7 +25,7 @@
 
 5. **Date 9/8/2021
   
-   Pls find [improved TPS corpus 91 papers](https://github.com/sasujadhav1/Files/blob/main/tps%20compounds.csv)
+   Pls find [improved TPS corpus 91 papers](https://github.com/sasujadhav1/Files/blob/main/tps%20volatile%20compounds.csv)
 
 6. **Date 10/8/2021 and 11/8/2021
 
