@@ -50,3 +50,19 @@
   Solanum 
 
   Vitis vinifera
+
+8. INYAS Interns:
+
+   TPS genes in species.
+
+   Develop corpus "terpene synthase oryza"
+
+   Extract terms from papers.
+
+   Create dictionary and test.
+
+   Classify those TPS for each subspecies
+
+   Check if AtTPS1 is related to OsTPS1 or something similar in oryza corpus.
+ 
+   
