@@ -59,3 +59,15 @@ Participants: PMR, GY, Shweata, Ayush, Sagar, Chaitanya
 Meeting record:
 * Shweata and Ayush will record their own INYAS presentations.
 
+***
+
+Date: 16th August 2021
+
+Participants: PMR, GY, Shweata, Ayush, Sagar
+
+Meeting record:
+* Fitting INYAS interns.
+* Need to discuss (Sagar and Shweata) TPS project for 5 interns
+* Docanalysis
+* Freezing pyami
+* Review docanalysis and pyami in next meeting.
