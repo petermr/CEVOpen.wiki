@@ -35,11 +35,18 @@
 
 7. **Date 16/8/2021**
 
-  Arabidopsis
+  Arabidopsis 
+
   Camellia sinensis
+
   Cinnamomum
+
   Citrus 
+
   Lavandula
+
   Nicotianna
+
   Solanum 
+
   Vitis vinifera
