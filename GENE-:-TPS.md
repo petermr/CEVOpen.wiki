@@ -2,9 +2,9 @@
 
 **INTRODUCTION**
 
-Evolution of plant metabolic pathways synthesizing volatile organic compounds (VOCs) has been beneficial because plant VOCs helps in pollination, plant defense (herbivore attack) and abiotic stress also. Among VOCs, terpenes account for larger proportion. These terpenes are mainly synthesized by methylerythritol phosphate (MEP) and mevalonic acid (MVA) pathways. Terpene synthase **(TPS)** enzymes from these 2 pathways play crucial role in modifying 1 terpene to another. Though TPSs from some organisms have been identified and well characterized, their is huge gap between functional annotation and actual enzymatic activity of particular TPS in plant. Here, we attempt to collect and classify all TPS genes that are available from genomics studies. Additionally, analyzing TPS gene density for monocots and dicots supports biochemical traits of those species.     
+The evolution of plant metabolic pathways synthesizing volatile organic compounds has been beneficial because plant volatile organic compounds (VOCs) help in pollination, plant defense (herbivore attack) and abiotic stress also. Among VOCs, terpenes account for a larger proportion. These terpenes are mainly synthesized by methylerythritol phosphate (MEP) and mevalonic acid (MVA) pathways. Terpene synthase **(TPS)** enzymes from these 2 pathways play a crucial role in modifying one terpene to another. Though TPSs from some organisms have been identified and well characterized, there is a huge gap between functional annotation and actual enzymatic activity of particular TPS in plants. Here, we attempt to collect and classify all TPS genes that are available from genomics studies. Additionally, analyzing TPS gene density for monocots and dicots supports the biochemical traits of those species.     
 
-So, Giulia, Vasant and Sagar started Gene dictionary.
+Giulia, Vasant and Sagar started Gene dictionary.
 
 ***
 
@@ -72,7 +72,7 @@ So, Giulia, Vasant and Sagar started Gene dictionary.
 
 9.  Finally, dictionary now contain **11951 TPS genes** (8409+510+3032). 
 
-    [eo_Gene with classification in excel](https://github.com/sasujadhav1/Files/blob/main/eo_Gene%20excel.xlsx)
+    [eo_Gene with classification in excel](https://github.com/sasujadhav1/Files/blob/main/eo_Gene%20excele.xlsx)
 
 ***
 ***
