@@ -1,4 +1,4 @@
-**Scooping through TPS Corpus:**
+**Scoping through TPS Corpus:**
 
 1. **Date 2/8/2021**
    
@@ -53,7 +53,21 @@
 
 8. INYAS Interns:
 
-   TPS genes in species.
+   TPS genes for different species.
+
+   [Camellia](https://github.com/sasujadhav1/Files/blob/main/Camellia%20TPS.xlsx)
+
+   [Oryza](https://github.com/sasujadhav1/Files/blob/main/OryzaTPS.xlsx)
+
+   [Malus](https://github.com/sasujadhav1/Files/blob/main/Malus%20TPS.xlsx)
+
+   [Citrus](https://github.com/sasujadhav1/Files/blob/main/Citrus%20TPS.xlsx)
+
+   [Mentha](https://github.com/sasujadhav1/Files/blob/main/mentha%20TPS.xlsx)
+
+   [Vitis](https://github.com/sasujadhav1/Files/blob/main/Vitis%20TPS.xlsx)
+
+   [Zea](https://github.com/sasujadhav1/Files/blob/main/ZEA%20TPS.xlsx)
 
    Develop corpus "terpene synthase oryza"
 
