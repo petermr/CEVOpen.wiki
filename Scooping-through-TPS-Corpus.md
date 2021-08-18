@@ -61,6 +61,8 @@
 
    Create dictionary and test.
 
+   Prenyltransferases from medicinal plants
+
    Classify those TPS for each subspecies
 
    Check if AtTPS1 is related to OsTPS1 or something similar in oryza corpus.
