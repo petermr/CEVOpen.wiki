@@ -17,7 +17,7 @@ We take Maize (`Zea mays`, `Zm`) as a typical project. Each intern will substitu
 
 * manually assess *rapidly* (hours) whether the literature on `Zm` + TPS is large enough to be useful. If not, select another plant. This may need communal discussion.
 
-* each intern builds separate dictionaries for:
+* each intern builds separate mini-dictionaries for:
 
     - Zm genes or enzymes keyed on enzyme name. Start with Sagar's dictionary. We want to find what is *mentioned in the literature*.
 
@@ -28,13 +28,23 @@ We take Maize (`Zea mays`, `Zm`) as a typical project. Each intern will substitu
 * increase size or precision of dictionaries by snowballing (particularly important for *abbreviations* - if they are common).
 
 * refine minicorpus to contain high precision content on Zm enzymes. 
-At this stage the minicorpus will be a collection of papers which are primarily about terpene synthases and their products in Zm 
+At this stage the minicorpus will be a collection of papers which are primarily about terpene synthases and their products in Zm.
 
 * communally compare dictionaries and corpus (mainly by term frequency) to decide:
     - which TPS are most important in each plant
     - which terpenes are most important in each plant 
 
-# initial scope
+# project architecture
+
+* each intern has their own wiki (e.g. `Zea_mays`)
+* they record everything daily on the wiki. For large data they create a subdirectory (see TIGR2ESS projects https://github.com/petermr/tigr2ess/tree/master/crops )
+* a daily standup report with links to wiki
+* create an initial minicorpus (Zm100), main purpose to snowball terms, abbreviations, etc.
+* create skeleton dictionaries by searching Zm100. The goal is to find out what genes or compounds are most frequently reported, what syntaxes are used
+    - TPSgene => Zm100gene. Initially a list of enzyme names. Gradually add synonyms, new enzymes and abbreviations. 
+NOTE: The genes may or may not have the form `ZmTPS` or `ZmHMGR` , etc. Abbreviations may be standard or highly variable. This will be messy, but valuable.
+    - eo_compounds => Zm100terp . A list of compounds created by terpene synthases. There will be many synonyms and possibly some abbreviation.
+ 
 
 
-
+e
