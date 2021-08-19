@@ -42,8 +42,6 @@
 
 * Create dictionary and test.
 
-* Prenyltransferases from medicinal plants.
-
 * Classify TPS.
 
 ****
