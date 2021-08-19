@@ -19,10 +19,20 @@ We take Maize (`Zea mays`, `Zm`) as a typical project. Each intern will substitu
 
 * each intern builds separate dictionaries for:
 
-- Zm genes or enzymes keyed on enzyme name. Start with Sagar's dictionary. We want to find what is *mentioned in the literature*.
+    - Zm genes or enzymes keyed on enzyme name. Start with Sagar's dictionary. We want to find what is *mentioned in the literature*.
 
-- Zm enzyme products (mainly terpenes)
+    - Zm enzyme products (mainly terpenes)
 
+* search EPMC using mini-dictionaries to assess scope/feasibility
+
+* increase size or precision of dictionaries by snowballing (particularly important for *abbreviations* - if they are common).
+
+* refine minicorpus to contain high precision content on Zm enzymes. 
+At this stage the minicorpus will be a collection of papers which are primarily about terpene synthases and their products in Zm 
+
+* communally compare dictionaries and corpus (mainly by term frequency) to decide:
+    - which TPS are most important in each plant
+    - which terpenes are most important in each plant 
 
 # initial scope
 
