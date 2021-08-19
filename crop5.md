@@ -45,6 +45,4 @@ At this stage the minicorpus will be a collection of papers which are primarily 
 NOTE: The genes may or may not have the form `ZmTPS` or `ZmHMGR` , etc. Abbreviations may be standard or highly variable. This will be messy, but valuable.
     - eo_compounds => Zm100terp . A list of compounds created by terpene synthases. There will be many synonyms and possibly some abbreviation.
  
-
-
-e
+* Each intern ha a major project that they are responsible for, and a minor project that they help with.
