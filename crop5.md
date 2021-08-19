@@ -18,7 +18,9 @@ We take Maize (`Zea mays`, `Zm`) as a typical project. Each intern will substitu
 * manually assess *rapidly* (hours) whether the literature on `Zm` + TPS is large enough to be useful. If not, select another plant. This may need communal discussion.
 
 * each intern builds separate dictionaries for:
+
 - Zm genes or enzymes keyed on enzyme name. Start with Sagar's dictionary. We want to find what is *mentioned in the literature*.
+
 - Zm enzyme products (mainly terpenes)
 
 
