@@ -85,7 +85,11 @@
   
    Pls find [TPS volatile corpus 121 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20volatile%20121%20papers.csv)
 
-6. I created testtps dictionary
+6. **Date 19/8/2021
+   Created a template for the 5 KARYA projects https://github.com/petermr/CEVOpen/wiki/crop5    
+
+7. **Date 23/8/2021
+   I created testtps dictionary
 
    [testtps](https://github.com/sasujadhav1/Files/blob/main/testtps.xml)
 
