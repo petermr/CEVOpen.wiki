@@ -71,3 +71,15 @@ Meeting record:
 * Docanalysis
 * Freezing pyami
 * Review docanalysis and pyami in next meeting.
+
+***
+
+Date: 23rd August 2021
+
+Participants: PMR, Shweata, Ayush, Sagar, Chaitanya
+
+Meeting record:
+* Discussed the components for demo on Wed.
+  Proof of Concept (demo based on say 5-10 papers - emphasize scalability)
+
+
