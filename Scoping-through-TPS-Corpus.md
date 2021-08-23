@@ -84,3 +84,7 @@
 5. **Date 18/8/2021
   
    Pls find [TPS volatile corpus 121 papers](https://github.com/sasujadhav1/Files/blob/main/TPS%20volatile%20121%20papers.csv)
+
+6. [testtps](https://github.com/sasujadhav1/Files/blob/main/testtps.xml)
+
+   [full data table testtps](https://github.com/sasujadhav1/Files/blob/main/fulldata%20table.png)
