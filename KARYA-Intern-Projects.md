@@ -36,13 +36,23 @@
 
  ****
 
-* Develop corpus "terpene synthase oryza"
+* Search papers/corpus "Zea mays terpene synthase" with https://europepmc.org/
+
+  For eg. 
+
+  | Query |Number of hits |
+   | --- | --- | 
+   | Zea mays terpene synthase |344 |
+   | Zea mays terpene synthase volatile |157  |
+   | Zea mays terpene synthase volatile TPS |66  |
+
+* Create corpus 
 
 * Extract terms from papers.
 
 * Create dictionary and test.
 
-* Classify TPS.
+
 
 ****
 
