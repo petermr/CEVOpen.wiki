@@ -94,3 +94,15 @@
    [testtps](https://github.com/sasujadhav1/Files/blob/main/testtps.xml)
 
    [full data table testtps](https://github.com/sasujadhav1/Files/blob/main/fulldata%20table.png)
+
+8. | Query |Number of hits |
+   | --- | --- | 
+   | Zea mays terpene synthase |344 |
+   | Zea mays terpene synthase volatile |157  |
+   | Zea mays terpene synthase volatile TPS |66  |
+
+
+
+
+
+
