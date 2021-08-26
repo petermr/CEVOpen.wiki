@@ -98,6 +98,8 @@
 8. **Date 24/8/2021, 25/8/2021 and 26/8/2021
    Extracting volatile compounds from 121 papers (point 9).
 
+   [volatiles from 121 corpus](https://github.com/sasujadhav1/Files/blob/main/volatiles%20from%20suppli%20121%20corpus%20.csv)
+
    | Query |Number of hits |
    | --- | --- | 
    | Zea mays terpene synthase |344 |
