@@ -81,5 +81,14 @@ Participants: PMR, Shweata, Ayush, Sagar, Chaitanya
 Meeting record:
 * Discussed the components for demo on Wed.
   Proof of Concept (demo based on say 5-10 papers - emphasize scalability)
+***
 
+Date: 26th August 2021
+
+Participants: PMR, GY, Shweata, Ayush, Sagar, Chaitanya, Karya Intern and NIPGR Intern  
+
+* NIPGR and KARYA Interns: Welcome of KARYA interns,  
+* Interns need to report What they did, Going to do, what is blocking, Karya intern should learn to install software during 1-2 weeks
+* Karya Intern: Welcome of Anam, Prachi, Gargee, Anjali,Rageshwari
+* NIPGR Intern: Welcome of Utkarsha, Ankit, Anubh. NIPGR interns can help karya interns
 
