@@ -44,7 +44,7 @@ https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5
  ## 5. Methodology : 
  1. Extract features(frequently occuring words) using unsupervised K-means clustering . This is followed by keyphrase extraction using [pke library](https://github.com/boudinfl/pke). 
  2. Use obtained features and keyphrases to come up with an [xml dictionary](https://github.com/petermr/CEVOpen/blob/master/classification/machine_learning_miniproject/acknowledgment_feature_names.xml) to implement semi supervised sentence level search using spacy's phrase matcher. Usage of weight and number of hits per sentence to retrieve unlabeled acknowledgments. This can be done using [docanalyis](https://github.com/petermr/docanalysis). Basic Instructions : 
-1. Change the glob function in extract_entities.py according to your searching and recursion needs. 
+1. Change the glob function in [`extract_entities.py`](https://github.com/petermr/docanalysis/blob/main/docanalysis/extract_entities.py) according to your searching and recursion needs. 
 ```
 all_paragraphs = glob(os.path.join(
             output, '*', 'sections', '**', '*method*','[1-9]_p.xml'), recursive=True) 
