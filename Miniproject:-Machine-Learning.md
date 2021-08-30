@@ -49,7 +49,7 @@ https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5
 all_paragraphs = glob(os.path.join(
             output, '*', 'sections', '**', '*method*','[1-9]_p.xml'), recursive=True) 
 ```
-2. Specify the corpus to use for sentence level matching and information retrieval. Also provide [terms.xml](https://github.com/petermr/CEVOpen/blob/master/classification/machine_learning_miniproject/acknowledgment_feature_names.xml) ami xml dictionary to search for given phrases in the documents both at paragraph and sentence level. Use excel to manipulate entities.csv written by docanalysis in working directory. 
+2. Specify the corpus to use for sentence level matching and information retrieval. Also provide [terms.xml](https://github.com/petermr/CEVOpen/blob/master/classification/machine_learning_miniproject/acknowledgment_feature_names.xml) ami xml dictionary to search for given phrases in the documents both at paragraph and sentence level. Use excel to manipulate entities.csv written by docanalysis in working directory. The following script is [`demo.py`](https://github.com/petermr/docanalysis/blob/main/demo.py) 
  ```
 import os
 from docanalysis import DocAnalysis
