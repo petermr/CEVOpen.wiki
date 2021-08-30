@@ -79,7 +79,7 @@ with open('GPE.text', 'w') as f:
  5. Cross validate the classifier by running testing the model on external data (From [oil1000 corpus](https://github.com/petermr/CEVOpen/tree/master/searches/oil1000)). 
  ## 6. Results:
  1. Obtained a scatterplot of dimensionally reduced features using seaborn. Data points for the different categories were separable, overlapping only in very few cases. 
-![Scatter Plot ](https://i.imgur.com/2jH6QsX.png)
+![Scatter Plot ](https://imgur.com/Nwjk1BL.png)
  2. Performed metric evaluation using different classical machine learning models. Accuracy scores obtained for each model were as follows:
      ``` 
       model_name
@@ -90,5 +90,5 @@ with open('GPE.text', 'w') as f:
       Name: accuracy, dtype: float64 
      ```
 3. Obtained a confusion matrix to evaluate model for false negatives and false positives. 
-![Confusion Matrix](https://i.imgur.com/LskBdY3.png)
+![Confusion Matrix](https://imgur.com/2BpmOqg.png)
 
