@@ -66,4 +66,13 @@ Useful links:
 
 * https://github.com/petermr/CEVOpen/wiki/Intern-Dictionaries
 
+****
 
+| Intern Name|Crop| Papers available|
+   | --- | --- | --- |
+   |Anam Anjum| Camellia| 80 (**49**)|
+   | Anjali Shekhawat| Citrus | 352 (**163**) |
+   | Gargee Saun |Mentha | 145 (**91**)  |
+   | Prachi Singh |Zea mays | 157 (**123**)  |
+   | Rageshwari Singh| Vitis vinifera | 211 (**163**) |
+   | | Malus, Tomato, Rice |  |
