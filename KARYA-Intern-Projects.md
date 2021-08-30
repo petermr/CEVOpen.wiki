@@ -72,7 +72,7 @@ Useful links:
    | --- | --- | --- |
    |Anam Anjum| Camellia| 80 (**49**)|
    | Anjali Shekhawat| Mentha | 145 (**91**) |
-   | Gargee Saun |Citrus | 252 (**163**)  |
-   | Prachi Singh |Zea mays | 157 (**123**)  |
+   | Gargee Saun, Anuv |Citrus | 252 (**163**)  |
+   | Prachi Singh, Prathmesh |Zea mays | 157 (**123**)  |
    | Rageshwari Singh| Vitis vinifera | 211 (**163**) |
    | | Malus, Tomato, Rice |  |
