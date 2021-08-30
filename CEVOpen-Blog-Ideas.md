@@ -1,5 +1,3 @@
-More on the Google Doc, [here.](https://docs.google.com/document/d/1KBDTMU0GDnvGlPXy7JyBH5mvzmbkEdmIfNpvbLu2t0E/edit#)
-
 
 [Draft here](https://docs.google.com/document/d/1FfltWuzb8DMjRVeh1mFBxOvJzpUBFwAyaeYPij7Dgeg/edit?usp=sharing)
 
