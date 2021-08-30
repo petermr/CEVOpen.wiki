@@ -71,8 +71,8 @@ Useful links:
 | Intern Name|Crop| Papers available|
    | --- | --- | --- |
    |Anam Anjum| Camellia| 80 (**49**)|
-   | Anjali Shekhawat| Citrus | 352 (**163**) |
-   | Gargee Saun |Mentha | 145 (**91**)  |
+   | Anjali Shekhawat| Mentha | 145 (**91**) |
+   | Gargee Saun |Citrus | 252 (**163**)  |
    | Prachi Singh |Zea mays | 157 (**123**)  |
    | Rageshwari Singh| Vitis vinifera | 211 (**163**) |
    | | Malus, Tomato, Rice |  |
