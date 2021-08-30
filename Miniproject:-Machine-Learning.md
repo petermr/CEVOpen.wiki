@@ -32,8 +32,51 @@ https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5
  - Jupyter Notebook for ease of collaboration, documentation and packaging.  
  ## 5. Methodology : 
  1. Extract features(frequently occuring words) using unsupervised K-means clustering . This is followed by keyphrase extraction using [pke library](https://github.com/boudinfl/pke). 
- 2. Use obtained features and keyphrases to come up with an [xml dictionary](https://github.com/petermr/CEVOpen/blob/master/classification/machine_learning_miniproject/acknowledgment_feature_names.xml) to immplement semisupervised sentence level search using spacy's phrase matcher. Usage of weight and numbder of hits per sentence to retreive unlabelled acknowledgments. 
- 3. Build a [training data set](https://github.com/petermr/CEVOpen/blob/master/classification/machine_learning_miniproject/acknow_training_dataset.csv) (also known as the gold standard) by manually labelling statements using human intelligence and inference. Acknow vs Not_Acknow label binary classification dataset. 
+ 2. Use obtained features and keyphrases to come up with an [xml dictionary](https://github.com/petermr/CEVOpen/blob/master/classification/machine_learning_miniproject/acknowledgment_feature_names.xml) to implement semi supervised sentence level search using spacy's phrase matcher. Usage of weight and number of hits per sentence to retrieve unlabeled acknowledgments. This can be done using [docanalyis](https://github.com/petermr/docanalysis). Basic Instructions : 
+1. Change the glob function in extract_entities.py according to your searching and recursion needs. 
+```
+all_paragraphs = glob(os.path.join(
+            output, '*', 'sections', '**', '*method*','[1-9]_p.xml'), recursive=True) 
+```
+2. Specify the corpus to use for sentence level matching and information retrieval. Also provide [terms.xml](https://github.com/petermr/CEVOpen/blob/master/classification/machine_learning_miniproject/acknowledgment_feature_names.xml) ami xml dictionary to search for given phrases in the documents both at paragraph and sentence level. Use excel to manipulate entities.csv written by docanalysis in working directory. 
+ ```
+import os
+from docanalysis import DocAnalysis
+ethic_statement_creator = DocAnalysis()
+dict_for_entities = ethic_statement_creator.extract_entities_from_papers(
+    CORPUS_PATH=os.path.join(
+        os.getcwd(), "corpus", "oil186",
+    ),
+    TERMS_XML_PATH=os.path.join(
+        os.getcwd(), "ethics_dictionary", "acknowledgment_feature_names.xml"
+    ),
+    removefalse=False
+)
+list_with_orgs = ethic_statement_creator.extract_particular_fields(
+    dict_for_entities, 'ORG')
+with open('org.text', 'w') as f:
+    f.write(str(list_with_orgs))
+list_with_gpe = ethic_statement_creator.extract_particular_fields(
+    dict_for_entities, 'GPE')
+with open('GPE.text', 'w') as f:
+    f.write(str(list_with_gpe))
+
+ ```
+3. Build a [training data set](https://github.com/petermr/CEVOpen/blob/master/classification/machine_learning_miniproject/acknow_training_dataset.csv) (also known as the gold standard) by manually labelling statements using human intelligence and inference. Acknow vs Not_Acknow label binary classification dataset. 
  4. Build a classifier using support vector machines, multinomialNB naive bayes, random classifier, logistic regression and k nearest neighbors. The code for the same can be found [here](https://github.com/petermr/CEVOpen/blob/master/classification/machine_learning_miniproject/acknowledgments_classifier.ipynb).
  5. Cross validate the classifier by running testing the model on external data (From [oil1000 corpus](https://github.com/petermr/CEVOpen/tree/master/searches/oil1000)). 
- 6. Make the code conformant and document the python module using docstrings, pylint and pyment. 
+ ## 6. Results:
+ 1. Obtained a scatterplot of dimensionally reduced features using seaborn. Data points for the different categories were separable, overlapping only in very few cases. 
+![Scatter Plot ](https://i.imgur.com/2jH6QsX.png)
+ 2. Performed metric evaluation using different classical machine learning models. Accuracy scores obtained for each model were as follows:
+     ``` 
+      model_name
+      KNeighborsClassifier      0.836013
+      LogisticRegression        0.910713
+      MultinomialNB             0.985391
+      RandomForestClassifier    0.866756
+      Name: accuracy, dtype: float64 
+     ```
+3. Obtained a confusion matrix to evaluate model for false negatives and false positives. 
+![Confusion Matrix](https://i.imgur.com/LskBdY3.png)
+
