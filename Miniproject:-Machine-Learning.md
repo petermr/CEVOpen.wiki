@@ -11,7 +11,18 @@ https://github.com/petermr/openDiagram/blob/master/physchem/resources/oil26/PMC5
 ```
 
 ## 2. We have 2 major problem statements:  
-- Sections in scholarly documents aren't labelled with universally [controlled vocabulary](https://en.wikipedia.org/wiki/Controlled_vocabulary) in some journals/publications. Read more about [JATS](https://www.xml.com/articles/2018/10/12/introduction-jats/). 
+- Sections in a substantial number of published scholarly documents aren't labelled with universally [controlled vocabulary](https://en.wikipedia.org/wiki/Controlled_vocabulary) in some journals/publications. PMCID : PMC6015887.  
+ ```
+<?xml version="1.0" encoding="UTF-8"?>
+<fn-group>
+ <fn fn-type="financial-disclosure">
+  <p>
+   <bold>Funding.</bold> This work was supported by the Scientific Research Fund Project of Science and Technology Department of Sichuan Province (Grant Nos. 2016NZ0105, 2017NZ0039, and 2018NZ0010).
+  </p>
+ </fn>
+</fn-group>
+ ```
+- Read more about [JATS](https://www.xml.com/articles/2018/10/12/introduction-jats/)
 - We want to improve our knowledge resource by clustering together similar articles on a paragraph or section basis. E.g. Using unsupervised learning we find out that gas chromatography is a frequently used phrase, we use it as a label to group together other articles that mention gas chromatography. This would involve manually agreeing on the labels. We can extract such labels from the methods section using unsupervised clustering methods. 
 - Extract common themes from acknowlodgment statements. At the same time build binary classifiers that can automate the process correctly ('Acknowledgments' is a very broad term and ambiguities may arise even during inter annotator agreement while creating gold standards). This [Plos One article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7021295/) describes in depth, the complexity of above mentioned problems. 
 ## 3. Goals 
