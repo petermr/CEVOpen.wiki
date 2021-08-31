@@ -91,4 +91,12 @@ Participants: PMR, GY, Shweata, Ayush, Sagar, Chaitanya, Karya Intern and NIPGR 
 * Interns need to report What they did, Going to do, what is blocking, Karya intern should learn to install software during 1-2 weeks
 * Karya Intern: Welcome of Anam, Prachi, Gargee, Anjali,Rageshwari
 * NIPGR Intern: Welcome of Utkarsha, Ankit, Anubh. NIPGR interns can help karya interns
+***
 
+Date: 30th August 2021
+
+Participants: PMR, GY, Shweata, Ayush, Sagar, Chaitanya, Karya Intern (except Anam) and NIPGR Intern (except Utkarsha)  
+* Installing pygetpapers and pyami
+* Dictionaries installation (big files problem because of different versions).
+* Assigned miniprojects to KARYA interns.
+* Chaitany officially completed the duration for internship. He will be volunteering.
