@@ -103,6 +103,7 @@ Participants: PMR, GY, Shweata, Ayush, Sagar, Chaitanya, Karya Intern (except An
 ***
 
 Date: 2nd September 2021
+
 Participants: PMR, GY, Shweata, Ayush, Sagar, Karya Intern (except Prachi, Anjali) and NIPGR Intern  
 * Ayush: Paper writing, discussed config file requirement. Explained use of pygetpapers  
 * Sagar: Update table with software installation, Handle meeting next week.
