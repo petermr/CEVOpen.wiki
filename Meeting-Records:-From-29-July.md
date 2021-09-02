@@ -99,6 +99,16 @@ Participants: PMR, GY, Shweata, Ayush, Sagar, Chaitanya, Karya Intern (except An
 * Installing pygetpapers and pyami
 * Dictionaries installation (big files problem because of different versions).
 * Assigned miniprojects to KARYA interns.
-* Chaitany officially completed the duration for internship. He will be volunteering.
+* Chaitanya officially completed the duration for internship. He will be volunteering.
+***
+
+Date: 2nd September 2021
+Participants: PMR, GY, Shweata, Ayush, Sagar, Karya Intern (except Prachi, Anjali) and NIPGR Intern  
+* Ayush: Paper writing, discussed config file requirement. Explained use of pygetpapers  
+* Sagar: Update table with software installation, Handle meeting next week.
+* NIPGR Interns: Interns are requested to give their innovative inputs into crop5 project.
+                Ankit explained precision and recall (for question on creating a list of stop words) 
+* Ankit and Anuv will help Rageshwari with pygetpapers installation.
+
 
 
