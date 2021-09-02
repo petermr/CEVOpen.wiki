@@ -53,7 +53,10 @@ NOTE: The genes may or may not have the form `ZmTPS` or `ZmHMGR` , etc. Abbrevia
 * **Generation of Hand created terms in text file**
 
 * Installation of pygetpapers and (ami)
+  https://github.com/petermr/pygetpapers/blob/main/README.md 
+
 * Pygetpaper query 
+
   "terpene synthase volatile Camellia" 
 
   "terpene synthase volatile Mentha"
@@ -65,12 +68,13 @@ NOTE: The genes may or may not have the form `ZmTPS` or `ZmHMGR` , etc. Abbrevia
   "terpene synthase volatile Vitis vinifera"
 
   
-* Focus **only research articles** eg. query 
+* Focus **only research articles**  
 
-* terpene synthase volatile camellia AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))*
+* eg. query    **terpene synthase volatile camellia AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))**
 
 * Go through each paper with **control F function** scoping for TPS.
-* Collecting gene (names) terms such as CsTPS, MonoTPS and so on. Create an excel file and **save as gene.txt file**
+* Collect gene (names) terms such as CsTPS, MonoTPS and so on. Put those terms into excel file as a list and save excel file as 
+  **gene.txt file**
 * Use this command to create a dictionary
   
   `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
