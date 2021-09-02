@@ -68,11 +68,11 @@ Useful links:
 
 ****
 
-| Intern Name|Crop| Papers available|
-   | --- | --- | --- |
-   |Anam Anjum| Camellia| 80 (**49**)|
-   | Anjali Shekhawat| Mentha | 145 (**91**) |
-   | Gargee Saun, Anuv |Citrus | 252 (**163**)  |
-   | Prachi Singh, Prathmesh |Zea mays | 157 (**123**)  |
-   | Rageshwari Singh| Vitis vinifera | 211 (**163**) |
-   | | Malus, Tomato, Rice |  |
+| Intern Name|Softwares installation|Crop| Papers available|
+   | --- | ---| --- | --- |
+   |Anam Anjum| Laptop repair|Camellia| 80 (**49**)|
+   | Anjali Shekhawat|Exam, so on 3rd evening |Mentha | 145 (**91**) |
+   | Gargee Saun (Puja), Anuv|NA |Citrus | 252 (**163**)  |
+   | Prachi Singh, Prathmesh|ami3, pygetpapers |Zea mays | 157 (**123**)  |
+   | Rageshwari Singh|ami3, |Vitis vinifera | 211 (**163**) |
+   | | Malus, Tomato, Rice | | |
