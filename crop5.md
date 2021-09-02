@@ -57,7 +57,11 @@ NOTE: The genes may or may not have the form `ZmTPS` or `ZmHMGR` , etc. Abbrevia
 
 * Pygetpaper query 
 
-  "terpene synthase volatile Camellia" 
+  `pygetpapers -q "terpene synthase volatile Camellia" -o CamelliaTPS -x -p`
+
+  It will create a folder "CamelliaTPS" containing papers
+
+  Interns can also use the following queries.
 
   "terpene synthase volatile Mentha"
 
@@ -67,10 +71,7 @@ NOTE: The genes may or may not have the form `ZmTPS` or `ZmHMGR` , etc. Abbrevia
 
   "terpene synthase volatile Vitis vinifera"
 
-  
 * Focus **only research articles**  
-
-* eg. query    **terpene synthase volatile camellia AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))**
 
 * Go through each paper with **control F function** scoping for TPS.
 * Collect gene (names) terms such as CsTPS, MonoTPS and so on. Put those terms into excel file as a list and save excel file as 
