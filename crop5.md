@@ -54,17 +54,26 @@ NOTE: The genes may or may not have the form `ZmTPS` or `ZmHMGR` , etc. Abbrevia
 
 * Installation of pygetpapers and (ami)
 * Pygetpaper query 
-  "terpene synthase volatile Camellia"
+  "terpene synthase volatile Camellia" 
+
   "terpene synthase volatile Mentha"
+
   "terpene synthase volatile Citrus sinensis"
+
   "terpene synthase volatile Zea mays"
+
   "terpene synthase volatile Vitis vinifera"
-* eg. query *terpene synthase volatile camellia AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))*
+
+  
+* Focus **only research articles** eg. query 
+
+* terpene synthase volatile camellia AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))*
+
 * Go through each paper with **control F function** scoping for TPS.
-* Collecting gene (names) terms such as CsTPS, MonoTPS and so on. Create an excel file and save as txt file
+* Collecting gene (names) terms such as CsTPS, MonoTPS and so on. Create an excel file and **save as gene.txt file**
 * Use this command to create a dictionary
   
-  `amidict -v --dictionary eo_Gene--directory gene --input genee.txt create --informat list --outformats xml`
+  `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
 * Create corpus using this command
   `pygetpapers -q "terpene synthase TPS plant volatile" -o output directory -x -p -k <number of papers>`
 * Testing dictionary
