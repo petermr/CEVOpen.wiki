@@ -57,7 +57,8 @@ NOTE: The genes may or may not have the form `ZmTPS` or `ZmHMGR` , etc. Abbrevia
 
 * Pygetpaper query 
 
-  `pygetpapers -q "terpene synthase volatile Camellia" -o CamelliaTPS -x -p`
+  `pygetpapers -q "terpene synthase volatile Camellia AND (((SRC:MED OR SRC:PMC OR SRC:AGR OR SRC:CBA) NOT (PUB_TYPE:"Review")))" -o 
+  CamelliaTPS -x -p`
 
   It will create a folder "CamelliaTPS" containing papers
 
