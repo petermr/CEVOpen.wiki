@@ -73,10 +73,10 @@ Useful links:
    |Anam Anjum|pygetpapers|Camellia| 80 (**49**)|
    | Anjali Shekhawat|pygetpapers, ami3 |Mentha | 145 (**91**) |
    | Puja, Anuv|NA |Citrus | 252 (**163**)  |
-   | Prachi Singh, Prathmesh|ami3, pygetpapers |Zea mays | 157 (**123**)  |
+   | Prachi Singh, Prathmesh Sharma|ami3, pygetpapers |Zea mays | 157 (**123**) metadata analysis|
    | Rageshwari Singh|ami3, pygetpapers |Vitis vinifera | 211 (**163**) |
    |Anuv Chakraborty | ami3 | | |
-   |Ankit Lade| ami3, pygetpapers|||
+   |Ankit Lade, Utkarsha Pande| ami3, pygetpapers|Tomato|metadata analysis|
    |Prathmesh Sharma|ami3, pygetpapers | | |
    |Utkarsha Pande|ami3, pygetpapers, pyami | | |
-   | | Malus, Tomato, Rice | | |
+   | | Malus, Rice | | |
