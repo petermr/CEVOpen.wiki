@@ -100,13 +100,15 @@
 
    [volatiles from 121 corpus](https://github.com/sasujadhav1/Files/blob/main/volatiles%20from%20suppli%20121%20corpus%20.csv)
 
-   | Query |Number of hits |
-   | --- | --- | 
-   | Zea mays terpene synthase |344 |
-   | Zea mays terpene synthase volatile |157  |
-   | Zea mays terpene synthase volatile TPS |66  |
+9. **Date 24/8/2021, 25/8/2021 and 26/8/2021
+   Extracting volatile compounds from 121 papers (point 9)
 
+10. Date 27/8/2021, 30/8/2021 
 
+11. Date 31/8/2021, 1/9/2021 Helping KARYA interns with installation of pygetpapers and ami3. 2/9/2021 meeting. 3/9/2021 Helping NIPGR intern with same.
+
+12. Date 6/9/2021 installing softwares for https://github.com/petermr/crops/tree/main/metadata_analysis
+ 
 
 
 
