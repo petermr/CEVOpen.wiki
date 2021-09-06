@@ -108,7 +108,24 @@
 11. Date 31/8/2021, 1/9/2021 Helping KARYA interns with installation of pygetpapers and ami3. 2/9/2021 meeting. 3/9/2021 Helping NIPGR intern with same.
 
 12. Date 6/9/2021 installing softwares for https://github.com/petermr/crops/tree/main/metadata_analysis
- 
+    set up a virtual environment.
+    python -m venv project_env               creating env
+
+    project_env\Scripts\activate.bat            env activation
+
+    C:\Users\user\anaconda3\Scripts\activate base    Installed anaconda
+    (Warning:This Python interpreter is in a conda environment, but the environment has not been activated. Libraries may fail to 
+    load. To activate this environment run above command)
+
+    copy requirements.txt  into sagar jadhav
+
+    Use conda to install and manage different versions of Python
+
+    `conda create --name project_env python=3.7.0`
+
+    `conda activate project_env`
+
+     pandas (0.23.2), python (3.7) compatibility
 
 
 
