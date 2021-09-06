@@ -109,14 +109,16 @@
 
 12. Date 6/9/2021 installing softwares for https://github.com/petermr/crops/tree/main/metadata_analysis
     set up a virtual environment.
-    python -m venv project_env               creating env
 
-    project_env\Scripts\activate.bat            env activation
+    `python -m venv project_env`               creating env
 
-    C:\Users\user\anaconda3\Scripts\activate base    Installed anaconda
+    `project_env\Scripts\activate.bat`            env activation
+
     (Warning:This Python interpreter is in a conda environment, but the environment has not been activated. Libraries may fail to 
     load. To activate this environment run above command)
 
+    Installed anaconda and then run `C:\Users\user\anaconda3\Scripts\activate base`    
+    
     copy requirements.txt  into sagar jadhav
 
     Use conda to install and manage different versions of Python
