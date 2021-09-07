@@ -110,6 +110,16 @@ Participants: PMR, GY, Shweata, Ayush, Sagar, Karya Intern (except Prachi, Anjal
 * NIPGR Interns: Interns are requested to give their innovative inputs into crop5 project.
                 Ankit explained precision and recall (for question on creating a list of stop words) 
 * Ankit and Anuv will help Rageshwari with pygetpapers installation.
+***
 
+Date: 6th September 2021
+
+Participants: Sagar, Karya Intern (except Anjali) and NIPGR Intern (except Anuv)  
+* NIPGR and KARYA Interns: Interns are requested to give their innovative inputs into crop5 project.
+* Discussion with KARYA interns on miniprojects
+* Confirmed software installation and wikipage of each intern.
+* Discussion with NIPGR interns on project ideas and documentation.
+* Reporting 
+                
 
 
