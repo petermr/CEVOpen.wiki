@@ -119,6 +119,8 @@
 
     Installed anaconda and then run `C:\Users\user\anaconda3\Scripts\activate base`    
     
+    `pip install scispacy`
+    
     copy requirements.txt  into sagar jadhav
 
     Use conda to install and manage different versions of Python
