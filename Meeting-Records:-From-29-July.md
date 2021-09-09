@@ -119,7 +119,18 @@ Participants: Sagar, Karya Intern (except Anjali) and NIPGR Intern (except Anuv)
 * Discussion with KARYA interns on miniprojects
 * Confirmed software installation and wikipage of each intern.
 * Discussion with NIPGR interns on project ideas and documentation.
-* Reporting 
-                
+* Reporting daily stand ups.
+***
+
+Date: 9th September 2021
+
+Participants: Sagar, KARYA Intern (except Anjali) and NIPGR Intern (except Prathmesh)  
+* Ankit+Utkarsha is working on Tomato metadata analysis
+* Prachi created TPS dictionary. All KARYA interns will create and test dictionary. 
+* Anuv will work on citrus metadata analysis. Pooja didn't joined.
+* Shweta introduced metadata analysis script and answered intern’s questions.
+* Ayush explained pyami installation and its status.
+* We solved some of Ami3 installation difficulties in mac because of upgraded version.
+
 
 
