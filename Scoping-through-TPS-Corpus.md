@@ -114,8 +114,8 @@
 
     `project_env\Scripts\activate.bat`            env activation
 
-    (Warning:This Python interpreter is in a conda environment, but the environment has not been activated. Libraries may fail to 
-    load. To activate this environment run above command)
+    (Warning:This Python interpreter is in a conda environment, but the environment has not been activated. 
+    Libraries may fail to load. To activate this environment run above command)
 
     Installed anaconda and then run `C:\Users\user\anaconda3\Scripts\activate base`    
     
@@ -130,6 +130,11 @@
     `conda activate project_env`
 
      pandas (0.23.2), python (3.7) compatibility
+
+13. Installing python 3.6, pycharm and setting path, metadata analysis script runs but ami3 is not installed 
+    on my mac.
+
+14. Installing ami3 on mac.
 
 
 
