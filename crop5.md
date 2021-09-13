@@ -81,7 +81,9 @@ NOTE: The genes may or may not have the form `ZmTPS` or `ZmHMGR` , etc. Abbrevia
   
   `amidict -v --dictionary eo_Gene --directory gene --input gene.txt create --informat list --outformats xml`
 * Create corpus using this command
-  `pygetpapers -q "terpene synthase TPS plant volatile" -o directory -x -p -k <number of papers>`
+  `pygetpapers -q "terpene synthase TPS plant volatile" -o TPSvolatile -x -p -k <number of papers>`
 * Testing dictionary
-  will be updated
+  `ami -p "TPSvolatile" section`
+  
+  `ami -p "TPSvolatile" search --dictionary eo_Gene.xml`
 
