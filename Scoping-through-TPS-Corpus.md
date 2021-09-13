@@ -131,11 +131,12 @@
 
      pandas (0.23.2), python (3.7) compatibility
 
-13. Installing python 3.6, pycharm and setting path, metadata analysis script runs but ami3 is not installed 
-    on my mac.
+13. Installing python 3.6, pycharm and setting path, metadata analysis script runs but ami3 is not installed on my mac.
 
-14. Installing ami3 on mac.
+14. Installed ami3 on my mac.
 
+15. Finding species that are highly represented in literature 
+`pygetpapers -q "terpene synthase TPS plant" -o TPS -p -k 650`
 
 
 
