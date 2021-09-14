@@ -48,7 +48,7 @@ A common representation of chemical reactions in scientific literature is in a p
 There is a vast repository of chemical information locked away in paragraphs of reaction description in scientific literature. The information can be easily deciphered by a chemist, but such a process cannot scale in time and cost when analysing large amounts of scientific literature. Having such information in CML would make analysis and use of chemistry and biochemistry literature scalable.
 
 ### Goal:
-**To identify the components of a (chemical reaction) information rich paragraph and correctly encode the information in CML.** 
+**To identify the components of a paragraph rich in chemical reaction information and correctly encode the information in CML.** 
  
 ### Initial Plan (Plan 0):
 * We can get a sense of the structure of a reaction by looking for certain words or word groups. 
