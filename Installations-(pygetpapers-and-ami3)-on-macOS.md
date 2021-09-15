@@ -45,7 +45,7 @@ Date - 09/09/2021
 4. <b> Install Maven </b>
 
 * Install maven for your system from https://maven.apache.org/download.cgi. I installed `apache-maven-3.8.2-bin.zip` from this link.
-* Unzip the `apache-maven-3.8.2-bin.zip` file and install the dmg in your `Downloads`.
+* Unzip the `apache-maven-3.8.2-bin.zip` file in the downloads folder using `unzip apache-maven-3.8.2-bin.zip`.
 * Move the `apache-maven-3.8.2` folder to `/Applications` by : 
 ```
 pwd
