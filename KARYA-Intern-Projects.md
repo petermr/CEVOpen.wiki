@@ -70,12 +70,12 @@ Useful links:
 
 | Intern Name|Softwares installation|Crop| Papers available (Research article)|
    | --- | ---| --- | --- |
-   |Anam Anjum|pygetpapers|Camellia| 80 (**49**)|
+   |Anam Anjum|ami3, pygetpapers|Camellia| 80 (**49**)|
    | Anjali Shekhawat|ami3, pygetpapers |Mentha | 145 (**91**) |
-   | Puja, Anuv|NA |Citrus | 252 (**163**)  |
+   | Puja, Anuv|processing |Citrus | 252 (**163**)  |
    | Prachi Singh, Prathmesh Sharma|ami3, pygetpapers |Zea mays | 157 (**123**) metadata analysis|
    | Rageshwari Singh|ami3, pygetpapers |Vitis vinifera | 211 (**163**) |
-   |Anuv Chakraborty | ami3 | | |
+   |Anuv Chakraborty | ami3, pygetpapers | Citrus|metadata analysis|
    |Ankit Lade, Utkarsha Pande| pyami, pygetpapers|Tomato|metadata analysis|
    |Prathmesh Sharma|ami3, pygetpapers | | |
    |Utkarsha Pande|ami3, pygetpapers, pyami | | |
