@@ -64,7 +64,7 @@ There is a vast repository of chemical information locked away in paragraphs of 
 #### Text: 
 > Phenol reacts with NaOH and CO2 at 400K and 2-7atm to give Sodium Salicylate.
 
-#### XML:
+#### XML(just a representation, not actual CML):
 ```
 <reaction>
    <reactant>
@@ -96,3 +96,37 @@ There is a vast repository of chemical information locked away in paragraphs of 
 * Identify images depicting chemical molecules and reactions 
 * Convert chemical molecules or reactions presented as images into CML
 * Encoding metabolic pathways as XML
+
+***
+#### 20210914
+
+## Working with a virtual environment
+Sometimes we may be using software that requires a specific version of a package, or we may need to run multiple programs requiring conflicting package versions. For such cases, and for software development in general, it is useful to do the development in a virtual environment. When we activate a python virtual environment, the packages available in that environment is independent of the packages installed in the system, as a result it is often necessary to install commonly used packages in the virtual environment after creating it. You can create as many virtual environments you want, you might typically want to create a seperate virtual environment for every project. 
+
+### Creating a virtual environment 
+```
+python3 -m venv /path/to/virtual/environment
+```
+The path would also include the name of the virtual environment. For example, if I want to create a virtual environment named 'scilit_venv' in the /home/anuv/scilitanalysis/ I would run the command:
+```
+python3 -m venv /home/anuv/scilitanalysis/scilit_venv
+```
+
+### Activating virtual environment 
+```
+source path/to/venv/bin/activate
+```
+You need to run this command every time you want to enter the virtual environment. Do note that if you are not using bash you can use the alternative activate files for specific shells, for example, if you are using fish shell then use `source venv/bin/activate.fish`.
+
+Continuing the above example, we can activate the `scilit_venv` by running:
+```
+source /home/anuv/scilitanalysis/scilit_venv/bin/activate
+```
+
+### Deactivating virtual environment
+To leave the virtual environment simply run:
+```
+deactivate
+```
+
+***
