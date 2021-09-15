@@ -125,18 +125,20 @@
 
     Use conda to install and manage different versions of Python
 
-    `conda create --name project_env python=3.7.0`
+    `conda create --name project_env python=3.6.0`
 
     `conda activate project_env`
 
-     pandas (0.23.2), python (3.7) compatibility
+13. Installed python 3.6, pycharm. Metadata analysis script runs but ami3 is not installed on my mac.
 
-13. Installing python 3.6, pycharm and setting path, metadata analysis script runs but ami3 is not installed on my mac.
-
-14. Installed ami3 on my mac.
+14. Installed ami3 on my mac. Set path.
 
 15. Finding species that are highly represented in literature 
-`pygetpapers -q "terpene synthase TPS plant" -o TPS -p -k 650`
+    `pygetpapers -q "terpene synthase TPS plant" -o TPS -p -k 650`
 
+16. Create folder, Open folder into pycharm and run commands or add interpreter click on conda environment, select python 3.6, select conda path.
+    `conda create --name project_env python=3.6.0`
+
+    `conda activate project_env`
 
 
