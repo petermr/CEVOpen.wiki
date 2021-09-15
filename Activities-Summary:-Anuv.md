@@ -98,7 +98,7 @@ There is a vast repository of chemical information locked away in paragraphs of 
 * Encoding metabolic pathways as XML
 
 ***
-#### 20210914
+#### 20210915
 
 ## Working with a virtual environment
 Sometimes we may be using software that requires a specific version of a package, or we may need to run multiple programs requiring conflicting package versions. For such cases, and for software development in general, it is useful to do the development in a virtual environment. When we activate a python virtual environment, the packages available in that environment is independent of the packages installed in the system, as a result it is often necessary to install commonly used packages in the virtual environment after creating it. You can create as many virtual environments you want, you might typically want to create a seperate virtual environment for every project. 
