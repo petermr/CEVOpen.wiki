@@ -54,12 +54,11 @@ pip install pygetpapers
 
 For More Details on `pygetpapers` visit: [https://github.com/petermr/pygetpapers](https://github.com/petermr/pygetpapers)
 
-## `ami-3`
+## Installing ami3
+`ami3` is a toolkit to manage (scholarly) documents; download, aggregate, transform, search, filter, index, annotate, re-use and republish.  `ami3` is written in Java, and is designed to be a declarative system, with commands and data modules. Since `ami3` is written in Java we will install Java and Java development kit.
 
-### Installing ami3
 
 ### Installing Java and jdk
-Since ami3 is written in Java we will have to install Java and Java development kit. 
 
 To download the latest version of Java on the macOS system visit this: [https://www.java.com/en/download/](https://www.java.com/en/download/). it will download a .dmg package that you'll install on your system.
 Once the installation is complete test if the installation was successful by typing `java -version` in the terminal.
