@@ -136,12 +136,13 @@ Participants: Sagar, KARYA Intern (except Anjali) and NIPGR Intern (except Prath
 Date: 13th September 2021
 
 Participants: Shweata, Sagar, KARYA Intern (except Rageshwari) and NIPGR Intern (except Utkarsha)
-*Welcome of Pooja Yadav and assigned miniproject Citrus with Anuv.
-*I sent text classification and machine learning related 4 papers to NIPGR interns.
-*Prathmesh documented and discussed project idea    https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma .
-*Prathmesh presented a paper    https://pubs.acs.org/doi/10.1021/acs.jcim.0c00409 . He is trying to analyse Rice TPSs sequence with autoBioSeqpy to find      something new.
-*Anuv presented a paper on machine learning applications in bioinformatics and discussed project idea.
-Prachi and Anam gave demo of dictionary creation to Anuv, Prathmesh
+* Welcome of Pooja Yadav and assigned miniproject Citrus with Anuv.
+* I sent text classification and machine learning related 4 papers to NIPGR interns.
+* Prathmesh documented and discussed project idea    https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma .
+* Prathmesh presented a paper    https://pubs.acs.org/doi/10.1021/acs.jcim.0c00409 . He is trying to analyse Rice TPSs sequence with autoBioSeqpy to 
+  find something new.
+* Anuv presented a paper on machine learning applications in bioinformatics and discussed project idea.
+* Prachi and Anam gave demo of dictionary creation to Anuv, Prathmesh
 
 
 
