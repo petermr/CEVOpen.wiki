@@ -3,9 +3,9 @@
 Maintained by: Ankit Lade 
 
 System specifications :
-MacBook Air (13-inch, 2017) 
-Processor: 1.8 GHz Dual-Core Intel Core i5 
-Software: macOS Big Sur version 11.5.2 
+* MacBook Air (13-inch, 2017) 
+* Processor: 1.8 GHz Dual-Core Intel Core i5 
+* Software: macOS Big Sur version 11.5.2 
 
 
 Date: 15/09/2021
@@ -20,6 +20,7 @@ First, check if Python3 is installed on the system or not by `python --version` 
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
 2. Now install the latest version of Python3 using the `brew install python3` command.
+
 3. After installing check your version by the `python --version` or `python3 --version` command.
 
 Check if pip is installed on the system or not by running either of these commands `pip --version` or `pip3 --version`. If pip is not installed then follow the steps given below.
@@ -33,10 +34,12 @@ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 python3 get-pip.py
 ```
 and wait through the installation process.
+
 3. After installing check your version by the `pip --version` or `pip3 --version` command.
 
 Check if git is installed on the system or not by running either of these commands `git --version`.  If pip is not installed then follow the steps given below.
 1. Download git for your system from [https://git-scm.com/downloads](https://git-scm.com/downloads)
+
 2. Install the package and check if git is successfully installed by running `git -version` on the terminal.
 
 ## `pygetpapers`
@@ -68,7 +71,7 @@ Install the downloaded package and after installation check JDK version by runni
 ls /Library/Java/JavaVirtualMachines
 ```
 
-Install Maven
+### Install Maven
 Download the maven package for your system from https://maven.apache.org/download.cgi. Download apache-maven-3.8.2-bin.zip (version may differ but download the one having .zip extension) from this link. 
 Move this to the Applications folder and unzip the apache-maven-3.8.2-bin.zip file using the following command.
 ```
