@@ -139,6 +139,8 @@
 16. Create folder, Open folder into pycharm and run commands or add interpreter click on conda environment, select python 3.6, select conda path.
     `conda create --name project_env python=3.6.0`
 
-    `conda activate project_env`
+    `conda activate project_env` 
+
+    Running metadata analysis script, 1st run downloaded papers and shown lxml not installed error. so pip install lxml. Then commented to avoid paper download again. 
 
 
