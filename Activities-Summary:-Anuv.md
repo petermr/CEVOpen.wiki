@@ -1,3 +1,20 @@
+# Table of Contents
+- [Software Installation](#software-installation)
+  * [System Information](#system-information)
+  * [pygetpapers](#pygetpapers)
+    + [Adding pygetpapers to path](#adding-pygetpapers-to-path)
+    + [Dependencies](#dependencies)
+- [Project Idea](#project-idea)
+      - [Why it would be useful:](#why-it-would-be-useful-)
+    + [Goal:](#goal-)
+    + [Initial Plan (Plan 0):](#initial-plan--plan-0--)
+    + [Proposed usage:](#proposed-usage-)
+    + [Related projects:](#related-projects-)
+- [Working with a virtual environment](#working-with-a-virtual-environment)
+    - [Creating a virtual environment](#creating-a-virtual-environment)
+    - [Activating virtual environment](#activating-virtual-environment)
+    - [Deactivating virtual environment](#deactivating-virtual-environment)
+
 # Software Installation 
 
 ## System Information
@@ -6,6 +23,8 @@
 - `pip --version`: 20.0.2
 
 ## pygetpapers
+pygetpapers is a fetch tool written in Python, developed by Ayush Garg. It is used to fetch freely available scientific papers from select repositories. 
+
 To install pygetpapers run `pip install pygetpapers`
 
 Check if pygetpapers is properly installed:
@@ -14,6 +33,9 @@ Check if pygetpapers is properly installed:
 ### Adding pygetpapers to path
 In ubuntu the binaries are installed in ~/.local/bin by default. We can add this directory to our system path, and run pygetpapers from our console. To add the binary to the system path, execute:
 `export PATH="$HOME/.local/bin:$PATH"`
+
+## ami3
+ami is a sectioning tool written in Java created by Dr. Peter Murray-Rust. It is used to section a scientific paper into different sections according to their relative position in the document and their usage.
 
 ### Dependencies
 - JAVA 
