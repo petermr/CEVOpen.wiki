@@ -176,3 +176,5 @@ deactivate
 ```
 
 ***
+
+This wiki has been continued [here](https://github.com/petermr/crops/wiki/Progress-Summary:-Anuv).
