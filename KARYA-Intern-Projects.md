@@ -68,15 +68,15 @@ Useful links:
 
 ****
 
-| Intern Name|Softwares installation|Crop| Papers available (Research article)|
-   | --- | ---| --- | --- |
-   |Anam Anjum|ami3, pygetpapers|Camellia| 80 (**49**)|
-   | Anjali Shekhawat|ami3, pygetpapers |Mentha | 145 (**91**) |
-   | Puja, Anuv|processing |Citrus | 252 (**163**)  |
-   | Prachi Singh, Prathmesh Sharma|ami3, pygetpapers |Zea mays | 157 (**123**) metadata analysis|
-   | Rageshwari Singh|ami3, pygetpapers |Vitis vinifera | 211 (**163**) |
-   |Anuv Chakraborty | ami3, pygetpapers | Citrus|metadata analysis|
-   |Ankit Lade, Utkarsha Pande| pyami, pygetpapers|Tomato|metadata analysis|
-   |Prathmesh Sharma|ami3, pygetpapers | | |
-   |Utkarsha Pande|ami3, pygetpapers, pyami | | |
-   | | Malus, Rice | | |
+| Intern Name|Softwares installation|Crop| Papers available (Research article)|Wikipage|
+   | --- | ---| --- | --- |--- |
+   |Anam Anjum|ami3, pygetpapers|Camellia| 80 (**49**)||
+   | Anjali Shekhawat| pygetpapers |Mentha | 145 (**91**) ||
+   | Puja, Anuv|processing |Citrus | 252 (**163**)  ||
+   | Prachi Singh, Prathmesh Sharma|ami3, pygetpapers |Zea mays | 157 (**123**) metadata analysis|https://github.com/petermr/crops/wiki/Zea-mays-TPS-:-Prachi-Singh|
+   | Rageshwari Singh|ami3, pygetpapers |Vitis vinifera | 211 (**163**) ||
+   |Anuv Chakraborty | ami3, pygetpapers | Citrus|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Activities-Summary:-Anuv|
+   |Ankit Lade, Utkarsha Pande| ami3, pyami, pygetpapers|Tomato|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Data-preprocessing-and-applying-Machine-learning-to-extract-information-from-the-papers|
+   |Prathmesh Sharma|ami3, pygetpapers | | |https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma|
+   |Utkarsha Pande|ami3, pygetpapers, pyami | | |https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
+   | | Malus, Rice | | ||
