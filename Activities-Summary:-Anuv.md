@@ -32,7 +32,9 @@ Check if pygetpapers is properly installed:
 
 ### Adding pygetpapers to path
 In ubuntu the binaries are installed in ~/.local/bin by default. We can add this directory to our system path, and run pygetpapers from our console. To add the binary to the system path, execute:
-`export PATH="$HOME/.local/bin:$PATH"`
+```
+export PATH="$HOME/.local/bin:$PATH"
+```
 
 ## ami3
 ami is a sectioning tool written in Java created by Dr. Peter Murray-Rust. It is used to section a scientific paper into different sections according to their relative position in the document and their usage.
@@ -55,12 +57,34 @@ cd ami3
 mvn install -Dmaven.test.skip=true
 ```
 To add ami to system path execute the following command:
-`export PATH="$HOME/ami3/target/appassembler/bin:$PATH"
+```
+export PATH="$HOME/ami3/target/appassembler/bin:$PATH"
+```
+
+**20210916**
+## scilitanalysis 
+
+```
+git clone https://github.com/ShweataNHegde/scilitanalysis.git
+```
+Create a virtual environment by following the instructions here: [Working with a virtual environment](#working-with-a-virtual-environment)\
+Move into the cloned directory with `cd scilitanalysis/scilitanalysis`\
+Create a `requirements` file with the following data:
+```
+yake
+scispacy
+spacy
+pygetpapers
+bs4
+https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.4.0/en_ner_bionlp13cg_md-0.4.0.tar.gz
+```
+
+Install the requirements with `pip install -r requirements`
 
 ***
 
 
-#### 20210914
+**20210914**
 # Project Idea
 
 
@@ -120,7 +144,7 @@ There is a vast repository of chemical information locked away in paragraphs of 
 * Encoding metabolic pathways as XML
 
 ***
-#### 20210915
+**20210915**
 
 ## Working with a virtual environment
 Sometimes we may be using software that requires a specific version of a package, or we may need to run multiple programs requiring conflicting package versions. For such cases, and for software development in general, it is useful to do the development in a virtual environment. When we activate a python virtual environment, the packages available in that environment is independent of the packages installed in the system, as a result it is often necessary to install commonly used packages in the virtual environment after creating it. You can create as many virtual environments you want, you might typically want to create a seperate virtual environment for every project. 
