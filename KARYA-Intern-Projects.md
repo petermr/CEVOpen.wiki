@@ -79,4 +79,4 @@ Useful links:
    |Ankit Lade, Utkarsha Pande| ami3, pyami, pygetpapers|Tomato|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Data-preprocessing-and-applying-Machine-learning-to-extract-information-from-the-papers|
    |Prathmesh Sharma|ami3, pygetpapers | | |https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma|
    |Utkarsha Pande|ami3, pygetpapers, pyami | | |https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
-   | | Malus, Rice | | ||
+   | |  |Malus, Rice | ||
