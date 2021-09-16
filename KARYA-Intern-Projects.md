@@ -72,7 +72,7 @@ Useful links:
    | --- | ---| --- | --- |--- |
    |Anam Anjum|ami3, pygetpapers|Camellia| 80 (**49**)||
    | Anjali Shekhawat| pygetpapers |Mentha | 145 (**91**) ||
-   | Puja, Anuv|processing |Citrus | 252 (**163**)  ||
+   | Puja Yadav, Anuv|processing |Citrus | 252 (**163**)  ||
    | Prachi Singh, Prathmesh Sharma|ami3, pygetpapers |Zea mays | 157 (**123**) metadata analysis|https://github.com/petermr/crops/wiki/Zea-mays-TPS-:-Prachi-Singh|
    | Rageshwari Singh|ami3, pygetpapers |Vitis vinifera | 211 (**163**) ||
    |Anuv Chakraborty | ami3, pygetpapers | Citrus|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Activities-Summary:-Anuv|
