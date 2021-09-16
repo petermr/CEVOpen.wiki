@@ -143,6 +143,18 @@ Participants: Shweata, Sagar, KARYA Intern (except Rageshwari) and NIPGR Intern 
   find something new.
 * Anuv presented a paper on machine learning applications in bioinformatics and discussed project idea.
 * Prachi and Anam gave demo of dictionary creation to Anuv, Prathmesh
+***
+
+Date: 16th September 2021
+
+Participants: Shweata, Sagar, Ayush, PMR, KARYA Intern (except Pooja) and NIPGR Intern (except Ankit)
+* Plant-compound-tps name - linking nodes, Visualising this information
+* PMR introduced the project.
+* Everyone introduced themselves.
+* Checked the wikipages of all interns (gave Github access to crop repo).
+
+ 
+
 
 
 
