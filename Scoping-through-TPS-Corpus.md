@@ -141,6 +141,9 @@
 
     `conda activate project_env` 
 
-    Running metadata analysis script, 1st run downloaded papers and shown lxml not installed error. so pip install lxml. Then commented to avoid paper download again. 
+    Running metadata analysis script, 1st run downloaded papers and shown lxml not installed error. so pip install 
+    lxml. Then commented to avoid paper download again. 
+
+17. [plant TPS genes](https://github.com/sasujadhav1/Files/blob/main/plant_full_search_result.csv)
 
 
