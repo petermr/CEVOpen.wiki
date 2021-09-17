@@ -70,13 +70,13 @@ Useful links:
 
 | Intern Name|Softwares installation|Crop| Papers available (Research article)|Wikipage|
    | --- | ---| --- | --- |--- |
-   |Anam Anjum, Ankit Lade|ami3, pygetpapers|Camellia| 80 (**49**)|https://github.com/petermr/crops/wiki/CROP5-MINIPROJECT-ON-CAMELLIA-TPS|
+   |Anam Anjum, Ankit Lade|ami3, pygetpapers|Camellia, Malus domestica | 80 (**49**)|https://github.com/petermr/crops/wiki/CROP5-MINIPROJECT-ON-CAMELLIA-TPS|
    | Anjali Shekhawat| pygetpapers |Mentha | 145 (**91**) |32 bit system|
-   | Puja Yadav, Anuv|processing |Citrus | 252 (**163**)  |Slow system|
+   | Puja Yadav, Anuv|processing |Citrus sinensis| 252 (**163**)  |Slow system|
    | Prachi Singh, Prathmesh Sharma|ami3, pygetpapers |Zea mays | 157 (**123**) metadata analysis|Testing error java https://github.com/petermr/crops/wiki/Zea-mays-TPS-:-Prachi-Singh|
    | Rageshwari Singh, Utkarsha Pande|ami3, pygetpapers |Vitis vinifera | 211 (**163**) |https://github.com/petermr/crops/wiki/Progress-outline-of-Vitis-vinifera-:-Kumari-Rageshwari|
-   |Anuv Chakraborty | ami3, pygetpapers | Citrus|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Activities-Summary:-Anuv|
-   |Ankit Lade, Utkarsha Pande| ami3, pyami, pygetpapers|Tomato|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Data-preprocessing-and-applying-Machine-learning-to-extract-information-from-the-papers|
-   |Prathmesh Sharma|ami3, pygetpapers | | |https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma|
-   |Utkarsha Pande|ami3, pygetpapers, pyami | | |https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
-   | |  |Malus, Rice | ||
+   |Anuv Chakraborty | ami3, pygetpapers | Citrus sinensis|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Activities-Summary:-Anuv|
+   |Ankit Lade, Utkarsha Pande| ami3, pyami, pygetpapers|S. lycopersicum|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Data-preprocessing-and-applying-Machine-learning-to-extract-information-from-the-papers|
+   |Prathmesh Sharma|ami3, pygetpapers | |Zea mays |https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma|
+   |Utkarsha Pande|ami3, pygetpapers, pyami | |V. vinifera |https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
+   | |  |Rice | ||
