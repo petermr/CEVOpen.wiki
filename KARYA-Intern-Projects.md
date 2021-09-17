@@ -77,6 +77,6 @@ Useful links:
    | Rageshwari Singh, Utkarsha Pande|ami3, pygetpapers |Vitis vinifera | 211 (**163**) |https://github.com/petermr/crops/wiki/Progress-outline-of-Vitis-vinifera-:-Kumari-Rageshwari|
    |Anuv Chakraborty | ami3, pygetpapers | Citrus sinensis|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Activities-Summary:-Anuv|
    |Ankit Lade, Utkarsha Pande| ami3, pyami, pygetpapers|S. lycopersicum|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Data-preprocessing-and-applying-Machine-learning-to-extract-information-from-the-papers|
-   |Prathmesh Sharma|ami3, pygetpapers | |Zea mays |https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma|
-   |Utkarsha Pande|ami3, pygetpapers, pyami | |V. vinifera |https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
+   |Prathmesh Sharma|ami3, pygetpapers | Zea mays| |https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma|
+   |Utkarsha Pande|ami3, pygetpapers, pyami |V. vinifera | |https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
    | |  |Rice | ||
