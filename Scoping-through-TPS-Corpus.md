@@ -136,14 +136,14 @@
 15. Finding species that are highly represented in literature 
     `pygetpapers -q "terpene synthase TPS plant" -o TPS -p -k 650`
 
-16. In order to run metadata analysis script by Shweata, I followed folowing protocol. 
+16. In order to run metadata analysis script by Shweata, I followed following protocol. 
 
     Create folder, Open folder into pycharm and run commands or add interpreter click on conda environment, select python 3.6, select conda path.
     `conda create --name project_env python=3.6.0`
 
     `conda activate project_env` 
 
-17. Running metadata analysis script, 1st run downloaded papers (`pygetpapers -q "terpene synthase TPS plant" -o TPS -p -k 620`) and shown lxml not 
+17. Ran metadata analysis script, 1st ran downloaded papers (`pygetpapers -q "terpene synthase TPS plant" -o TPS -p -k 620`) and shown lxml not 
     installed error. so pip install lxml. Then commented to avoid paper download again. Instead of Citrus, I added TPS.
 
 18. Please, find TPS metadata analysis output [TPS metadata analysis](https://github.com/sasujadhav1/Files/blob/main/tps%20metadata%20analysis.csv)
