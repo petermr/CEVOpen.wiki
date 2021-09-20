@@ -34,6 +34,20 @@
 
    [Zea](https://github.com/sasujadhav1/Files/blob/main/ZEA%20TPS.xlsx)
 
+| Crops |Number of TPS |Naming System|
+   | --- | --- | --- |
+   | Camellia | 73|CsTPS, CsTPS1, CsTPS2, ...CsTPS73 |
+   | Mentha longifolia  |63|MlongTPS, MlongTPS1, MlongTPS2, ...MlongTPS63 |
+   | Citrus sinensis | 54|CsTPS, CsTPS1, CsTPS2, ...CsTPS54 |
+| Zea mays | 105 |ZmTPS, ZmTPS1, ZmTPS2, ...ZmTPS105 |
+| Vitis vinifera|105 |VvTPS, VviTPS, VvTPS1, VvTPS2, ...VvTPS105 |
+| Solanum lycopersicum | 55|SlTPS, SlTPS1, SlTPS2, ...SlTPS55 |
+
+
+
+
+
+
  ****
 
 * Search papers/corpus "Zea mays terpene synthase" with https://europepmc.org/
