@@ -85,7 +85,7 @@ Useful links:
 | Intern Name|Softwares installation|Crop| Papers available (Research article)|Wikipage|
    | --- | ---| --- | --- |--- |
    |Anam Anjum, Ankit Lade|ami3, pygetpapers|Camellia, Malus domestica | 80 (**49**)|https://github.com/petermr/crops/wiki/CROP5-MINIPROJECT-ON-CAMELLIA-TPS|
-   | Anjali Shekhawat| pygetpapers |Mentha | 145 (**91**) |32 bit system|
+   | Anjali Shekhawat| ami3, pygetpapers |Mentha | 145 (**91**) |32 bit system|
    | Puja Yadav, Anuv|processing |Citrus sinensis| 252 (**163**)  |Slow system|
    | Prachi Singh, Prathmesh Sharma|ami3, pygetpapers |Zea mays | 157 (**123**) metadata analysis|Testing error java https://github.com/petermr/crops/wiki/Zea-mays-TPS-:-Prachi-Singh|
    | Rageshwari Singh, Utkarsha Pande|ami3, pygetpapers |Vitis vinifera | 211 (**163**) |https://github.com/petermr/crops/wiki/Progress-outline-of-Vitis-vinifera-:-Kumari-Rageshwari|
