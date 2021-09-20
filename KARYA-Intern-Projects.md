@@ -96,7 +96,7 @@ Useful links:
    | |  |Rice | ||
 
 ****
-TRAFFIC LIGHT
+**TRAFFIC LIGHT**
 | Intern Name|amidict|pygetpapers| docanalysis|pyami|metadata analysis|Wikipage|
    | --- | ---| --- | --- |--- |--- |--- |
 |Ankit Lade|amidict|pygetpapers| |pyami|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Data-preprocessing-and-applying-Machine-learning-to-extract-information-from-the-papers|
