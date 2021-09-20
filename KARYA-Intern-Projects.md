@@ -94,3 +94,16 @@ Useful links:
    |Prathmesh Sharma|ami3, pygetpapers | Zea mays| |https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma|
    |Utkarsha Pande|ami3, pygetpapers, pyami |V. vinifera | |https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
    | |  |Rice | ||
+
+****
+TRAFFIC LIGHT
+| Intern Name|amidict|pygetpapers| docanalysis|pyami|metadata analysis|Wikipage|
+   | --- | ---| --- | --- |--- |--- |--- |
+|Ankit Lade|amidict|pygetpapers| |pyami|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Data-preprocessing-and-applying-Machine-learning-to-extract-information-from-the-papers|
+|Anuv Chakraborty|amidict|pygetpapers| |||https://github.com/petermr/CEVOpen/wiki/Activities-Summary:-Anuv|
+|Prathmesh Sharma|amidict|pygetpapers| ||metadata analysis|https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma|
+|Utkarsha Pande|amidict|pygetpapers| |pyami|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
+|Sagar Jadhav|amidict|pygetpapers| |pyami|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Smoke-test-for-Pyami ; https://github.com/petermr/CEVOpen/wiki/Scoping-through-TPS-Corpus|
+
+
+
