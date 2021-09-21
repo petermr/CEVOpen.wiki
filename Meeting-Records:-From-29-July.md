@@ -152,6 +152,16 @@ Participants: Shweata, Sagar, Ayush, PMR, KARYA Intern (except Pooja) and NIPGR 
 * PMR introduced the project.
 * Everyone introduced themselves.
 * Checked the wikipages of all interns (gave Github access to crop repo).
+***
+
+Date: 20th September 2021
+
+Participants: PMR, Sagar, Ayush, KARYA Intern (except Pooja) and NIPGR Intern (except Prathmesh)
+* Interns must put Wikipage link in standup if relevant
+* Attendance is important.
+* Traffic light for software testing : amidict, pygetpapers, docanalysis, pyami, metadata analysis (https://github.com/petermr/CEVOpen/wiki/KARYA-Intern-Projects)
+* Sagar will prepare 15 min. presentation on terpene chemistry 
+* Interns will explore SPARQL query
 
  
 
