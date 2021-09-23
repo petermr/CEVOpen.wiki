@@ -138,10 +138,10 @@
 
 ****
 
-16. In order to run metadata analysis script by Shweata, I followed following protocol. 
+** In order to run METADATA ANALYSIS script by Shweata, I followed following protocol.** 
 
-    Create folder, Open folder into pycharm and run commands or add interpreter click on conda environment, select python 3.6, select conda 
-    path. Run the commands 
+    Create folder, Open folder into pycharm and run commands or click on **add interpreter**, then click on conda environment, select python 
+    3.6, select conda path. Run the commands 
 
     `conda create --name project_env python=3.6.0`
 
