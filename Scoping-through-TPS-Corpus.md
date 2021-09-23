@@ -157,4 +157,4 @@
 
 20. Please, find **TPS Senetences extraction** [TPS Sentences Extraction](https://github.com/petermr/crops/blob/main/TPS%20sentences_full_search_result.csv)
 
-
+21. Created TPS pathway dictionary [TPS pathway](https://github.com/sasujadhav1/Files/blob/main/tpspathway.xml)
