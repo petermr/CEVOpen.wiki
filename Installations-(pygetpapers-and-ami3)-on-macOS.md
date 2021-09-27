@@ -108,14 +108,17 @@ Date- 13/09/2021
 * Ran metadata analysis on Tomato corpus and generated csv file for 'result' and 'abstract' section.
 
 Date- 17-09/2021 - 25/09/2021
+
 Helped Ragheshwari with metadata analysis script for Vitis vinifera. 
+
 Problems faced :
 * ImportError cannot import name Deque - so tried solving it using `pip install websockets` but `Deque` is not available for python versions 3.6.0 and below.
 * Updated python version to 3.6.7 in Ragheshwari's system.
 * Re-ran metadata analysis script for Vitis and generated csv file with TPS names in 'result' secion.
 
 Date - 26/09/2021
-Project Ideas - 
+
+## Project Ideas - 
 1. Identifying the most common/species-specific terpene synthase in each of the 5 crops and then predicting the terpene synthase activity using machine learning algorithms.
 * identifying the most common TPS enzymes that are specific for each crop species.
 * prediction of enzyme activity from its amino acid sequence using computational approaches.
