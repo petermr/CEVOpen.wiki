@@ -157,4 +157,7 @@
 
 20. Please, find **TPS Senetences extraction** [TPS Sentences Extraction](https://github.com/petermr/crops/blob/main/TPS%20sentences_full_search_result.csv)
 
-21. Created TPS pathway dictionary [TPS pathway](https://github.com/sasujadhav1/Files/blob/main/tpspathway.xml)
+21. Created TPS pathway dictionaries [TPS pathway](https://github.com/sasujadhav1/Files/blob/main/tpspathway.xml)
+    [TPSpathway](https://github.com/sasujadhav1/Files/blob/main/entpspathway.xml)
+
+22. Created dictionary for abbreviations of binomial nomenclature [abbreviation binomial](https://github.com/sasujadhav1/Files/blob/main/bionab.xml)
