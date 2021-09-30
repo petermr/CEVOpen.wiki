@@ -148,7 +148,7 @@
     `conda activate project_env` 
 
 17. Ran metadata analysis script, 1st ran downloaded papers (`pygetpapers -q "terpene synthase TPS plant" -o TPS -p -k 620`) and shown lxml 
-    not installed error. so pip install lxml. Then commented to avoid paper download again. Instead of Citrus, I added TPS.
+    not installed error. so pip install lxml. Then commented to avoid paper download again. Instead of Citrus, I added TPS. I also uncommented lines 164, 165 and 166.
 
 18. Please, find TPS metadata analysis output [TPS metadata analysis](https://github.com/sasujadhav1/Files/blob/main/tps%20metadata%20analysis.csv)
 
