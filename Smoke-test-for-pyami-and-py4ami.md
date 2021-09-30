@@ -32,7 +32,7 @@
 
 *****
 
-**py4ami**
+### **py4ami**
 
 * I installed py4ami by `pip install py4ami` and also did `git clone https://github.com/petermr/pyami`
 
