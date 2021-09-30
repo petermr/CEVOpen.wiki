@@ -29,3 +29,24 @@
 
 
   ![Pymol](https://github.com/sasujadhav1/Files/blob/main/ee.png)
+
+*****
+
+py4ami
+
+* I installed py4ami by `pip install py4ami` and also did `git clone https://github.com/petermr/pyami`
+
+* If I run `cd pyami. // root of distrib` I get error  **no such file or directory**
+
+* If I run `python -m py4ami.pyamix --examples sl` I get error  **No module named 'test.test_file**
+
+
+
+
+
+
+
+
+
+
+
