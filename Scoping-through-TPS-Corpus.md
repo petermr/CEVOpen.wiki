@@ -162,4 +162,4 @@
 
 22. Created dictionary for abbreviations of binomial nomenclature [abbreviation binomial](https://github.com/sasujadhav1/Files/blob/main/bionab.xml)
 
-23. [CROP TPS diction](https://github.com/sasujadhav1/Files/blob/main/TPS%20diction.csv)
+23. [CROP TPS diction](https://github.com/sasujadhav1/Files/blob/main/TPS%20genes.csv)
