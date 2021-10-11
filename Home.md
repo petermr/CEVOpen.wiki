@@ -206,6 +206,8 @@ https://github.com/petermr/CEVOpen/wiki/Coding-Sessions:-Meeting-Record
 # 6. Outreach
 We've presented our work (mostly of openVirus) at various places including Wikcite, COAR and BarCamp. You can take a look at our [Outreach page](https://github.com/petermr/openVirus/wiki/Outreach). If you're a newbie, taking a look at our presentations is, probably, the best way to get started to understand the pipeline. 
 
+**New Outreach content from 11 Oct 2021 here on CEVOpen Wiki, [Outreach](Outreach)**
+
 ***
 
 # 7. Code of Conduct
