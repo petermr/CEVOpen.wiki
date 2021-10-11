@@ -163,3 +163,22 @@
 22. Created dictionary for abbreviations of binomial nomenclature [abbreviation binomial](https://github.com/sasujadhav1/Files/blob/main/bionab.xml)
 
 23. [CROP TPS diction](https://github.com/sasujadhav1/Files/blob/main/TPS%20genes.csv)
+
+*****
+
+1. git cloned pyami. set path by running command `open -e .bash_profile`. then copying the following.
+   export P2_HOME=/Users/sagar/pyami
+   export PATH=$PATH:$P2_HOME/py4ami
+
+2. created folder valdict in pyami. add interpreter conda env, python 3.8, select conda path. Run the commands 
+
+    `conda create --name project_env python=3.8.0`
+
+    `conda activate project_env` save. close.
+
+   **Reopen folder**. run `pip install pytest`. run test_pyamidict.py then gave lxml error. `pip install lxml`. run again test_pyamidict.py . then gave py4ami module not found error. then  run `pip install py4ami`. 
+Then gave error **ImportError: cannot import name 'AMIDict' from 'py4ami.dict_lib'**.
+
+
+
+
