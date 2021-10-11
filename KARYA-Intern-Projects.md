@@ -90,8 +90,7 @@ Useful links:
    | Rageshwari Singh, Utkarsha Pande|ami3, pygetpapers |Vitis vinifera | 211 (**163**) |https://github.com/petermr/crops/wiki/Progress-outline-of-Vitis-vinifera-:-Kumari-Rageshwari|
    |Anuv Chakraborty | ami3, pygetpapers | Citrus sinensis|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Activities-Summary:-Anuv|
    |Ankit Lade, Utkarsha Pande| ami3, pyami, pygetpapers|Solanum lycopersicum|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Data-preprocessing-and-applying-Machine-learning-to-extract-information-from-the-papers|
-   |Prathmesh Sharma|ami3, pygetpapers | Zea mays| |https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma|
-   |Utkarsha Pande|ami3, pygetpapers, pyami |Vitis vinifera | |https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
+   |Utkarsha Pande|ami3, pygetpapers, pyami |Vitis vinifera |metadata analysis |https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
    | |  |Rice | ||
 
 ****
@@ -100,7 +99,6 @@ Useful links:
    | --- | ---| --- | --- |--- |--- |--- |
 |Ankit Lade|amidict|pygetpapers| |pyami|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Data-preprocessing-and-applying-Machine-learning-to-extract-information-from-the-papers|
 |Anuv Chakraborty|amidict|pygetpapers| |||https://github.com/petermr/CEVOpen/wiki/Activities-Summary:-Anuv|
-|Prathmesh Sharma|amidict|pygetpapers| ||metadata analysis|https://github.com/petermr/crops/wiki/Progress-Report:-Prathmesh-Sharma|
 |Utkarsha Pande|amidict|pygetpapers| |pyami|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Installations-(pygetpapers-and-ami3)-on-macOS|
 |Sagar Jadhav|amidict|pygetpapers| |pyami|metadata analysis|https://github.com/petermr/CEVOpen/wiki/Smoke-test-for-Pyami ; https://github.com/petermr/CEVOpen/wiki/Scoping-through-TPS-Corpus|
 
