@@ -34,11 +34,19 @@
 
 ### **py4ami**
 
-* I installed py4ami by `pip install py4ami` and also did `git clone https://github.com/petermr/pyami`
+1. git cloned pyami. set path by running command `open -e .bash_profile`. then copying the following.
+   **export P2_HOME=/Users/sagar/pyami** 
 
-* If I run `cd pyami. // root of distrib` I get error  **no such file or directory**
+   **export PATH=$PATH:$P2_HOME/py4ami**
 
-* If I run `python -m py4ami.pyamix --examples sl` I get error  **No module named 'test.test_file**
+2. created folder valdict in pyami. add interpreter conda env, python 3.8, select conda path. Run the commands 
+
+    `conda create --name project_env python=3.8.0`
+
+    `conda activate project_env` save. close.
+
+   **Reopen folder**. run `pip install pytest`. run test_pyamidict.py then gave lxml error. `pip install lxml`. run again test_pyamidict.py . then gave py4ami module not found error. then  run `pip install py4ami`. 
+Then gave error **ImportError: cannot import name 'AMIDict' from 'py4ami.dict_lib'**.
 
 
 
