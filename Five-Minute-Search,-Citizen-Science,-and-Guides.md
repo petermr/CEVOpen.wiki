@@ -1,5 +1,3 @@
-# Five Minute Search, Citizen Science, and Guides
-
 Note: From Open Virus wiki, moved 11 Oct 2021. SW
 
 - [Citizen Science Reader](#citizen-science-reader)
