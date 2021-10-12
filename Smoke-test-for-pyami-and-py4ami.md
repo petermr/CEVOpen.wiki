@@ -32,7 +32,7 @@
 
 *****
 
-### **py4ami**
+## py4ami
 
 1. git cloned pyami. set path by running command `open -e .bash_profile`. then copying the following.
    **export P2_HOME=/Users/sagar/pyami** 
