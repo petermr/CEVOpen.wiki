@@ -49,6 +49,9 @@
 Then gave error **ImportError: cannot import name 'AMIDict' from 'py4ami.dict_lib'**.
 
 ## Testing Dictionaries
+**`git clone https://github.com/petermr/pyami`**
+**`pip install py4ami`**
+
 Pyami code for testing dictionaries `pyami/test/test_cevopen_tps_dictionaries.py`.
 
 1. Run `cd /Users/sagar/pyami/test`
