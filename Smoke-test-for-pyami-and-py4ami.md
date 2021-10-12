@@ -48,6 +48,30 @@
    **Reopen folder**. run `pip install pytest`. run test_pyamidict.py then gave lxml error. `pip install lxml`. run again test_pyamidict.py . then gave py4ami module not found error. then  run `pip install py4ami`. 
 Then gave error **ImportError: cannot import name 'AMIDict' from 'py4ami.dict_lib'**.
 
+3. open the `test_pyamidict_tdd.py` code in any code editor and add `..` at lines 14 and 15 before 'py4ami'. So the lines 14 and 15 should be :
+```
+from ..py4ami.xml_lib import XmlLib
+from ..py4ami.dict_lib import AMIDict, AMIDictError, Synonym, Entry
+```
+ Run `cd /Users/sagar/pyami/test`
+   `pytest test_pyamidict_tdd.py` in the test folder. Ran 58 tests passed.
+
+## Testing Dictionaries
+Pyami code for testing dictionaries `pyami/test/test_cevopen_tps_dictionaries.py`.
+
+1. Run `cd /Users/sagar/pyami/test`
+2. open the `pyami/test/test_cevopen_tps_dictionaries.py` code in any code editor and add `..` at line 1 before 'py4ami'. So the line 1 should be : 
+```
+from ..py4ami.dict_lib import AMIDict
+```
+4. Run `pytest test_cevopen_tps_dictionaries.py` in the test folder. Ran 4 test_dictionaries, **3 passed 1 failed**.
+```
+pyami.py4ami.dict_lib.AMIDictError: Failed to read URL: https://raw.githubusercontent.com/petermr/crops/main/Vitis%20vinifera/eo_Gene.xml; reason = Not Found
+
+../py4ami/dict_lib.py:496: AMIDictError
+FAILED test_cevopen_tps_dictionaries.py::test_vitis_is_valid - pyami.py4ami.dict_lib.AMIDictError: Failed to read URL: https://raw.githubusercontent.com/petermr/crops/main/Vitis%20vinifera/eo_Gene.xml;...
+```
+
 
 
 
