@@ -170,7 +170,7 @@
    export P2_HOME=/Users/sagar/pyami
    export PATH=$PATH:$P2_HOME/py4ami
 
-2. created folder valdict in pyami. add interpreter conda env, python 3.8, select conda path. Run the commands 
+2. Install pycharm.  created folder valdict in pyami. add interpreter conda env, python 3.8, select conda path. Run the commands 
 
     `conda create --name project_env python=3.8.0`
 
