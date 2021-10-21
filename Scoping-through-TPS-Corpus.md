@@ -160,7 +160,7 @@
 21. Created TPS pathway dictionaries [TPS pathway](https://github.com/sasujadhav1/Files/blob/main/tpspathway.xml)
     [TPSpathway](https://github.com/sasujadhav1/Files/blob/main/entpspathway.xml)
 
-22. Created dictionary for abbreviations of binomial nomenclature [abbreviation binomial](https://github.com/sasujadhav1/Files/blob/main/bionab.xml)
+22. Created dictionary for abbreviations of binomial nomenclature [abbreviation binomial](https://github.com/petermr/crops/blob/main/binomial_abbreviation.csv)
 
 23. [CROP TPS diction](https://github.com/sasujadhav1/Files/blob/main/TPS%20genes.csv)
 
@@ -178,6 +178,8 @@
 
    **Reopen folder**. run `pip install pytest`. run test_pyamidict.py then gave lxml error. `pip install lxml`. run again test_pyamidict.py . then gave py4ami module not found error. then  run `pip install py4ami`. 
 Then gave error **ImportError: cannot import name 'AMIDict' from 'py4ami.dict_lib'**.
+*****
+[TPS enzyme dictionary](https://github.com/petermr/crops/blob/main/TPS_enzyme.xml)
 
 
 
