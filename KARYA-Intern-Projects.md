@@ -84,7 +84,7 @@ Useful links:
 
 | Intern Name|Softwares installation|Crop| Papers available (Research article)|Wikipage|
    | --- | ---| --- | --- |--- |
-   |Anam Anjum, Ankit Lade|ami3, pygetpapers|Camellia<br/>Tomato | 80 (**49**)|https://github.com/petermr/crops/wiki/CROP5-MINIPROJECT-ON-CAMELLIA-TPS|
+   |Anam Anjum, Ankit Lade|ami3, pygetpapers|Camellia<br/>Tomato | 80 (**49**)|https://github.com/petermr/crops/blob/main/Solanum%20lycopersicum/eo_Gene.xml|
    | Anjali Shekhawat, Anuv Chakraborty| ami3, pygetpapers |Mentha<br/>Citrus sinensis | 145 (**91**) |32 bit system https://github.com/petermr/crops/wiki/Mentha-TPS:-Anjali-Shekhawat|
    | Prachi Singh, Prathmesh Sharma|ami3, pygetpapers |Zea mays | 157 (**123**) metadata analysis|Testing error java https://github.com/petermr/crops/wiki/Zea-mays-TPS-:-Prachi-Singh|
    | Rageshwari Singh, Utkarsha Pande|ami3, pygetpapers |Vitis vinifera | 211 (**163**) |https://github.com/petermr/crops/wiki/Progress-outline-of-Vitis-vinifera-:-Kumari-Rageshwari|
