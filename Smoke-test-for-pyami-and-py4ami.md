@@ -67,7 +67,7 @@ from ..py4ami.dict_lib import AMIDict, AMIDictError, Synonym, Entry
 ```
 from ..py4ami.dict_lib import AMIDict
 ```
-4. Run `pytest test_cevopen_tps_dictionaries.py` in the test folder. Ran 4 test_dictionaries, **3 passed 1 failed**.
+3. Run `pytest test_cevopen_tps_dictionaries.py` in the test folder. Ran 4 test_dictionaries, **3 passed 1 failed**.
 ```
 pyami.py4ami.dict_lib.AMIDictError: Failed to read URL: https://raw.githubusercontent.com/petermr/crops/main/Vitis%20vinifera/eo_Gene.xml; reason = Not Found
 
@@ -75,8 +75,26 @@ pyami.py4ami.dict_lib.AMIDictError: Failed to read URL: https://raw.githubuserco
 FAILED test_cevopen_tps_dictionaries.py::test_vitis_is_valid - pyami.py4ami.dict_lib.AMIDictError: Failed to read URL: https://raw.githubusercontent.com/petermr/crops/main/Vitis%20vinifera/eo_Gene.xml;...
 ```
 
+4. Added 21 dictionaries and also defined their paths by editing **test_pyamidict_tdd.py**
 
+73 tests passed
 
+  `test_pyamidict_tdd.py::test_mini_camelliatps_is_valid 
+test_pyamidict_tdd.py::test_mini_citrustps_is_valid 
+test_pyamidict_tdd.py::test_mini_zeatps_is_valid 
+test_pyamidict_tdd.py::test_mini_vitistps_is_valid 
+test_pyamidict_tdd.py::test_mini_tpsenzyme_is_valid 
+test_pyamidict_tdd.py::test_mini_mentha_tps_dict_is_valid 
+test_pyamidict_tdd.py::test_ethnobot_dict_has_version 
+test_pyamidict_tdd.py::test_ethnobot_dict_is_valid 
+test_pyamidict_tdd.py::test_ethnobot_dict_has_8_entries 
+test_pyamidict_tdd.py::test_ethnobot_dict_entry_0_is_valid 
+test_pyamidict_tdd.py::test_all_ethnobot_dict_entries_are_valid 
+
+========================= 5 failed, 73 passed in 3.02s =========================
+`
+
+5 dictionaries failed because of wikidata id (parsing problem??)
 
 
 
