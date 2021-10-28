@@ -77,7 +77,7 @@ FAILED test_cevopen_tps_dictionaries.py::test_vitis_is_valid - pyami.py4ami.dict
 
 4. Added 21 dictionaries and also defined their paths by editing **test_pyamidict_tdd.py**
 
-73 tests passed
+**73 tests passed**
 
   `test_pyamidict_tdd.py::test_mini_camelliatps_is_valid 
 test_pyamidict_tdd.py::test_mini_citrustps_is_valid 
