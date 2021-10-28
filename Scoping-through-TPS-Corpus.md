@@ -181,6 +181,10 @@ Then gave error **ImportError: cannot import name 'AMIDict' from 'py4ami.dict_li
 *****
 [TPS enzyme dictionary](https://github.com/petermr/crops/blob/main/TPS_enzyme.xml)
 
+[wiki binomial abbreviation](https://github.com/petermr/crops/blob/main/wiki_binomial_abbreviation.csv)
+
+
+
 
 
 
