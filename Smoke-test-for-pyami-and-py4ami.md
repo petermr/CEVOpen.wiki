@@ -96,6 +96,19 @@ test_pyamidict_tdd.py::test_all_ethnobot_dict_entries_are_valid
 
 5 dictionaries failed because of wikidata id (parsing problem??)
 
+****
+
+1. Added 21 dictionaries and also defined their paths by editing **test_pyamidict_tdd.py**
+
+**81 tests passed, 3 failed**  Camelliatps is failing. I am trying to edit it properly.
+"Solvents" dictionary creation problem.
+
+`======================================================================================== short test summary info ========================================================================================
+FAILED test_pyamidict_tdd.py::test_mini_camelliatps_is_valid -   File "/Users/sagar/pyami/py4ami/resources/amidicts/mini_camelliatps.xml", line 295
+FAILED test_pyamidict_tdd.py::test_create_dictionary_from_list_of_string_save_and_compare - AssertionError: <dictionary version="0.0.1" title="solvents" encoding="UTF-8">
+FAILED test_pyamidict_tdd.py::test_create_dictionary_from_list_of_string_and_add_Wikidata - AssertionError: <dictionary version="0.0.1" title="solvents" encoding="UTF-8">
+================================================================================ 3 failed, 81 passed in 81.02s (0:01:21)`
+
 
 
 
