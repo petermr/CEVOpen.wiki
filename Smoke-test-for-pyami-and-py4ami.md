@@ -96,9 +96,9 @@ test_pyamidict_tdd.py::test_all_ethnobot_dict_entries_are_valid
 
 5 dictionaries failed because of wikidata id (parsing problem??)
 
-****
+####
 
-1. Added 21 dictionaries and also defined their paths by editing **test_pyamidict_tdd.py**
+1. Added 21 dictionaries [all 21 dictionaries version 0.0.1](https://github.com/petermr/crops/tree/main/All%20dictionaries%20version%200.0.1) and also defined their paths by editing **test_pyamidict_tdd.py**
 
 **81 tests passed, 3 failed**  Camelliatps is failing. I am trying to edit it properly.
 "Solvents" dictionary creation problem.
