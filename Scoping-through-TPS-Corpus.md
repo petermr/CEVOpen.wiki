@@ -190,4 +190,13 @@ Then gave error **ImportError: cannot import name 'AMIDict' from 'py4ami.dict_li
 19/11/2021
  Uploading  corpora  to  crops  repository
 
+ Move the file (folder) you'd like to upload to GitHub into the local directory that was created when you cloned the repository.
+Open Terminal.
+Change the current working directory to your local repository. `cd crops`
+Stage the file for committ to your local repository.  `git add .`
+Commit the file that you've staged in your local repository. `git commit -m "Add existing file"`
+Push the changes in your local repository to GitHub.com. `git push` give ur username. generate token by going to settings then developer settings. copy token and paste into the password.
+
+
+
 
