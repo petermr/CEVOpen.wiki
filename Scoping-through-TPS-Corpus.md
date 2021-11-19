@@ -183,8 +183,11 @@ Then gave error **ImportError: cannot import name 'AMIDict' from 'py4ami.dict_li
 
 [wiki binomial abbreviation](https://github.com/petermr/crops/blob/main/wiki_binomial_abbreviation.csv)
 
+*****
 
+18/11/2021     Documentation of crops repository.
 
-
+19/11/2021
+ Uploading  corpora  to  crops  repository
 
 
