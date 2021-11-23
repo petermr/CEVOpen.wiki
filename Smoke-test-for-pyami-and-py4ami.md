@@ -32,7 +32,7 @@
 
 *****
 
-## py4ami Insttallation and testing Dictionaries
+## py4ami Installation and testing dictionaries
 
 **`git clone https://github.com/petermr/pyami`**
 
