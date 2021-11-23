@@ -32,27 +32,11 @@
 
 *****
 
-## py4ami
+## py4ami Insttallation and testing Dictionaries
 
-1. Install pycharm.  git cloned pyami. set path by running command `open -e .bash_profile`. then copying the following.
-   **export P2_HOME=/Users/sagar/pyami** 
-
-   **export PATH=$PATH:$P2_HOME/py4ami**
-
-2. created folder valdict in pyami. add interpreter conda env, python 3.8, select conda path. Run the commands 
-
-    `conda create --name project_env python=3.8.0`
-
-    `conda activate project_env` save. close.
-
-   **Reopen folder**. run `pip install pytest`. run test_pyamidict.py then gave lxml error. `pip install lxml`. run again test_pyamidict.py . then gave py4ami module not found error. then  run `pip install py4ami`. 
-Then gave error **ImportError: cannot import name 'AMIDict' from 'py4ami.dict_lib'**.
-
-## Testing Dictionaries
 **`git clone https://github.com/petermr/pyami`**
-**`pip install py4ami`**
 
-Pyami code for testing dictionaries `pyami/test/test_cevopen_tps_dictionaries.py`.
+**`pip install py4ami`**
 
 1. Run `cd /Users/sagar/pyami/test`
 open the `test_pyamidict_tdd.py` code in any code editor and add `..` at lines 14 and 15 before 'py4ami'. So the lines 14 and 15 should be :
