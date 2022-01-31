@@ -3,6 +3,8 @@ With this we confirm that we have a Terpene Pathway.
 2. Only If the following figure is a metabolic pathway, can it be a terpene biosynthetic pathway.
 3. If any part of the image contains our target pathway we say yes to that entry. 
 
+**Please fill each of these columns with "yes" and "no".**
+
 PMCID | Fig No. | Pathway | Metabolic | Pre-Terpene | Terpene
 -- | -- | -- | -- | -- | --
   |   |   |   |   |  
