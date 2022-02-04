@@ -5,9 +5,9 @@ With this we confirm that we have a Terpene Pathway.
 
 **Please fill each of these columns with "yes" and "no".**
 
-PMCID | Fig No. | Pathway | Metabolic | Pre-Terpene | Terpene
--- | -- | -- | -- | -- | --
-  |   |   |   |   |  
+PMCID | Fig No. | Pathway | Metabolic | Pre-Terpene | Terpene | Terpene Synthase 
+-- | -- | -- | -- | -- | -- | --
+  |   |   |   |   |  |
 
 </div><br /></b><!--EndFragment-->
 
@@ -45,7 +45,8 @@ Examples of metabolic pathway:
    * farnesyl pyrophosphate (FPP)
    * Geranyl Diphosphate (GPP)
    * Geranylgeranyl diphosphate (GGPP)
-   * Squalene    
+   * Squalene
+   * Phytoene     
 5. They often have added oxygen (eg: alcohols, ketones, acids, asters). For eg: terpineol, retinol, hinokitiol.  
    * https://www.researchgate.net/figure/structures-of-some-common-terpenes_fig1_315777371 These are ome common examples 
 6. Then, see if somewhere **IPP —> DMAPP**, this kind of conversion is occurring.  (identifying) 
@@ -78,5 +79,15 @@ Examples of Terpene Pathway:
 * https://www.ncbi.nlm.nih.gov//pmc/articles/PMC6412517/figure/ijms-20-00814-f002/
 * https://www.ncbi.nlm.nih.gov//pmc/articles/PMC6394206/figure/fig5/
 * https://www.ncbi.nlm.nih.gov//pmc/articles/PMC6412517/figure/ijms-20-00814-f002/
+
+**Rules for identifying Terpene Synthase:**
+1. There are some catalytic enzymes that are resonsible for formation of unique terpnes. 
+2. They are generally found after the isoprenoids i.e. starting terpenes and catalyzes the reaction by converting the starting terpene into unique terpenes.
+3. Mostly are written in short form as a catalyst: TPS, GGPS, FDPS, SPS. 
+
+Examples of Terpene Synthase:
+* https://www.ncbi.nlm.nih.gov//pmc/articles/PMC6348685/figure/Fig4/
+* https://www.ncbi.nlm.nih.gov//pmc/articles/PMC6360084/figure/fig-8/
+
 </body>
 </html>
