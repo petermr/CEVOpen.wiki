@@ -19,6 +19,7 @@ Welcome to the CEVOpen wiki! This page outlines the key components of the projec
   - [4.5. Update (2021-06-06):](#45-update-2021-06-06)
     - [4.5.1. Goals and Objectives](#451-goals-and-objectives)
     - [4.5.2. Roles](#452-roles)
+  - [4.6 Goals 2022](#46-goals-2022)
 - [5. Meeting Records](#5-meeting-records)
   - [5.1. Biweekly Meetings](#51-biweekly-meetings)
   - [5.2. Coding Sessions](#52-coding-sessions)
@@ -192,6 +193,22 @@ Sagar will build a plant_gene/gene_ dictionary. This is more speculative than pr
 * We expect the new intern (X) to have a range of skills in both informatics and bioscience. A multidisciplinary approach rather than concentrating on one area of science. We need someone to help pull the data together, clean it and look for patterns. A disciplined worker, good communication skills, flexible, competent in data handling etc. rather than specific bio/chemical knowledge.
 All will be heavily involved in testing the AMI framework including pygetpapers. Those experienced in the software will help to make the choice of systems we use.
 
+## 4.6 Goals 2022
+- Creating simple documentation to access the tools for new interns.
+- Coming up with tutorials to use the tools.
+- Making dictionaries for:
+  1. Plants 
+  2. Species
+  3. Terpene synthases
+  4. Chemicals
+- Creating a word list of chemicals and phytochemicals.
+- Building a classifier which differentiates between compounds and enzymes(using ML).
+- Mapping out tasks we want to complete and putting them as issues on Github as well as creating a new Wikipage for tasks.
+- Making a small corpus for: 
+  1. Docanalysis
+  2. Phrases
+  3. Set of enzymes/compounds
+- Text extraction from images.
 ***
 # 5. Meeting Records
 We regularly meet bi-weekly to discuss strategy and work. Apart from that, we also meet informally to review code - once a week. 
