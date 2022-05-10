@@ -19,7 +19,7 @@ Welcome to the CEVOpen wiki! This page outlines the key components of the projec
   - [4.5. Update (2021-06-06):](#45-update-2021-06-06)
     - [4.5.1. Goals and Objectives](#451-goals-and-objectives)
     - [4.5.2. Roles](#452-roles)
-  - [4.6 Tasks in 2022](#46-tasks-in-2022)
+  - [4.6. Tasks in 2022](#46-tasks-in-2022)
 - [5. Meeting Records](#5-meeting-records)
   - [5.1. Biweekly Meetings](#51-biweekly-meetings)
   - [5.2. Coding Sessions](#52-coding-sessions)
