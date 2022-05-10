@@ -193,7 +193,7 @@ Sagar will build a plant_gene/gene_ dictionary. This is more speculative than pr
 * We expect the new intern (X) to have a range of skills in both informatics and bioscience. A multidisciplinary approach rather than concentrating on one area of science. We need someone to help pull the data together, clean it and look for patterns. A disciplined worker, good communication skills, flexible, competent in data handling etc. rather than specific bio/chemical knowledge.
 All will be heavily involved in testing the AMI framework including pygetpapers. Those experienced in the software will help to make the choice of systems we use.
 
-## 4.6 Tasks in 2022
+## 4.6. Tasks in 2022
 - Create simple documentation with examples to access the tools for new interns.
 - Come up with tutorials to use the tools.
 - Make dictionaries for:
