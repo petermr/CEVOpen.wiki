@@ -194,8 +194,7 @@ Sagar will build a plant_gene/gene_ dictionary. This is more speculative than pr
 All will be heavily involved in testing the AMI framework including pygetpapers. Those experienced in the software will help to make the choice of systems we use.
 
 ## 4.6. Tasks in 2022
-- Create simple documentation with examples to access the tools for new interns.
-- Come up with tutorials to use the tools.
+- Create simple documentation and tutorials with examples to access the tools for new interns.
 - Make dictionaries for:
   1. Plants 
   2. Species
@@ -203,11 +202,6 @@ All will be heavily involved in testing the AMI framework including pygetpapers.
   4. Chemicals
 - Create a word list of chemicals and phytochemicals.
 - Build a classifier which differentiates between compounds and enzymes(using ML).
-- Map out tasks we want to complete and putting them as issues on Github as well as creating a new Wikipage for tasks.
-- Make a small corpus for: 
-  1. Docanalysis
-  2. Phrases
-  3. Set of enzymes/compounds
 - Text extraction from images.
 ***
 # 5. Meeting Records
